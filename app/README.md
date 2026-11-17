@@ -4,9 +4,9 @@ Native Hülle um die Web-App in `../routenplaner`. Sie bringt genau eines mit,
 das der Browser nicht kann: **Ortung im Hintergrund** – die Aufzeichnung läuft
 bei gesperrtem Bildschirm weiter.
 
-**Stand: angelegt, aber noch nie gebaut.** Auf diesem Rechner fehlt Xcode. Das
-Projekt ist erzeugt, die Web-Seiten sind vorbereitet und im Browser geprüft;
-ob die App auf dem iPhone startet und im Hintergrund aufzeichnet, ist offen.
+**Stand 17.11.2026: baut fehlerfrei für den Simulator (Xcode 27.2), ist aber
+noch nie gestartet worden.** Ob die App auf dem iPhone startet und im
+Hintergrund aufzeichnet, ist offen.
 
 ## Aufbau
 
