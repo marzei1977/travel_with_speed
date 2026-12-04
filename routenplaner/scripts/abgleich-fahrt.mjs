@@ -5,6 +5,7 @@
 //   node routenplaner/scripts/abgleich-fahrt.mjs fahrt.gpx [korridor] [--wunsch 150]
 //        [--toleranz 0] [--stand fahrttag|aktuell|<commit>] [--csv datei]
 //        [--lkw 15] [--dichte 4] [--spur3 0.1] [--anlage 0.2] [--spuren osm|bast]
+//        [--wetter aus]
 //
 // Ohne Korridor wird der genommen, auf dem die meisten Kilometer der Fahrt
 // liegen. Verglichen wird nur, was auf einer hinterlegten Route liegt – der
@@ -24,6 +25,14 @@
 //
 // Die Schalter --lkw, --dichte, --spur3 und --anlage überschreiben einzelne
 // Koeffizienten, um Alternativen durchzurechnen, ohne den Code anzufassen.
+//
+// Wetter: Je Kilometer wird der Niederschlag der Stunde bei Open-Meteo geholt
+// (Orte auf 0,25° gerundet, Uhrzeit stundengenau – das geht dafür an den
+// Dienst). Nässe war bei den ersten fünf Fahrten der stärkste Einfluss, den die
+// Verkehrsdaten nicht kennen: Der Anteil freie Bahn fiel von 37 % auf 7 %,
+// das Modell lag dort 10 km/h zu hoch. Belegt ist das bisher nur mit leichtem
+// Regen und im Wesentlichen einer Fahrt – deshalb steht es hier als Auswertung
+// und noch nicht im Modell. --wetter aus lässt die Abfrage weg.
 
 import { readFile, writeFile, mkdtemp, rm } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
@@ -36,7 +45,7 @@ const HIER = dirname(fileURLToPath(import.meta.url));
 const REPO = join(HIER, "..", "..");
 
 const args = process.argv.slice(2);
-const SCHALTER = ["--wunsch", "--toleranz", "--stand", "--csv", "--lkw", "--dichte", "--spur3", "--anlage", "--spuren"];
+const SCHALTER = ["--wunsch", "--toleranz", "--stand", "--csv", "--lkw", "--dichte", "--spur3", "--anlage", "--spuren", "--wetter"];
 const opt = {}, frei = [];
 for (let i = 0; i < args.length; i++) {
   if (SCHALTER.includes(args[i])) opt[args[i].slice(2)] = args[++i];
@@ -254,6 +263,59 @@ for (const r of fahrbar) {
   });
 }
 
+// --- Wetter je Kilometer -----------------------------------------------------
+// Niederschlag der Stunde am Ort, auf 0,25° gerundet (das Wettermodell rechnet
+// ohnehin in rund 25 km). "nass" heißt: es regnet in dieser Stunde, oder in der
+// Stunde davor kam mehr als ein Hauch. "feucht" heißt: trocken von oben, aber in
+// den sechs Stunden davor hat es geregnet – auch dort fiel der Anteil freie Bahn
+// schon auf die Hälfte (37 % -> 17 %). Ältere Fahrten kommen aus dem Archiv, das
+// rund fünf Tage nachläuft; jüngere aus dem Vorhersagedienst, der die
+// vergangenen Tage ebenfalls ausliefert.
+const WETTER_GRENZE_NASS = 0.1, WETTER_GRENZE_VORSTUNDE = 0.2, WETTER_GRENZE_FEUCHT = 0.3;
+let wetterText = "nicht abgefragt (--wetter aus)";
+if (opt.wetter !== "aus" && zeilen.length) {
+  const r4 = (x) => (Math.round(x * 4) / 4).toFixed(2);
+  const proTag = new Map();
+  for (const z of zeilen) {
+    z.wetterTag = datumKey(z.zeit);
+    z.wetterOrt = `${r4(z.lat)},${r4(z.lon)}`;
+    if (!proTag.has(z.wetterTag)) proTag.set(z.wetterTag, new Set());
+    proTag.get(z.wetterTag).add(z.wetterOrt);
+  }
+  const reihen = new Map();
+  try {
+    for (const [tag, orte] of proTag) {
+      const liste = [...orte];
+      const alterTage = (Date.now() - new Date(tag).getTime()) / 86400_000;
+      const basis = alterTage > 7 ? "https://archive-api.open-meteo.com/v1/archive" : "https://api.open-meteo.com/v1/forecast";
+      // Ab Mitternacht des Vortags, damit die Stunden vor einer frühen Abfahrt mit drin sind.
+      const vortag = datumKey(new Date(new Date(tag).getTime() - 86400_000));
+      const url = `${basis}?latitude=${liste.map((o) => o.split(",")[0]).join(",")}` +
+        `&longitude=${liste.map((o) => o.split(",")[1]).join(",")}` +
+        `&start_date=${vortag}&end_date=${tag}&hourly=precipitation&timezone=Europe%2FBerlin`;
+      const res = await fetch(url, { headers: { "User-Agent": "freie-bahn-abgleich" } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      let j = await res.json();
+      if (!Array.isArray(j)) j = [j];
+      liste.forEach((o, i) => reihen.set(`${tag}|${o}`, j[i].hourly.precipitation));
+    }
+    for (const z of zeilen) {
+      const p = reihen.get(`${z.wetterTag}|${z.wetterOrt}`);
+      const i = 24 + z.zeit.getHours(); // Index 0–23 ist der Vortag
+      const mm = (k) => p?.[k] ?? 0;
+      z.regen = mm(i);
+      const davor6 = [1, 2, 3, 4, 5, 6].reduce((s, k) => s + mm(i - k), 0);
+      z.fahrbahn = z.regen >= WETTER_GRENZE_NASS || mm(i - 1) >= WETTER_GRENZE_VORSTUNDE ? "nass"
+        : davor6 >= WETTER_GRENZE_FEUCHT ? "feucht" : "trocken";
+    }
+    wetterText = "Open-Meteo, Niederschlag je Stunde";
+  } catch (err) {
+    // Ohne Wetter geht die Auswertung trotzdem – nur die Wetterzeilen fehlen.
+    for (const z of zeilen) delete z.fahrbahn;
+    wetterText = `nicht verfügbar (${err.message})`;
+  }
+}
+
 // --- Ausgabe -----------------------------------------------------------------
 const fmt = (h) => `${Math.floor(Math.round(h * 60) / 60)}h${String(Math.round(h * 60) % 60).padStart(2, "0")}`;
 function zeile(name, a) {
@@ -281,9 +343,21 @@ for (const [k, a] of gruppen((z) => z.klasse === "unbegrenzt" ? `${z.ab}, ${z.sp
 console.log("\nNach Stunde");
 for (const [k, a] of gruppen((z) => `${z.uhr.slice(0, 2)} Uhr`)) zeile(k, a);
 
+console.log(`\nNach Fahrbahn (Wetter: ${wetterText})`);
+if (zeilen.some((z) => z.fahrbahn)) {
+  const reihenfolge = ["trocken", "feucht", "nass"];
+  for (const f of reihenfolge) zeile(f, zeilen.filter((z) => z.fahrbahn === f));
+  console.log("  nur unbegrenzt ohne Anzeige:");
+  for (const f of reihenfolge) zeile(`  ${f}`, zeilen.filter((z) => z.fahrbahn === f && z.klasse === "unbegrenzt"));
+  const max = Math.max(...zeilen.map((z) => z.regen));
+  if (zeilen.some((z) => z.fahrbahn === "nass"))
+    console.log(`  Stärkster Regen auf der Strecke: ${max.toFixed(1)} mm/h${max < 1 ? " – nur leichter Regen" : ""}`);
+}
+
 if (opt.csv) {
-  const kopf = "km;autobahn;klasse;spuren;baustelle_limit;gefahren_kmh;modell_kmh;uhrzeit;lat;lon";
-  const text = [kopf, ...zeilen.map((z) => [z.km, z.ab, z.klasse, z.spuren, z.bwLimit ?? "", z.v, Math.round(z.modell), z.uhr, z.lat, z.lon].join(";"))].join("\n") + "\n";
+  const kopf = "km;autobahn;klasse;spuren;baustelle_limit;gefahren_kmh;modell_kmh;uhrzeit;lat;lon;fahrbahn;regen_mm";
+  const text = [kopf, ...zeilen.map((z) => [z.km, z.ab, z.klasse, z.spuren, z.bwLimit ?? "", z.v, Math.round(z.modell), z.uhr, z.lat, z.lon,
+    z.fahrbahn ?? "", z.regen ?? ""].join(";"))].join("\n") + "\n";
   await writeFile(opt.csv, text, "utf8");
   console.log(`\nCSV geschrieben: ${opt.csv} (${zeilen.length} Kilometer)`);
 }

@@ -82,7 +82,8 @@ node routenplaner/scripts/dev-server.mjs   # -> http://localhost:8731/routenplan
 node routenplaner/scripts/vergleich-fahrt.mjs fahrt.gpx --csv /tmp/v.csv [--pause 180]
 
 # Aufgezeichnete Fahrt kilometerweise gegen das Modell: real vs. gerechnet, nach
-# Streckenart, Autobahn × Fahrstreifen und Stunde. Nimmt Routen und Baustellen
+# Streckenart, Autobahn × Fahrstreifen, Stunde und Fahrbahn (trocken/feucht/nass,
+# Niederschlag von Open-Meteo; --wetter aus ohne Netz). Nimmt Routen und Baustellen
 # vom Fahrttag aus der Git-Historie; --lkw/--dichte/--spur3/--anlage zum Probieren.
 node routenplaner/scripts/abgleich-fahrt.mjs "Strecken GPS/fahrt.gpx" [korridor] [--stand aktuell]
 ```
@@ -164,8 +165,18 @@ Verkehr und Beschleunigen doppelt ab.
 - Der LKW-Abzug ist nur auf A7, A3 und A8 belegt. Die A61 liegt werktags wieder
   deutlich hinten (Köln → München Mo 8 Uhr: 5 h 11 gegen 4 h 44 über A3/A9), und
   zwar allein wegen dieses Abzugs. **Eine Werktagsfahrt über die A61** fehlt.
-- A8 München → Ulm werktags tagsüber rechnet das Modell zu optimistisch
-  (146 statt 131–135 km/h, gut vier Minuten).
+- **Regen kennt das Modell nicht.** Bei Nässe sinkt der Anteil freie Bahn von
+  37 % auf 7 %; die −6 Minuten der Dienstagsfahrt liegen fast ganz auf den
+  nassen Kilometern (trocken +2). Ein Abschlag (−6,5 % nass, −5 % feucht) ist
+  nur an dieser einen Fahrt belegt – erst nach weiteren nassen Fahrten über die
+  Regenvorhersage in den Planer nehmen. Details README, Abschnitt Wetter.
+- Das Wunschtempo-Feld fragt einen Kunstwert ab: gefahren werden bei freier Bahn
+  ~171 (GPS, ≈180 Tacho), eingetragen werden muss 150. Vorschlag: Feld als
+  „Tempo bei freier Bahn (Tacho)" mit Vorgabe 180, intern umgerechnet. Ein
+  Zwei-Zustände-Modell (Anteil freie Bahn + Kolonnentempo aus BASt-Daten) war
+  nicht genauer als das heutige.
+- A8 München → Ulm am Montagvormittag rechnet das Modell zu optimistisch
+  (147 statt 135 km/h, trocken); der Dienstag dort war nass.
 - Frankfurt im Feierabendverkehr unter Wechselanzeige rechnet das Modell zu
   optimistisch (140 statt 124 km/h).
 - Schwächster Einzelwert: der Anlagen-Anteil 20 %.

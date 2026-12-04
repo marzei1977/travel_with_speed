@@ -657,6 +657,41 @@ mit wechselnden Steigungsstreifen (A45) kann die Spurzahl deshalb für die
 eigene Richtung falsch sein. Und OSM zählt mitunter Verflechtungsstreifen als
 Spur.
 
+### Wetter: Nässe nimmt die freie Bahn
+
+Die Auswertung der fünf Fahrten Sekunde für Sekunde (Dezember 2026) zeigt, dass
+auf unbegrenzten Abschnitten zwei Zustände wechseln: freie Bahn (immer rund
+171 km/h nach GPS, also etwa 180 auf dem Tacho) und Kolonne hinter einem
+Vorausfahrer. Das Reisetempo ergibt sich als
+`1/v = f/171 + (1−f)/v_Kolonne` mit dem Anteil freie Bahn `f`.
+
+Was die beiden Größen bestimmt, auf 1.387 km in 5-km-Abschnitten:
+
+| Einfluss | Anteil freie Bahn | Kolonne |
+|---|---|---|
+| Spuren 2 / 3 | 27 % / 35 % | **115 / 135** |
+| Dichte über ~1.000 Kfz/Spur/h | sinkt (39 % → 17 %) | bleibt |
+| LKW-Anteil, Dunkelheit | kein belastbares Muster | bleibt |
+| **trocken / feucht / Regen** | **37 % / 17 % / 7 %** | 127 / 131 / 130 |
+
+Nässe wirkt stärker als jede Größe aus den Verkehrsdaten. Ein Modell, das `f`
+und Kolonne aus Dichte, LKW und Spuren schätzt, sagte die Fahrten nicht besser
+voraus als das heutige (je Fahrt 6,3 statt 3,5 Minuten, jeweils an den anderen
+vier eingestellt). Ein Regenabschlag auf das heutige Modell (−6,5 % nass,
+−5 % feucht) senkte die Abweichung dagegen auf 1,8 Minuten. Er ist allerdings
+an denselben Fahrten eingestellt und stützt sich fast nur auf die
+Dienstagsfahrt: Dort liegt das Modell auf trockener Fahrbahn bei +2 Minuten, auf
+nasser bei −6 – der Fehler, der bisher der A8 im Feierabendverkehr zugerechnet
+wurde, ist zum größten Teil Regen. Am 15.11. bestätigt sich das nicht (nasse
+Kilometer dort eher schneller als gerechnet). Gemessen ist nur leichter Regen
+bis 0,4 mm/h.
+
+Deshalb steht das Wetter vorerst nur in der Auswertung, nicht im Modell:
+`abgleich-fahrt.mjs` holt für jeden Kilometer den Niederschlag der Stunde bei
+Open-Meteo (Ort auf 0,25° gerundet) und weist trocken, feucht und nass getrennt
+aus; `--wetter aus` lässt die Abfrage weg. Mit weiteren nassen Fahrten lässt
+sich der Abschlag prüfen, bevor er über die Regenvorhersage in den Planer kommt.
+
 ## Annahmen & bekannte Grenzen
 
 - **Stundenverteilung ist eine Modellannahme.** Die BASt liefert Tagessummen je
