@@ -59,6 +59,9 @@
 
   /* Ablagefeld */
   .drop {
+    /* label ist von Haus aus inline – in WebKit zerfällt der Rahmen dann um
+       das strong-Element (in der iPhone-App gesehen). */
+    display: block;
     border: 2px dashed var(--hairline); border-radius: var(--r-card);
     padding: 2.5rem 1.5rem; text-align: center; cursor: pointer; transition: .18s;
     background: var(--surface);
@@ -419,7 +422,8 @@
         if (t.bis - t.von >= 2) fahrt.push(t);
       }
     }
-    if (!fahrt.length) return { punkte: [], ausreisser, verworfen: alle.length, fahrH: 0, reiseH: 0 };
+    if (!fahrt.length) return { punkte: [], ausreisser, verworfen: alle.length, fahrH: 0, reiseH: 0,
+                                laengsterKm: Math.max(0, ...bloecke.map((b) => b.km)) };
     const punkte = [];
     for (const b of fahrt) for (let i = b.von; i <= b.bis; i++)
       punkte.push({ ...rein[i], blockStart: i === b.von });
@@ -1016,8 +1020,13 @@
   async function werteAus(alle) {
     try {
       if (alle.length < 20) throw new Error(`Nur ${alle.length} Punkte mit Zeitstempel gefunden – zu wenig.`);
-      const { punkte, ausreisser, verworfen, fahrH, reiseH, bloecke } = fahrtHerausloesen(alle);
-      if (punkte.length < 20) throw new Error("Keine zusammenhängende Fahrt in der Aufzeichnung gefunden.");
+      const { punkte, ausreisser, verworfen, fahrH, reiseH, bloecke, laengsterKm } = fahrtHerausloesen(alle);
+      if (punkte.length < 20) {
+        throw new Error(laengsterKm != null && laengsterKm < MIN_BLOCK_KM
+          ? `Zu kurz für eine Auswertung: das längste Stück am Stück misst ${laengsterKm.toFixed(1).replace(".", ",")} km, ` +
+            `ausgewertet wird ab ${MIN_BLOCK_KM} km.`
+          : "Keine zusammenhängende Fahrt in der Aufzeichnung gefunden.");
+      }
       await ladeRaster();
       const kms = proKilometer(punkte);
       if (!kms.length) throw new Error("Strecke zu kurz für eine Auswertung.");

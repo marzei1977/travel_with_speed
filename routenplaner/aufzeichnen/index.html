@@ -387,7 +387,7 @@
           id: lauf.id, start: lauf.start, ende: Date.now(),
           punkte: lauf.punkte, meter: Math.round(lauf.meter), offen: false,
         });
-        zeigeStatus("gut", `${lauf.punkte} Punkte über ${(lauf.meter / 1000).toFixed(1)} km gesichert`);
+        zeigeStatus("gut", `${lauf.punkte} Punkte über ${(lauf.meter / 1000).toFixed(1).replace(".", ",")} km gesichert`);
         hinweis("");
       } else {
         await loesche(lauf.id);

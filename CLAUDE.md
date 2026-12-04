@@ -49,8 +49,10 @@ die bessere Antwort als eigene Abfragen.
 - `routenplaner/plattform.js` – einzige Stelle, die zwischen Browser und nativer
   Hülle unterscheidet: Ortung (Browser `watchPosition`, Hülle Hintergrund-Plugin)
   und Datenquelle (Hülle: Live-Seite, ohne Netz das Eingepackte)
-- `app/` – Capacitor-Hülle fürs iPhone (`app/README.md`). **Baut für den
-  Simulator, lief aber noch nie** (weder Simulator noch iPhone). Die Hülle liefert für Adressen ohne Dateiname immer die
+- `app/` – Capacitor-Hülle fürs iPhone (`app/README.md`). **Läuft im
+  Simulator samt Aufzeichnung bei gesperrtem Bildschirm; auf einem echten
+  iPhone noch nicht.** Ohne Bundler gibt es kein `Capacitor.registerPlugin` –
+  `plattform.js` nutzt `nativeCallback`/`nativePromise` der Bridge. Die Hülle liefert für Adressen ohne Dateiname immer die
   Startseite – **Seitenlinks deshalb immer mit `index.html`**. Nach Änderungen
   an der Web-App `npx cap sync ios`
 - `routenplaner/sw.js` + `manifest.webmanifest` – installierbare Web-App (PWA).

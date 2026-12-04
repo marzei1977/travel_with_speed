@@ -25,12 +25,12 @@ eine bewusste Wahl verlangt.
 - Lokal auf dem Gerät, kein Konto.
 - Auswahl per Tipp statt Eingabe; danach läuft die freie Suche wie bisher.
 
-### 2. Fahrten mitschneiden – *vorbereitet, noch nie gebaut*
+### 2. Fahrten mitschneiden – *läuft im Simulator, iPhone offen*
 
-- **Stand 16.11.2026:** Das Capacitor-Projekt liegt in `app/`, der Tracker nutzt
-  in der Hülle das Plugin für Hintergrund-Ortung, die Daten kommen dort von der
-  Live-Seite. Im Browser geprüft; **auf einem iPhone noch nicht gelaufen**, weil
-  Xcode fehlt. Bauanleitung und Prüfliste: `app/README.md`.
+- **Stand 5.12.2026:** Das Capacitor-Projekt liegt in `app/`. Im Simulator
+  zeichnet es auch bei gesperrtem Bildschirm lückenlos auf, die Daten kommen von
+  der Live-Seite. **Auf einem echten iPhone noch nicht gelaufen.** Bauanleitung
+  und Prüfliste: `app/README.md`.
 
 - Der Tracker existiert als Webseite (`routenplaner/aufzeichnen/`), bekommt im
   Hintergrund aber keinen Standort. Für die Aufzeichnung bei gesperrtem

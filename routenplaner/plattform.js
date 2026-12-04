@@ -35,8 +35,19 @@
   // ({ coords: { latitude, longitude, accuracy, altitude, speed }, timestamp }),
   // Fehler als { abgelehnt: true|false, wartet: true|false }.
   // starten() liefert eine Funktion, die die Ortung beendet.
+  // Ohne Bundler fehlt @capacitor/core und damit Capacitor.registerPlugin. Die
+  // native Bridge bietet aber nativeCallback/nativePromise – darüber direkt.
+  // nativeCallback liefert die Rückruf-Kennung sofort; das Plugin nutzt sie als
+  // Kennung des Watchers. Fehler kommen als zweites Argument.
+  const PLUGIN = "BackgroundGeolocation";
   let plugin = null;
-  const ortungsPlugin = () => plugin || (plugin = cap.registerPlugin("BackgroundGeolocation"));
+  const ortungsPlugin = () => plugin || (plugin = typeof cap.registerPlugin === "function"
+    ? cap.registerPlugin(PLUGIN)
+    : {
+        addWatcher: async (opt, rueckruf) => cap.nativeCallback(PLUGIN, "addWatcher", opt, rueckruf),
+        removeWatcher: (opt) => cap.nativePromise(PLUGIN, "removeWatcher", opt),
+        openSettings: () => cap.nativePromise(PLUGIN, "openSettings", {}),
+      });
 
   const ortung = {
     hintergrund: nativ,

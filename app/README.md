@@ -4,9 +4,19 @@ Native Hülle um die Web-App in `../routenplaner`. Sie bringt genau eines mit,
 das der Browser nicht kann: **Ortung im Hintergrund** – die Aufzeichnung läuft
 bei gesperrtem Bildschirm weiter.
 
-**Stand 17.11.2026: baut fehlerfrei für den Simulator (Xcode 27.2), ist aber
-noch nie gestartet worden.** Ob die App auf dem iPhone startet und im
-Hintergrund aufzeichnet, ist offen.
+**Stand 5.12.2026: läuft im Simulator (iPhone 18 Pro, iOS 27.2), auf einem
+echten iPhone noch nicht.** Im Simulator geprüft, mit vorgetäuschter Fahrt
+(144 km/h über `xcrun simctl location`):
+
+- Planer startet, holt die Live-Daten, rechnet Routen mit Fahrstreifen
+- Links zu Aufzeichnung und Auswertung führen auf die richtige Seite
+- Standortabfrage erscheint mit dem deutschen Text aus der `Info.plist`
+- Aufzeichnung läuft im Hintergrund und **bei gesperrtem Bildschirm** ohne
+  Lücke weiter (183 Punkte in 3:03 min, einer je Sekunde)
+- Fahrt bleibt über einen Neustart der App erhalten, Auswertung mit Karte geht
+
+Offen ist, was nur ein echtes Gerät zeigt: echtes GPS, Akkuverbrauch auf
+langer Fahrt, ob iOS die App nach Stunden im Hintergrund beendet.
 
 ## Aufbau
 
@@ -53,6 +63,18 @@ bei jedem Start frisch von der Live-Seite und nimmt die eingepackten nur ohne Ne
 - Läuft die Aufzeichnung bei gesperrtem Bildschirm lückenlos weiter? Prüfen über
   die Punktzahl und über die Auswertung der Fahrt.
 - Akkuverbrauch auf einer langen Fahrt.
+
+## Fallen
+
+- **`Capacitor.registerPlugin` gibt es ohne Bundler nicht.** Die Seiten laden
+  kein `@capacitor/core`; die native Bridge bietet nur `nativeCallback` und
+  `nativePromise`. `plattform.js` spricht das Plugin darüber an. Im Browser fiel
+  das nicht auf, erst im Simulator („cap.registerPlugin is not a function").
+- **Testfahrten im Simulator unter 5 km wertet die Auswertung nicht aus**
+  (`MIN_BLOCK_KM` in `fahrt/index.html`, gegen Rangieren und Parkplatzsuche).
+  Für einen vollständigen Test gut drei Minuten mit `--speed=40` fahren lassen.
+- **iCloud lagert Projektdateien aus** (siehe CLAUDE.md); dann hängt
+  `npx cap sync` ohne Meldung.
 
 ## Bekannte Grenzen
 
