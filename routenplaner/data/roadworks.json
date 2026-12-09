@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:04:32.504Z",
+  "updatedAt": "2026-12-09T01:58:57.571Z",
   "items": [
     {
       "id": "A9-roadworks-2026-052966--vi-bs.2026-11-30_18-45-00-000.devi-zus.2026-10-20_19-15-00-000_005.de59",
@@ -772,7 +772,7 @@
       "subtitle": " Halle/Leipzig -> Nürnberg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 08:00 bis zum 09.12.26 08:00 Uhr.",
+        "09.12.26 von 00:00 bis 08:00 Uhr",
         "",
         "A9: Halle/Leipzig -> Nürnberg, zwischen 3.7 km hinter AK Nürnberg und 0.9 km vor Brunn",
         "",
@@ -787,9 +787,10 @@
       "lengthKm": 0.3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T08:00",
-          "bis": "2026-12-09T08:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 480
         }
       ],
       "ausnahmen": [],
@@ -907,6 +908,73 @@
           "routeId": "a9-a14-a2",
           "segmentIndex": 239,
           "distanceMeters": 634
+        }
+      ]
+    },
+    {
+      "id": "A9-roadworks-2026-062522--vi-bs.2026-12-08_20-00-00-000_001.de0",
+      "ref": "A9",
+      "type": "roadworks",
+      "title": "A9 | Bayreuth/Kulmbach - Bad Berneck/Himmelkron",
+      "subtitle": " Nürnberg -> Halle/Leipzig",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 09:00 Uhr",
+        "",
+        "A9: Nürnberg -> Halle/Leipzig, zwischen 2.7 km hinter AD Bayreuth/Kulmbach und 0.1 km vor AS Bad Berneck/Himmelkron",
+        "",
+        "Länge: 0.7 km | Maximale Durchfahrtsbreite: 3.5 m",
+        "",
+        "A9 von BayreuthKulmbach (AD) nach Bad BerneckHimmelkron (AS) Bauwerksarbeiten"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": 0.7,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 540
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.04816188507525,
+        "lon": 11.616875704917852
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 243,
+          "distanceMeters": 964
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 244,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 245,
+          "distanceMeters": 9
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 246,
+          "distanceMeters": 334
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 247,
+          "distanceMeters": 1305
         }
       ]
     },
@@ -1587,6 +1655,73 @@
       ]
     },
     {
+      "id": "A9-roadworks-2026-063247--vi-bs.2026-12-08_23-00-00-000_001.de0",
+      "ref": "A9",
+      "type": "roadworks",
+      "title": "A9 | Leipzig-West/Merseburg - Köckern",
+      "subtitle": " Nürnberg -> Berlin",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
+        "",
+        "A9: Nürnberg -> Berlin, zwischen 5.8 km hinter AS Leipzig-West/Merseburg und 5.2 km vor Köckern",
+        "",
+        "Länge: 18.79 km | Max. 100 km/h | Maximale Durchfahrtsbreite: 12 m",
+        "",
+        "A9 Fahrbahn kehren"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 100,
+      "lengthKm": 18.79,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 51.3979691989655,
+        "lon": 12.181421273643497
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 414,
+          "distanceMeters": 1256
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 415,
+          "distanceMeters": 268
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 416,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 417,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 418,
+          "distanceMeters": 0
+        }
+      ]
+    },
+    {
       "id": "A9-roadworks-2026-029505--vi-bs.2026-08-02_05-00-00-000.devi-fbm.2026-06-22_21-00-00-000.de4",
       "ref": "A9",
       "type": "roadworks",
@@ -1933,266 +2068,6 @@
           "routeId": "a9-a14-a2",
           "segmentIndex": 396,
           "distanceMeters": 941
-        }
-      ]
-    },
-    {
-      "id": "A9-warning-INRIX--vi-avl.2026-12-08_15-54-00-000_013.de0",
-      "ref": "A9",
-      "type": "warning",
-      "title": "A9 | Lauf-Hersbruck - Wolfshöhe",
-      "subtitle": " Nürnberg -> Halle/Leipzig",
-      "description": [
-        "Beginn: 08.12.26 um 16:54 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:54",
-        "A9: Nürnberg -> Halle/Leipzig, zwischen 0.7 km hinter AS Lauf-Hersbruck und 1.6 km vor Wolfshöhe",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Durchschnittsgeschwindigkeit: 10 km/h",
-        "- Reisezeitverlust: 7 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:54",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.52205506721024,
-        "lon": 11.310822080378722
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 172,
-          "distanceMeters": 896
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 173,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 174,
-          "distanceMeters": 18
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 175,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 176,
-          "distanceMeters": 540
-        }
-      ]
-    },
-    {
-      "id": "A9-warning-INRIX--vi-avl.2026-12-08_15-17-00-000_012.de0",
-      "ref": "A9",
-      "type": "warning",
-      "title": "A9 | Trockau - Bayreuth-Süd",
-      "subtitle": " Nürnberg -> Halle/Leipzig",
-      "description": [
-        "Beginn: 08.12.26 um 16:17 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:17",
-        "A9: Nürnberg -> Halle/Leipzig, zwischen 10.5 km hinter AS Trockau und 2.2 km vor AS Bayreuth-Süd",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 28 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:17",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.882547811254405,
-        "lon": 11.588310172409681
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 224,
-          "distanceMeters": 793
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 225,
-          "distanceMeters": 15
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 226,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 227,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 228,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 229,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 230,
-          "distanceMeters": 882
-        }
-      ]
-    },
-    {
-      "id": "A9-warning-INRIX--vi-zus.2026-12-08_15-52-03-000.de0",
-      "ref": "A9",
-      "type": "warning",
-      "title": "A9 | Bad Lobenstein - Schleiz",
-      "subtitle": " Nürnberg -> Halle/Leipzig",
-      "description": [
-        "Beginn: 08.12.26 um 16:52 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 08.12.2026, 15:52",
-        "A9: Nürnberg -> Halle/Leipzig, zwischen 0.2 km hinter AS Bad Lobenstein und 0.5 km vor AS Schleiz",
-        "",
-        "Ereignismeldung:",
-        "- Unfall",
-        "- äußerst vorsichtig fahren",
-        "- Reisezeitverlust: 2 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:52",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.445755623268134,
-        "lon": 11.802322223983852
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 295,
-          "distanceMeters": 1484
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 296,
-          "distanceMeters": 533
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 297,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 298,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 299,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 300,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 301,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 302,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 303,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 304,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 305,
-          "distanceMeters": 31
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 306,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 307,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 308,
-          "distanceMeters": 23
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 309,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 310,
-          "distanceMeters": 610
         }
       ]
     },
@@ -2823,268 +2698,524 @@
       ]
     },
     {
-      "id": "A3-roadworks-2026-063016--vi-bs.2026-12-08_08-00-00-000_016.de0",
+      "id": "A3-roadworks-2026-063229--vi-bs.2026-12-08_20-00-00-000.devi-zus.2026-12-08_20-00-00-000_006.de3",
       "ref": "A3",
       "type": "roadworks",
-      "title": "A3 | Aurach - Kleinauweiher",
-      "subtitle": " Nürnberg -> Würzburg",
+      "title": "A3 | Kleinauweiher - Aurach",
+      "subtitle": " Würzburg -> Nürnberg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
         "",
-        "A3: Nürnberg -> Würzburg, zwischen 0.3 km hinter Aurach und 1.9 km vor Kleinauweiher",
+        "A3: Würzburg -> Nürnberg, zwischen 0.1 km hinter Kleinauweiher und 2.0 km vor Aurach",
         "",
-        "Länge: 0.4 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 7 m",
+        "Länge: 0.5 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 6.5 m",
         "",
-        "A3 von Aurach (Raststaette) nach Kleinauweiher (Parkplatz) Sonstiges-Rückbau Verbreiterung Tu.R Aurach B-Spur FR FFM"
+        "A3 von Lachgraben (Parkplatz) nach Kleinauweiher (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke BW 373a (Setzfandt) FR NBG"
       ],
       "isBlocked": false,
       "von": null,
       "bis": null,
-      "speedLimitKmh": 80,
-      "lengthKm": 0.4,
+      "speedLimitKmh": 60,
+      "lengthKm": 0.5,
       "windows": [
         {
           "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 49.58441711482087,
-        "lon": 10.92729744265676
+        "lat": 49.6040870034405,
+        "lon": 10.92784949686988
       },
       "affects": [
         {
-          "corridorId": "muenchen-koeln",
+          "corridorId": "koeln-muenchen",
           "routeId": "a3",
-          "segmentIndex": 191,
-          "distanceMeters": 995
+          "segmentIndex": 381,
+          "distanceMeters": 1177
         },
         {
-          "corridorId": "muenchen-koeln",
+          "corridorId": "koeln-muenchen",
           "routeId": "a3",
-          "segmentIndex": 192,
-          "distanceMeters": 0
+          "segmentIndex": 382,
+          "distanceMeters": 185
         },
         {
-          "corridorId": "muenchen-koeln",
+          "corridorId": "koeln-muenchen",
           "routeId": "a3",
-          "segmentIndex": 193,
-          "distanceMeters": 2
+          "segmentIndex": 383,
+          "distanceMeters": 19
         },
         {
-          "corridorId": "muenchen-koeln",
+          "corridorId": "koeln-muenchen",
           "routeId": "a3",
-          "segmentIndex": 194,
-          "distanceMeters": 602
+          "segmentIndex": 384,
+          "distanceMeters": 315
         },
         {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 191,
-          "distanceMeters": 995
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 192,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 193,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 194,
-          "distanceMeters": 602
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 191,
-          "distanceMeters": 995
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 192,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 193,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 194,
-          "distanceMeters": 602
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 191,
-          "distanceMeters": 995
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 192,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 193,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 194,
-          "distanceMeters": 602
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 385,
+          "distanceMeters": 1312
         }
       ]
     },
     {
-      "id": "A3-roadworks-2026-063019--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_009.de3",
+      "id": "A3-roadworks-2026-063229--vi-bs.2026-12-08_20-00-00-000.devi-zus.2026-12-08_20-00-00-000_006.de1",
       "ref": "A3",
       "type": "roadworks",
-      "title": "A3 | Wasserberndorf - Geiselwind",
+      "title": "A3 | Kleinauweiher - Aurach",
+      "subtitle": " Würzburg -> Nürnberg",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
+        "",
+        "A3: Würzburg -> Nürnberg, zwischen 0.1 km hinter Kleinauweiher und 2.0 km vor Aurach",
+        "",
+        "Länge: 0.5 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 7 m",
+        "",
+        "A3 von Lachgraben (Parkplatz) nach Kleinauweiher (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke BW 373a (Setzfandt) FR NBG"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 60,
+      "lengthKm": 0.5,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.6040870034405,
+        "lon": 10.92784949686988
+      },
+      "affects": [
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 381,
+          "distanceMeters": 1177
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 382,
+          "distanceMeters": 185
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 383,
+          "distanceMeters": 19
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 384,
+          "distanceMeters": 315
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 385,
+          "distanceMeters": 1312
+        }
+      ]
+    },
+    {
+      "id": "A3-roadworks-2026-063223--vi-bs.2026-12-08_20-00-00-000.devi-bs.2026-12-08_20-00-00-000_005.de7",
+      "ref": "A3",
+      "type": "roadworks",
+      "title": "A3 | Lachgraben - Röhrhölzer",
       "subtitle": " Nürnberg -> Würzburg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
         "",
-        "A3: Nürnberg -> Würzburg, zwischen 1.8 km hinter Wasserberndorf und 1.4 km vor AS Geiselwind",
+        "A3: Nürnberg -> Würzburg, zwischen 0.3 km hinter Lachgraben und 1.7 km vor Röhrhölzer",
         "",
-        "Länge: 0.4 km | Maximale Durchfahrtsbreite: 10.75 m",
+        "Länge: 0.6 km | Maximale Durchfahrtsbreite: 6.5 m",
         "",
-        "A3 von Geiselwind (AS) nach Dreifrankenstein-Süd (Rastplatz) Vermessungsarbeiten-Bestandsmessung komplett inkl. Kanaldeckel u.sohle"
+        "A3 von Röhrhölzer (Parkplatz) nach Lachgraben (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke  BW 370a (Setzfandt) "
       ],
       "isBlocked": false,
       "von": null,
       "bis": null,
       "speedLimitKmh": null,
-      "lengthKm": 0.4,
+      "lengthKm": 0.6,
       "windows": [
         {
           "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 49.76743479670112,
-        "lon": 10.49954038260589
+        "lat": 49.624841194479885,
+        "lon": 10.919515142672529
       },
       "affects": [
         {
           "corridorId": "muenchen-koeln",
           "routeId": "a3",
-          "segmentIndex": 234,
-          "distanceMeters": 919
+          "segmentIndex": 196,
+          "distanceMeters": 601
         },
         {
           "corridorId": "muenchen-koeln",
           "routeId": "a3",
-          "segmentIndex": 235,
-          "distanceMeters": 1
+          "segmentIndex": 197,
+          "distanceMeters": 6
         },
         {
           "corridorId": "muenchen-koeln",
           "routeId": "a3",
-          "segmentIndex": 236,
-          "distanceMeters": 5
+          "segmentIndex": 198,
+          "distanceMeters": 2
         },
         {
           "corridorId": "muenchen-koeln",
           "routeId": "a3",
-          "segmentIndex": 237,
-          "distanceMeters": 682
+          "segmentIndex": 199,
+          "distanceMeters": 797
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a3-a7",
-          "segmentIndex": 234,
-          "distanceMeters": 919
+          "segmentIndex": 196,
+          "distanceMeters": 601
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a3-a7",
-          "segmentIndex": 235,
-          "distanceMeters": 1
+          "segmentIndex": 197,
+          "distanceMeters": 6
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a3-a7",
-          "segmentIndex": 236,
-          "distanceMeters": 5
+          "segmentIndex": 198,
+          "distanceMeters": 2
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a3-a7",
-          "segmentIndex": 237,
-          "distanceMeters": 682
+          "segmentIndex": 199,
+          "distanceMeters": 797
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 234,
-          "distanceMeters": 919
+          "segmentIndex": 196,
+          "distanceMeters": 601
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 235,
-          "distanceMeters": 1
+          "segmentIndex": 197,
+          "distanceMeters": 6
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 236,
-          "distanceMeters": 5
+          "segmentIndex": 198,
+          "distanceMeters": 2
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 237,
-          "distanceMeters": 682
+          "segmentIndex": 199,
+          "distanceMeters": 797
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
-          "segmentIndex": 234,
-          "distanceMeters": 919
+          "segmentIndex": 196,
+          "distanceMeters": 601
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
-          "segmentIndex": 235,
-          "distanceMeters": 1
+          "segmentIndex": 197,
+          "distanceMeters": 6
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
-          "segmentIndex": 236,
-          "distanceMeters": 5
+          "segmentIndex": 198,
+          "distanceMeters": 2
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
-          "segmentIndex": 237,
-          "distanceMeters": 682
+          "segmentIndex": 199,
+          "distanceMeters": 797
+        }
+      ]
+    },
+    {
+      "id": "A3-roadworks-2026-063223--vi-bs.2026-12-08_20-00-00-000.devi-bs.2026-12-08_20-00-00-000_005.de5",
+      "ref": "A3",
+      "type": "roadworks",
+      "title": "A3 | Lachgraben - Röhrhölzer",
+      "subtitle": " Nürnberg -> Würzburg",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
+        "",
+        "A3: Nürnberg -> Würzburg, zwischen 0.3 km hinter Lachgraben und 1.7 km vor Röhrhölzer",
+        "",
+        "Länge: 0.6 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 7 m",
+        "",
+        "A3 von Röhrhölzer (Parkplatz) nach Lachgraben (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke  BW 370a (Setzfandt) "
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 60,
+      "lengthKm": 0.6,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.624841194479885,
+        "lon": 10.919515142672529
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 196,
+          "distanceMeters": 601
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 197,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 198,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 199,
+          "distanceMeters": 797
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 196,
+          "distanceMeters": 601
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 197,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 198,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 199,
+          "distanceMeters": 797
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 196,
+          "distanceMeters": 601
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 197,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 198,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 199,
+          "distanceMeters": 797
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 196,
+          "distanceMeters": 601
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 197,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 198,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 199,
+          "distanceMeters": 797
+        }
+      ]
+    },
+    {
+      "id": "A3-roadworks-2026-063223--vi-bs.2026-12-08_20-00-00-000.devi-bs.2026-12-08_20-00-00-000_005.de3",
+      "ref": "A3",
+      "type": "roadworks",
+      "title": "A3 | Röhrhölzer - Lachgraben",
+      "subtitle": " Würzburg -> Nürnberg",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
+        "",
+        "A3: Würzburg -> Nürnberg, zwischen 1.6 km hinter Röhrhölzer und 0.6 km vor Lachgraben",
+        "",
+        "Länge: 0.4 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 6.5 m",
+        "",
+        "A3 von Röhrhölzer (Parkplatz) nach Lachgraben (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke  BW 370a (Setzfandt) "
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 60,
+      "lengthKm": 0.4,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.630992426736924,
+        "lon": 10.917456522939425
+      },
+      "affects": [
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 378,
+          "distanceMeters": 1081
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 379,
+          "distanceMeters": 85
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 380,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 381,
+          "distanceMeters": 514
+        }
+      ]
+    },
+    {
+      "id": "A3-roadworks-2026-063223--vi-bs.2026-12-08_20-00-00-000.devi-bs.2026-12-08_20-00-00-000_005.de1",
+      "ref": "A3",
+      "type": "roadworks",
+      "title": "A3 | Röhrhölzer - Lachgraben",
+      "subtitle": " Würzburg -> Nürnberg",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
+        "",
+        "A3: Würzburg -> Nürnberg, zwischen 1.6 km hinter Röhrhölzer und 0.6 km vor Lachgraben",
+        "",
+        "Länge: 0.4 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 7 m",
+        "",
+        "A3 von Röhrhölzer (Parkplatz) nach Lachgraben (Parkplatz) Bauwerksarbeiten-Nachprüfung Ü-Bauwerke  BW 370a (Setzfandt) "
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 60,
+      "lengthKm": 0.4,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.630992426736924,
+        "lon": 10.917456522939425
+      },
+      "affects": [
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 378,
+          "distanceMeters": 1081
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 379,
+          "distanceMeters": 85
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 380,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a3",
+          "segmentIndex": 381,
+          "distanceMeters": 514
         }
       ]
     },
@@ -3096,7 +3227,7 @@
       "subtitle": " Frankfurt -> Darmstadt",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A5: Frankfurt -> Darmstadt, zwischen 1.7 km hinter AS Frankfurt am Main-Niederrad und 0.9 km vor AS Frankfurt am Main-Flughafen-Nord",
         "",
@@ -3111,9 +3242,10 @@
       "lengthKm": 0.6,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -3161,97 +3293,6 @@
       ]
     },
     {
-      "id": "A3-roadworks-2026-063019--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_009.de1",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 | Geiselwind - Dreifrankenstein-Süd",
-      "subtitle": " Würzburg -> Nürnberg",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
-        "",
-        "A3: Würzburg -> Nürnberg, zwischen 0.3 km hinter AS Geiselwind und 2.0 km vor Dreifrankenstein-Süd",
-        "",
-        "Länge: 5.4 km | Maximale Durchfahrtsbreite: 10.75 m",
-        "",
-        "A3 von Geiselwind (AS) nach Dreifrankenstein-Süd (Rastplatz) Vermessungsarbeiten-Bestandsmessung komplett inkl. Kanaldeckel u.sohle"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 5.4,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.7695223671502,
-        "lon": 10.479699423654926
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 339,
-          "distanceMeters": 1032
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 340,
-          "distanceMeters": 38
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 341,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 342,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 343,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 344,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 345,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 346,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 347,
-          "distanceMeters": 576
-        }
-      ]
-    },
-    {
       "id": "A3-roadworks-2026-063167--vi-bs.2026-12-07_08-00-00-000.devi-zus.2026-12-07_08-00-00-000_024.de3",
       "ref": "A3",
       "type": "roadworks",
@@ -3259,7 +3300,6 @@
       "subtitle": " Würzburg -> Frankfurt",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 12:00 bis 18:00 Uhr",
         "09.12.26 von 12:00 bis 18:00 Uhr",
         "10.12.26 von 12:00 bis 17:00 Uhr",
         "",
@@ -3275,12 +3315,6 @@
       "speedLimitKmh": null,
       "lengthKm": 8,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 720,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -3798,7 +3832,7 @@
       "subtitle": " Frankfurt -> Würzburg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "09.12.26 20:00 bis zum 10.12.26 05:00 Uhr.",
         "",
         "A3: Frankfurt -> Würzburg, zwischen 0.5 km hinter AS Offenbach und 3.2 km vor AS Seligenstadt",
@@ -3814,9 +3848,10 @@
       "lengthKm": 12.45,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         },
         {
           "art": "zeitraum",
@@ -4166,7 +4201,7 @@
       "subtitle": " Frankfurt -> Würzburg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A3: Frankfurt -> Würzburg, zwischen 4.4 km hinter AS Frankfurt am Main-Süd und 0.9 km vor AK Offenbacher Kreuz",
         "",
@@ -4181,9 +4216,10 @@
       "lengthKm": 0.4,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -4347,6 +4383,115 @@
       ]
     },
     {
+      "id": "A3-roadworks-2026-061213--vi-bs.2026-12-08_20-00-00-000.devi-zus.2026-12-08_20-00-00-000.de1",
+      "ref": "A3",
+      "type": "roadworks",
+      "title": "A3 | Kelsterbach - Mönchhof-Dreieck",
+      "subtitle": " Frankfurt -> Köln",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 04:00 Uhr",
+        "",
+        "A3: Frankfurt -> Köln, zwischen 3.4 km hinter AS Kelsterbach und 0.8 km vor AD Mönchhof-Dreieck",
+        "",
+        "Länge: 0.1 km | Maximale Durchfahrtsbreite: 3.75 m",
+        "",
+        "A3 von Kelsterbach (AS) nach Mönchhof-Dreieck (AD) Leitungsarbeiten"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": 0.1,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 240
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.03063880671825,
+        "lon": 8.503612857543748
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 402,
+          "distanceMeters": 708
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 403,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 404,
+          "distanceMeters": 192
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a3",
+          "segmentIndex": 405,
+          "distanceMeters": 1178
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 419,
+          "distanceMeters": 897
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 420,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 421,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 422,
+          "distanceMeters": 998
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 402,
+          "distanceMeters": 708
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 403,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 404,
+          "distanceMeters": 192
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 405,
+          "distanceMeters": 1178
+        }
+      ]
+    },
+    {
       "id": "A3-roadworks-2025-039265--vi-fbm.2026-11-12_20-00-00-000.devi-zus.2025-08-17_19-00-00-000_032.de242",
       "ref": "A3",
       "type": "roadworks",
@@ -4354,7 +4499,7 @@
       "subtitle": " Köln -> Frankfurt",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A3: Köln -> Frankfurt, zwischen 2.2 km hinter AS Kelsterbach und 0.1 km vor AS Frankfurt am Main-Flughafen",
         "",
@@ -4369,9 +4514,10 @@
       "lengthKm": 0.5,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -7576,7 +7722,6 @@
       "subtitle": " Frankfurt -> Köln",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "09.12.26 von 00:00 bis 02:00 Uhr",
         "10.12.26 von 00:00 bis 02:00 Uhr",
         "11.12.26 von 00:00 bis 02:00 Uhr",
         "",
@@ -7592,12 +7737,6 @@
       "speedLimitKmh": null,
       "lengthKm": 0.23,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-09",
-          "vonMin": 0,
-          "bisMin": 120
-        },
         {
           "art": "datum",
           "datum": "2026-12-10",
@@ -8180,7 +8319,6 @@
       "subtitle": " Köln -> Oberhausen",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:30 bis 18:00 Uhr",
         "09.12.26 von 07:30 bis 18:00 Uhr",
         "10.12.26 von 07:30 bis 18:00 Uhr",
         "11.12.26 von 07:30 bis 18:00 Uhr",
@@ -8197,12 +8335,6 @@
       "speedLimitKmh": null,
       "lengthKm": 7.9,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 450,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -8582,7 +8714,6 @@
       "subtitle": " AD Köln-Heumar (aus Richtung Köln-Ost)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 22:00 bis 24:00 Uhr",
         "09.12.26 von 22:00 bis 24:00 Uhr",
         "10.12.26 von 22:00 bis 24:00 Uhr",
         "11.12.26 von 22:00 bis 24:00 Uhr",
@@ -8599,12 +8730,6 @@
       "speedLimitKmh": null,
       "lengthKm": 0.49,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 1320,
-          "bisMin": 1440
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -8676,7 +8801,6 @@
       "subtitle": " AD Köln-Heumar (aus Richtung Königsforst)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 20:00 bis 22:00 Uhr",
         "09.12.26 von 20:00 bis 22:00 Uhr",
         "10.12.26 von 20:00 bis 22:00 Uhr",
         "",
@@ -8692,12 +8816,6 @@
       "speedLimitKmh": null,
       "lengthKm": 0.64,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 1200,
-          "bisMin": 1320
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -9163,7 +9281,6 @@
       "subtitle": " AS Kitzingen/Schwarzach (aus Richtung Haidt)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
         "09.12.26 von 08:00 bis 18:00 Uhr",
         "10.12.26 von 08:00 bis 18:00 Uhr",
         "11.12.26 von 08:00 bis 12:00 Uhr",
@@ -9180,12 +9297,6 @@
       "speedLimitKmh": null,
       "lengthKm": 0.39,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -9405,7 +9516,6 @@
       "subtitle": " AS Kitzingen/Schwarzach (aus Richtung Hunnenhügel)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
         "09.12.26 von 08:00 bis 18:00 Uhr",
         "10.12.26 von 08:00 bis 18:00 Uhr",
         "11.12.26 von 08:00 bis 12:00 Uhr",
@@ -9422,12 +9532,6 @@
       "speedLimitKmh": null,
       "lengthKm": 0.15,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -9548,394 +9652,6 @@
           "routeId": "a3-a1-a31",
           "segmentIndex": 259,
           "distanceMeters": 1199
-        }
-      ]
-    },
-    {
-      "id": "A3-roadworks-2026-062788--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_004.de3",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 Tiefbauarbeiten neben der Fahrbahn-Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR FFM",
-      "subtitle": " AS Höchstadt-Ost (aus Richtung Hummelberg)",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
-        "",
-        "Auffahrt auf die A3: AS Höchstadt-Ost (aus Richtung Hummelberg)",
-        "",
-        "Länge: 0.27 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 3.25 m",
-        "",
-        "A3 Tiefbauarbeiten neben der Fahrbahn-Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR FFM"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 60,
-      "lengthKm": 0.27,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.69944692775705,
-        "lon": 10.857117217925005
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 205,
-          "distanceMeters": 1217
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 206,
-          "distanceMeters": 239
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 207,
-          "distanceMeters": 37
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 208,
-          "distanceMeters": 567
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 205,
-          "distanceMeters": 1217
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 206,
-          "distanceMeters": 239
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 207,
-          "distanceMeters": 37
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 208,
-          "distanceMeters": 567
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 1217
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 239
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 37
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 567
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 1217
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 239
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 37
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 567
-        }
-      ]
-    },
-    {
-      "id": "A3-roadworks-2026-062788--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_004.de1",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 Tiefbauarbeiten neben der Fahrbahn-Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR FFM",
-      "subtitle": " AS Höchstadt-Ost (aus Richtung Hummelberg)",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
-        "",
-        "Abfahrt von der A3: AS Höchstadt-Ost (aus Richtung Hummelberg)",
-        "",
-        "Länge: 0.31 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 3.25 m",
-        "",
-        "A3 Tiefbauarbeiten neben der Fahrbahn-Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR FFM"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 60,
-      "lengthKm": 0.31,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.69992470306912,
-        "lon": 10.855254719677228
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 369,
-          "distanceMeters": 1021
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 370,
-          "distanceMeters": 49
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 371,
-          "distanceMeters": 26
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 372,
-          "distanceMeters": 812
-        }
-      ]
-    },
-    {
-      "id": "A3-roadworks-2026-062785--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_005.de3",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 von Höchstadt-Ost (AS) Tiefbauarbeiten neben der Fahrbahn- Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR NBG",
-      "subtitle": " AS Höchstadt-Ost (aus Richtung Steinknuck)",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
-        "",
-        "Auffahrt auf die A3: AS Höchstadt-Ost (aus Richtung Steinknuck)",
-        "",
-        "Länge: 0.2 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 3.25 m",
-        "",
-        "A3 von Höchstadt-Ost (AS) Tiefbauarbeiten neben der Fahrbahn- Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR NBG"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 60,
-      "lengthKm": 0.2,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.69927399241773,
-        "lon": 10.85390048342809
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 205,
-          "distanceMeters": 1270
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 206,
-          "distanceMeters": 288
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 205,
-          "distanceMeters": 1270
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 206,
-          "distanceMeters": 288
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 1270
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 288
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 1270
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 288
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        }
-      ]
-    },
-    {
-      "id": "A3-roadworks-2026-062785--vi-bs.2026-12-08_08-00-00-000.devi-zus.2026-12-08_08-00-00-000_005.de1",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 von Höchstadt-Ost (AS) Tiefbauarbeiten neben der Fahrbahn- Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR NBG",
-      "subtitle": " Würzburg -> Nürnberg",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 08:00 bis 18:00 Uhr",
-        "",
-        "Von A3: Würzburg -> Nürnberg, zwischen 3.6 km hinter AS Pommersfelden und AS Höchstadt-Ost nach Abfahrt von der A3: AS Höchstadt-Ost (aus Richtung Steinknuck)",
-        "",
-        "Länge: 0.39 km | Max. 60 km/h | Maximale Durchfahrtsbreite: 3.25 m",
-        "",
-        "A3 von Höchstadt-Ost (AS) Tiefbauarbeiten neben der Fahrbahn- Swarco Schilder Montage Bereich Abfahrt - Auffahrt AS-H. Ost FR NBG"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 60,
-      "lengthKm": 0.39,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 480,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.70244276385309,
-        "lon": 10.853408818675222
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 369,
-          "distanceMeters": 775
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 370,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 371,
-          "distanceMeters": 33
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 372,
-          "distanceMeters": 863
         }
       ]
     },
@@ -10694,328 +10410,7 @@
       ]
     },
     {
-      "id": "A3-warning-INRIX--vi-avl.2026-12-08_15-40-00-000_024.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Neunhof - Nürnberg/Behringersdorf",
-      "subtitle": " Würzburg -> Nürnberg",
-      "description": [
-        "Beginn: 08.12.26 um 16:40 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:40",
-        "A3: Würzburg -> Nürnberg, zwischen 4.2 km hinter Neunhof und 1.8 km vor AS Nürnberg/Behringersdorf",
-        "",
-        "Ereignismeldung:",
-        "- Langsamer Verkehr",
-        "- Durchschnittsgeschwindigkeit: 50 km/h",
-        "- Reisezeitverlust: 2 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:40",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.50682439732408,
-        "lon": 11.116513703311211
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 400,
-          "distanceMeters": 1376
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 401,
-          "distanceMeters": 376
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 402,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 403,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 404,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 405,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 406,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 407,
-          "distanceMeters": 962
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-avl.2026-12-08_15-06-00-000_010.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Obertshausen - Hanau",
-      "subtitle": " Frankfurt -> Würzburg",
-      "description": [
-        "Beginn: 08.12.26 um 16:06 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:06",
-        "A3: Frankfurt -> Würzburg, zwischen 0.3 km hinter AS Obertshausen und 0.7 km vor AS Hanau",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 40 km/h",
-        "- Reisezeitverlust: 3 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:06",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.06631379694976,
-        "lon": 8.831010368824202
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 197,
-          "distanceMeters": 984
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 198,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 200,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 202,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 203,
-          "distanceMeters": 253
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 204,
-          "distanceMeters": 1252
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 197,
-          "distanceMeters": 984
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 198,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 200,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 202,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 203,
-          "distanceMeters": 253
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 204,
-          "distanceMeters": 1252
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-avl.2026-12-08_15-46-00-000_013.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Frankfurt am Main-Süd - Offenbach",
-      "subtitle": " Frankfurt -> Würzburg",
-      "description": [
-        "Beginn: 08.12.26 um 16:46 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:46",
-        "A3: Frankfurt -> Würzburg, zwischen 3.4 km hinter AS Frankfurt am Main-Süd und 1.0 km vor AS Offenbach",
-        "",
-        "Ereignismeldung:",
-        "- Langsamer Verkehr",
-        "- Durchschnittsgeschwindigkeit: 45 km/h",
-        "- Reisezeitverlust: 1 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:46",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.06119176215403,
-        "lon": 8.695259611115462
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 187,
-          "distanceMeters": 1204
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 188,
-          "distanceMeters": 205
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 189,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 190,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 191,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 192,
-          "distanceMeters": 454
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 193,
-          "distanceMeters": 1450
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 187,
-          "distanceMeters": 1204
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 188,
-          "distanceMeters": 205
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 189,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 190,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 191,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 192,
-          "distanceMeters": 454
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 193,
-          "distanceMeters": 1450
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-08_15-30-00-758.de0",
+      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-09_01-51-01-079.de0",
       "ref": "A3",
       "type": "warning",
       "title": "A3 | Limburg-Süd - Idstein",
@@ -11257,1375 +10652,6 @@
           "routeId": "a8-a7",
           "segmentIndex": 136,
           "distanceMeters": 992
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-zus.2026-12-08_15-27-01-000.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Köln-Heumar - Köln-Ost",
-      "subtitle": " Frankfurt -> Köln",
-      "description": [
-        "Beginn: 08.12.26 um 16:27 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 08.12.2026, 15:27",
-        "A3: Frankfurt -> Köln, zwischen 0.7 km hinter AD Köln-Heumar und 0.6 km vor AK Köln-Ost",
-        "",
-        "Ereignismeldung:",
-        "- Unfall"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:27",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.929319646827885,
-        "lon": 7.054825859366189
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 566,
-          "distanceMeters": 645
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 567,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 568,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 569,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 570,
-          "distanceMeters": 62
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 583,
-          "distanceMeters": 831
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 584,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 585,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 586,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 587,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 566,
-          "distanceMeters": 645
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 567,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 568,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 569,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 570,
-          "distanceMeters": 62
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-avl.2026-12-08_15-17-00-000_017.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Solingen - Hilden",
-      "subtitle": " Köln -> Oberhausen",
-      "description": [
-        "Beginn: 08.12.26 um 16:17 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:17",
-        "A3: Köln -> Oberhausen, zwischen 2.0 km hinter AS Solingen und 0.9 km vor AK Hilden",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 40 km/h",
-        "- Reisezeitverlust: 5 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:17",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.13826995417807,
-        "lon": 6.971660757838723
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 606,
-          "distanceMeters": 781
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 607,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 608,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 609,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 610,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 611,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 612,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 613,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 614,
-          "distanceMeters": 438
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 615,
-          "distanceMeters": 1438
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-zus.2026-12-08_15-46-03-000.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Verkehrsmeldung",
-      "subtitle": " Würzburg -> Nürnberg",
-      "description": [
-        "Beginn: 08.12.26 um 16:46 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 08.12.2026, 15:46",
-        "Von A3: Würzburg -> Nürnberg, zwischen 0.4 km hinter AS Kitzingen/Schwarzach und AS Wiesentheid nach A3: Nürnberg -> Würzburg, zwischen AS Geiselwind und 0.8 km vor AK Biebelried",
-        "",
-        "Ereignismeldung:",
-        "- Fahrstreifen blockiert",
-        "- Unfall mit mehreren Fahrzeugen",
-        "- Einsatzfahrzeuge"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:46",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.78131013705934,
-        "lon": 10.214424772303367
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 246,
-          "distanceMeters": 521
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 247,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 248,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 249,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 250,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 251,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 252,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 253,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 254,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 255,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 256,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 257,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 258,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 259,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 260,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 261,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 262,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 263,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 264,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 265,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 266,
-          "distanceMeters": 290
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 267,
-          "distanceMeters": 1289
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 246,
-          "distanceMeters": 521
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 247,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 248,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 249,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 250,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 251,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 252,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 253,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 254,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 255,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 256,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 257,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 258,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 259,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 260,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 261,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 262,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 263,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 264,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 265,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 246,
-          "distanceMeters": 521
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 247,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 248,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 249,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 250,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 251,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 252,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 253,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 254,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 255,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 256,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 257,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 258,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 259,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 260,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 261,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 262,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 263,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 264,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 265,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 266,
-          "distanceMeters": 290
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 267,
-          "distanceMeters": 1289
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 246,
-          "distanceMeters": 521
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 247,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 248,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 249,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 250,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 251,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 252,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 253,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 254,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 255,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 256,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 257,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 258,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 259,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 260,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 261,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 262,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 263,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 264,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 265,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 266,
-          "distanceMeters": 290
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 267,
-          "distanceMeters": 1289
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-avl.2026-12-08_15-17-00-000_018.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Verkehrsmeldung",
-      "subtitle": " Würzburg -> Nürnberg",
-      "description": [
-        "Beginn: 08.12.26 um 16:17 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:17",
-        "Von A3: Würzburg -> Nürnberg, zwischen 6.2 km hinter AS Höchstadt-Ost und AK Fürth/Erlangen nach A3: Würzburg -> Nürnberg, zwischen AS Pommersfelden und 7.4 km vor AS Erlangen-West",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 38 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:17",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.65236561873941,
-        "lon": 10.89937652797274
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 185,
-          "distanceMeters": 818
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 186,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 188,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 189,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 191,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 192,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 193,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 194,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 195,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 196,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 197,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 198,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 200,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 202,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 203,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 204,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 205,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 206,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 185,
-          "distanceMeters": 818
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 186,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 188,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 189,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 191,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 192,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 193,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 194,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 195,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 196,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 197,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 198,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 200,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 202,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 203,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 204,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 205,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 206,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 185,
-          "distanceMeters": 818
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 185,
-          "distanceMeters": 818
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 186,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 188,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 189,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 191,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 192,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 193,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 194,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 195,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 196,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 197,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 198,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 200,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 202,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 203,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 204,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 624
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 185,
-          "distanceMeters": 818
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 186,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 188,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 189,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 191,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 192,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 193,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 194,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 195,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 196,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 197,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 198,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 199,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 200,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 201,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 202,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 203,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 204,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 205,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 206,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 207,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 208,
-          "distanceMeters": 624
         }
       ]
     },
@@ -13637,7 +11663,6 @@
       "subtitle": " Erfurt -> Kirchheimer Dreieck",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:00 bis 18:00 Uhr",
         "09.12.26 von 07:00 bis 18:00 Uhr",
         "",
         "A4: Erfurt -> Kirchheimer Dreieck, zwischen 2.2 km hinter Eisenach und 2.8 km vor Werratal",
@@ -13652,12 +11677,6 @@
       "speedLimitKmh": 80,
       "lengthKm": 0.2,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 420,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -13705,7 +11724,6 @@
       "subtitle": " Erfurt -> Kirchheimer Dreieck",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:00 bis 18:00 Uhr",
         "09.12.26 von 07:00 bis 18:00 Uhr",
         "",
         "A4: Erfurt -> Kirchheimer Dreieck, zwischen 2.3 km hinter Hörselgau und 0.3 km vor AS Waltershausen",
@@ -13720,12 +11738,6 @@
       "speedLimitKmh": 80,
       "lengthKm": 0.2,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 420,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -13773,7 +11785,6 @@
       "subtitle": " Erfurt -> Kirchheimer Dreieck",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:00 bis 18:00 Uhr",
         "09.12.26 von 07:00 bis 18:00 Uhr",
         "",
         "A4: Erfurt -> Kirchheimer Dreieck, zwischen 0.8 km hinter AS Gotha-Boxberg und 0.9 km vor Hörselgau",
@@ -13788,12 +11799,6 @@
       "speedLimitKmh": 80,
       "lengthKm": 0.3,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 420,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -16210,7 +14215,7 @@
       "subtitle": " Stuttgart -> München",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "09.12.26 20:00 bis zum 10.12.26 05:00 Uhr.",
         "10.12.26 20:00 bis zum 11.12.26 05:00 Uhr.",
         "",
@@ -16227,9 +14232,10 @@
       "lengthKm": 47.74,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         },
         {
           "art": "zeitraum",
@@ -17973,7 +15979,7 @@
       "subtitle": " München -> Stuttgart",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "09.12.26 20:00 bis zum 10.12.26 05:00 Uhr.",
         "10.12.26 20:00 bis zum 11.12.26 05:00 Uhr.",
         "",
@@ -17990,9 +15996,10 @@
       "lengthKm": 47.73,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         },
         {
           "art": "zeitraum",
@@ -19244,348 +17251,6 @@
           "routeId": "a61",
           "segmentIndex": 349,
           "distanceMeters": 720
-        }
-      ]
-    },
-    {
-      "id": "A8-warning-INRIX--vi-avl.2026-12-08_15-31-00-000_015.de0",
-      "ref": "A8",
-      "type": "warning",
-      "title": "A8 | Pforzheim-West - Pforzheim-Ost",
-      "subtitle": " Karlsruhe -> Stuttgart",
-      "description": [
-        "Beginn: 08.12.26 um 16:31 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:31",
-        "A8: Karlsruhe -> Stuttgart, zwischen 2.1 km hinter AS Pforzheim-West und 0.1 km vor AS Pforzheim-Ost",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 10 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:31",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.90823446333711,
-        "lon": 8.681131630493665
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 339,
-          "distanceMeters": 1264
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 340,
-          "distanceMeters": 265
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 341,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 342,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 343,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 344,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 345,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 346,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 347,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 348,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 349,
-          "distanceMeters": 739
-        }
-      ]
-    },
-    {
-      "id": "A8-warning-INRIX--vi-avl.2026-12-08_14-39-00-000_027.de0",
-      "ref": "A8",
-      "type": "warning",
-      "title": "A8 | Heimsheim - Pforzheim-Nord",
-      "subtitle": " Stuttgart -> Karlsruhe",
-      "description": [
-        "Beginn: 08.12.26 um 15:39 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 14:39",
-        "A8: Stuttgart -> Karlsruhe, zwischen 7.1 km hinter AS Heimsheim und 3.9 km vor AS Pforzheim-Nord",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Reisezeitverlust: 16 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T15:39",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.8625343159223,
-        "lon": 8.793803956245895
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 236,
-          "distanceMeters": 653
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 237,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 238,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 239,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 240,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 241,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 242,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 243,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 244,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 245,
-          "distanceMeters": 773
-        }
-      ]
-    },
-    {
-      "id": "A8-warning-INRIX--vi-avl.2026-12-08_15-34-00-000_015.de0",
-      "ref": "A8",
-      "type": "warning",
-      "title": "A8 | Stuttgart-Degerloch - Denkendorf",
-      "subtitle": " Stuttgart -> München",
-      "description": [
-        "Beginn: 08.12.26 um 16:34 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:34",
-        "A8: Stuttgart -> München, zwischen 1.5 km hinter AS Stuttgart-Degerloch und 0.8 km vor Denkendorf",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 28 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:34",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.69951532467442,
-        "lon": 9.18385495101156
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 389,
-          "distanceMeters": 891
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 390,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 391,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 392,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 393,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 394,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 395,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 396,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 397,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 398,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 399,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 400,
-          "distanceMeters": 813
-        }
-      ]
-    },
-    {
-      "id": "A8-warning-INRIX--vi-zus.2026-12-08_15-46-59-000.de0",
-      "ref": "A8",
-      "type": "warning",
-      "title": "A8 | Esslingen - Denkendorf",
-      "subtitle": " Stuttgart -> München",
-      "description": [
-        "Beginn: 08.12.26 um 16:46 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 08.12.2026, 15:46",
-        "A8: Stuttgart -> München, zwischen 0.1 km hinter AS Esslingen und 1.2 km vor Denkendorf",
-        "",
-        "Ereignismeldung:",
-        "- Unfall",
-        "- Reisezeitverlust: 1 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:46",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.69463412835582,
-        "lon": 9.284399017935382
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 397,
-          "distanceMeters": 558
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 398,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 399,
-          "distanceMeters": 241
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 400,
-          "distanceMeters": 1241
         }
       ]
     },
@@ -24304,115 +21969,6 @@
       ]
     },
     {
-      "id": "A7-roadworks-2026-063141--vi-fbm.2026-12-08_09-00-00-000.devi-zus.2026-12-08_09-00-00-000_007.de1",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Ottersbach - Kirchheim",
-      "subtitle": " Fulda -> Kassel",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 09:00 bis 18:00 Uhr",
-        "",
-        "A7: Fulda -> Kassel, zwischen 1.1 km hinter Ottersbach und 3.3 km vor Kirchheim",
-        "",
-        "Länge: 2.06 km | Maximale Durchfahrtsbreite: 4.5 m",
-        "",
-        "A7 von Ottersbach (Parkplatz) nach Kirchheim Änderung Verkehrsführung"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 2.06,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 540,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.79841425030867,
-        "lon": 9.541671097539144
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 404,
-          "distanceMeters": 1171
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 405,
-          "distanceMeters": 217
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 406,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 407,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 408,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 409,
-          "distanceMeters": 719
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 421,
-          "distanceMeters": 925
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 422,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 423,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 424,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 425,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 426,
-          "distanceMeters": 960
-        }
-      ]
-    },
-    {
       "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de169",
       "ref": "A7",
       "type": "roadworks",
@@ -25305,103 +22861,6 @@
           "routeId": "a9-a71-a7",
           "segmentIndex": 469,
           "distanceMeters": 1421
-        }
-      ]
-    },
-    {
-      "id": "A7-roadworks-2026-063141--vi-fbm.2026-12-08_09-00-00-000.devi-zus.2026-12-08_09-00-00-000_007.de3",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Hattenbacher Dreieck - Kirchheim",
-      "subtitle": " Fulda -> Kassel",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 09:00 bis 18:00 Uhr",
-        "",
-        "A7: Fulda -> Kassel, zwischen 1.1 km hinter AD Hattenbacher Dreieck und 1.8 km vor Kirchheim",
-        "",
-        "Länge: 1.5 km | Maximale Durchfahrtsbreite: 4.5 m",
-        "",
-        "A7 von Ottersbach (Parkplatz) nach Kirchheim Änderung Verkehrsführung"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 1.5,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 540,
-          "bisMin": 1080
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.813486229992286,
-        "lon": 9.54331647297613
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 407,
-          "distanceMeters": 280
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 408,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 409,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 410,
-          "distanceMeters": 226
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 411,
-          "distanceMeters": 1159
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 424,
-          "distanceMeters": 20
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 425,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 426,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 427,
-          "distanceMeters": 482
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 428,
-          "distanceMeters": 1403
         }
       ]
     },
@@ -32093,136 +29552,69 @@
       ]
     },
     {
-      "id": "A61-warning-INRIX--vi-avl.2026-12-08_15-54-00-000_012.de0",
+      "id": "A61-roadworks-2023-000045--vi-fbm.2026-12-08_20-00-00-000.devi-zus.2024-03-23_09-00-00-000_001.f.de173",
       "ref": "A61",
-      "type": "warning",
-      "title": "A61 | Auf dem Hahnen - Ludwigshafen",
-      "subtitle": " Koblenz -> Ludwigshafen",
+      "type": "roadworks",
+      "title": "A61 | Weilerswist - Bliesheim",
+      "subtitle": " Koblenz -> Mönchengladbach",
       "description": [
-        "Beginn: 08.12.26 um 16:54 Uhr",
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:54",
-        "A61: Koblenz -> Ludwigshafen, zwischen 1.3 km hinter Auf dem Hahnen und 1.7 km vor AK Ludwigshafen",
+        "A61: Koblenz -> Mönchengladbach, zwischen 3.1 km hinter AS Weilerswist und AK Bliesheim",
         "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 20 km/h",
-        "- Reisezeitverlust: 4 Minuten"
+        "Länge: 0.81 km | Maximale Durchfahrtsbreite: 3.75 m",
+        "",
+        "BW Merowingerstraße"
       ],
       "isBlocked": false,
-      "von": "2026-12-08T16:54",
+      "von": null,
       "bis": null,
       "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.506199045522955,
-        "lon": 8.31121024897745
-      },
-      "affects": [
+      "lengthKm": 0.81,
+      "windows": [
         {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 242,
-          "distanceMeters": 664
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 243,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 244,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 245,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 246,
-          "distanceMeters": 775
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
-      ]
-    },
-    {
-      "id": "A61-warning-INRIX--vi-avl.2026-12-08_15-21-00-000_017.de0",
-      "ref": "A61",
-      "type": "warning",
-      "title": "A61 | Auf dem Hahnen - Mutterstadt",
-      "subtitle": " Koblenz -> Speyer",
-      "description": [
-        "Beginn: 08.12.26 um 16:21 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:21",
-        "A61: Koblenz -> Speyer, zwischen 4.4 km hinter Auf dem Hahnen und 0.4 km vor AK Mutterstadt",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 40 km/h",
-        "- Reisezeitverlust: 3 Minuten (abnehmend)"
       ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:21",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 49.478740490618556,
-        "lon": 8.312295731878702
+        "lat": 50.767472247217775,
+        "lon": 6.831718704638286
       },
       "affects": [
         {
-          "corridorId": "koeln-muenchen",
+          "corridorId": "muenchen-koeln",
           "routeId": "a61",
-          "segmentIndex": 245,
-          "distanceMeters": 718
+          "segmentIndex": 553,
+          "distanceMeters": 864
         },
         {
-          "corridorId": "koeln-muenchen",
+          "corridorId": "muenchen-koeln",
           "routeId": "a61",
-          "segmentIndex": 246,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 247,
+          "segmentIndex": 554,
           "distanceMeters": 1
         },
         {
-          "corridorId": "koeln-muenchen",
+          "corridorId": "muenchen-koeln",
           "routeId": "a61",
-          "segmentIndex": 248,
-          "distanceMeters": 5
+          "segmentIndex": 555,
+          "distanceMeters": 12
         },
         {
-          "corridorId": "koeln-muenchen",
+          "corridorId": "muenchen-koeln",
           "routeId": "a61",
-          "segmentIndex": 249,
-          "distanceMeters": 5
+          "segmentIndex": 556,
+          "distanceMeters": 332
         },
         {
-          "corridorId": "koeln-muenchen",
+          "corridorId": "muenchen-koeln",
           "routeId": "a61",
-          "segmentIndex": 250,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 251,
-          "distanceMeters": 502
+          "segmentIndex": 557,
+          "distanceMeters": 1321
         }
       ]
     },
@@ -32234,7 +29626,7 @@
       "subtitle": " Bad Dürkheim -> Ludwigshafen",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 21:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "(Ende der Gesamtmaßnahme: 13.12.26)",
         "",
         "Von A650: Bad Dürkheim -> Ludwigshafen, zwischen AK Ludwigshafen und AS Ruchheim nach Abfahrt von der A650: AK Ludwigshafen (aus Richtung Maxdorf)",
@@ -32250,9 +29642,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T21:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -32295,7 +29688,7 @@
       "subtitle": " Bobelach (aus Richtung Sandberg)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 21:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "(Ende der Gesamtmaßnahme: 13.12.26)",
         "",
         "Abfahrt von der A61: Bobelach (aus Richtung Sandberg)",
@@ -32311,9 +29704,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T21:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -32362,7 +29756,7 @@
       "subtitle": " AK Ludwigshafen (aus Richtung Maxdorf)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 21:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "(Ende der Gesamtmaßnahme: 13.12.26)",
         "",
         "Auffahrt auf die A650: AK Ludwigshafen (aus Richtung Maxdorf)",
@@ -32378,9 +29772,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T21:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -32423,7 +29818,7 @@
       "subtitle": " Köln -> Krefeld",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 19:00 bis zum 09.12.26 06:00 Uhr.",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
         "",
         "A57: Köln -> Krefeld, zwischen 2.0 km hinter AS Köln-Bickendorf und 0.4 km vor AS Köln-Chorweiler",
         "",
@@ -32438,9 +29833,10 @@
       "lengthKm": 2.67,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T19:00",
-          "bis": "2026-12-09T06:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
@@ -32478,55 +29874,6 @@
           "routeId": "a3-a1-a31",
           "segmentIndex": 585,
           "distanceMeters": 2
-        }
-      ]
-    },
-    {
-      "id": "A57-warning-INRIX--vi-avl.2026-12-08_14-50-00-000_019.de0",
-      "ref": "A57",
-      "type": "warning",
-      "title": "A57 | Verkehrsmeldung",
-      "subtitle": " Krefeld -> Köln",
-      "description": [
-        "Beginn: 08.12.26 um 15:50 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 14:50",
-        "Von A57: Krefeld -> Köln, 0.1 km vor AS Köln-Ehrenfeld, aus Richtung Köln-Bickendorf; Abfahrt von der A57 in AS Köln-Ehrenfeld; nach Zufahrtsstraße L100NRW",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Durchschnittsgeschwindigkeit: 15 km/h",
-        "- Reisezeitverlust: 6 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T15:50",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.9604892707964,
-        "lon": 6.92716820384835
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 587,
-          "distanceMeters": 1481
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 588,
-          "distanceMeters": 490
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 589,
-          "distanceMeters": 296
         }
       ]
     },
@@ -33970,7 +31317,6 @@
       "subtitle": " Hamburg -> Osnabrück",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:00 bis 18:00 Uhr",
         "09.12.26 von 07:00 bis 18:00 Uhr",
         "10.12.26 von 07:00 bis 18:00 Uhr",
         "",
@@ -33986,12 +31332,6 @@
       "speedLimitKmh": null,
       "lengthKm": 14.69,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 420,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -35280,598 +32620,6 @@
       ]
     },
     {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_15-37-00-000_015.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Lövenich - Gleuel",
-      "subtitle": " Köln -> Euskirchen",
-      "description": [
-        "Beginn: 08.12.26 um 16:37 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:37",
-        "A1: Köln -> Euskirchen, zwischen 0.2 km hinter Lövenich und 1.5 km vor AS Gleuel",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 40 km/h",
-        "- Reisezeitverlust: 4 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:37",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.93595958736779,
-        "lon": 6.849100224821032
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 14,
-          "distanceMeters": 1151
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 15,
-          "distanceMeters": 151
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 16,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 17,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 18,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 19,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 20,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 21,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 22,
-          "distanceMeters": 970
-        }
-      ]
-    },
-    {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_12-43-00-000_007.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Köln-Nord - Leverkusener Brücke",
-      "subtitle": " Euskirchen -> Dortmund",
-      "description": [
-        "Beginn: 08.12.26 um 13:43 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 12:43",
-        "A1: Euskirchen -> Dortmund, zwischen 1.5 km hinter AK Köln-Nord und 0.4 km vor Leverkusener Brücke",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Durchschnittsgeschwindigkeit: 20 km/h",
-        "- Reisezeitverlust: 8 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T13:43",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.005055987228175,
-        "lon": 6.907316109670157
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 587,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 588,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 589,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 590,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 591,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 592,
-          "distanceMeters": 41
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 593,
-          "distanceMeters": 1039
-        }
-      ]
-    },
-    {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_14-58-00-000_010.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Leverkusen - Leverkusen-West",
-      "subtitle": " Dortmund -> Köln",
-      "description": [
-        "Beginn: 08.12.26 um 15:58 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 14:58",
-        "A1: Dortmund -> Köln, zwischen 0.3 km hinter AK Leverkusen und 0.1 km vor AK Leverkusen-West",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 35 km/h",
-        "- Reisezeitverlust: 2 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T15:58",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.04064087447876,
-        "lon": 7.003805737557813
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 596,
-          "distanceMeters": 343
-        }
-      ]
-    },
-    {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_10-36-00-000_012.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Uphusen/Bremen-Mahndorf - Bremen-Arsten",
-      "subtitle": " Hamburg -> Osnabrück",
-      "description": [
-        "Beginn: 08.12.26 um 11:36 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 10:36",
-        "A1: Hamburg -> Osnabrück, zwischen 1.3 km hinter AS Uphusen/Bremen-Mahndorf und 0.5 km vor AS Bremen-Arsten",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 21 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T11:36",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 53.027450485343415,
-        "lon": 8.944800381457494
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 735,
-          "distanceMeters": 284
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 736,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 737,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 738,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 739,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 740,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 741,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 742,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 743,
-          "distanceMeters": 823
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 752,
-          "distanceMeters": 24
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 753,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 754,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 755,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 756,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 757,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 758,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 759,
-          "distanceMeters": 83
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 760,
-          "distanceMeters": 1083
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 789,
-          "distanceMeters": 811
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 790,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 791,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 792,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 793,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 794,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 795,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 796,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 797,
-          "distanceMeters": 290
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 798,
-          "distanceMeters": 1288
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 751,
-          "distanceMeters": 184
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 752,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 753,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 754,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 755,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 756,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 757,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 758,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 759,
-          "distanceMeters": 923
-        }
-      ]
-    },
-    {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_14-49-00-000_015.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Oyten - Mahndorfer Marsch",
-      "subtitle": " Hamburg -> Osnabrück",
-      "description": [
-        "Beginn: 08.12.26 um 15:49 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 14:49",
-        "A1: Hamburg -> Osnabrück, zwischen 0.6 km hinter AS Oyten und Mahndorfer Marsch",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 11 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T15:49",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 53.05232188768857,
-        "lon": 9.022478050601622
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 735,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 736,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 737,
-          "distanceMeters": 712
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 752,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 753,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 754,
-          "distanceMeters": 966
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 789,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 790,
-          "distanceMeters": 16
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 791,
-          "distanceMeters": 183
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 792,
-          "distanceMeters": 1165
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 751,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 752,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 753,
-          "distanceMeters": 810
-        }
-      ]
-    },
-    {
-      "id": "A1-warning-INRIX--vi-avl.2026-12-08_15-09-00-000_021.de0",
-      "ref": "A1",
-      "type": "warning",
-      "title": "A1 | Verkehrsmeldung",
-      "subtitle": " Euskirchen -> Köln",
-      "description": [
-        "Beginn: 08.12.26 um 16:09 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:09",
-        "Von A1: Euskirchen -> Köln, 3.1 km vor AK Köln-Nord, aus Richtung Köln-Bocklemünd; in A1: AK Köln-Nord auf die A57 in Richtung Krefeld; nach A57: Köln -> Krefeld, 1.0 km vor AS Köln-Chorweiler, aus Richtung Köln-Nord",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Durchschnittsgeschwindigkeit: 25 km/h",
-        "- Reisezeitverlust: 7 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:09",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.98210229615178,
-        "lon": 6.853957939071598
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 587,
-          "distanceMeters": 873
-        }
-      ]
-    },
-    {
       "id": "A1-closure-2026-063244--vi-fbm.2026-12-08_20-00-00-000.devi-bs.2026-12-08_20-00-00-000_006.de4",
       "ref": "A1",
       "type": "closure-ramp",
@@ -35879,7 +32627,7 @@
       "subtitle": null,
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 20:00 bis zum 09.12.26 05:00 Uhr.",
+        "09.12.26 von 00:00 bis 05:00 Uhr",
         "(Ende der Gesamtmaßnahme: 09.12.26)",
         "",
         "Auffahrt auf die B6n (Autobahnzubringer Arsten)",
@@ -35895,9 +32643,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T20:00",
-          "bis": "2026-12-09T05:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -36726,7 +33475,6 @@
       "subtitle": " Walsrode -> Bremerhaven",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 von 07:00 bis 18:00 Uhr",
         "09.12.26 von 07:00 bis 18:00 Uhr",
         "10.12.26 von 07:00 bis 18:00 Uhr",
         "",
@@ -36742,12 +33490,6 @@
       "speedLimitKmh": null,
       "lengthKm": 43.2,
       "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-08",
-          "vonMin": 420,
-          "bisMin": 1080
-        },
         {
           "art": "datum",
           "datum": "2026-12-09",
@@ -38037,222 +34779,6 @@
           "routeId": "a9-a14-a2",
           "segmentIndex": 784,
           "distanceMeters": 803
-        }
-      ]
-    },
-    {
-      "id": "A28-warning-INRIX--vi-avl.2026-12-08_05-32-00-000_014.de0",
-      "ref": "A28",
-      "type": "warning",
-      "title": "A28 | Delmenhorst-Deichhorst - Hasbruch",
-      "subtitle": " Bremen -> Oldenburg",
-      "description": [
-        "Beginn: 08.12.26 um 06:32 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 05:32",
-        "A28: Bremen -> Oldenburg, zwischen 1.3 km hinter AS Delmenhorst-Deichhorst und 1.4 km vor Hasbruch",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 17 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T06:32",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 53.04608973306914,
-        "lon": 8.574881088399623
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 762,
-          "distanceMeters": 1052
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 763,
-          "distanceMeters": 58
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 764,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 765,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 766,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 767,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 768,
-          "distanceMeters": 57
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 769,
-          "distanceMeters": 1053
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 779,
-          "distanceMeters": 793
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 780,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 781,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 782,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 783,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 784,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 785,
-          "distanceMeters": 316
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 786,
-          "distanceMeters": 1306
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 817,
-          "distanceMeters": 587
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 818,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 819,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 820,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 821,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 822,
-          "distanceMeters": 15
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 823,
-          "distanceMeters": 523
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 778,
-          "distanceMeters": 952
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 779,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 780,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 781,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 782,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 783,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 784,
-          "distanceMeters": 156
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 785,
-          "distanceMeters": 1151
         }
       ]
     },
@@ -39861,274 +36387,323 @@
       ]
     },
     {
-      "id": "A31-warning-INRIX--vi-avl.2026-12-08_13-56-00-000_013.de0",
+      "id": "A31-roadworks-2026-063278--vi-bs.2026-12-08_00-00-00-000.devi-zus.2026-12-08_00-00-00-000.de1",
       "ref": "A31",
-      "type": "warning",
-      "title": "A31 | Holsterhausen - Lembeck",
-      "subtitle": " Oberhausen -> Gronau",
+      "type": "roadworks",
+      "title": "A31 Eingeschränkte Fahrbahn, Sicherung GST-Fahrzeug",
+      "subtitle": " AS Leer-West (aus Richtung Emstunnel)",
       "description": [
-        "Beginn: 08.12.26 um 14:56 Uhr",
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 08.12.26 um 00:00 Uhr",
+        "Ende: 15.12.26 um 00:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 15.12.26)",
         "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 13:56",
-        "A31: Oberhausen -> Gronau, zwischen 0.3 km hinter Holsterhausen und 0.1 km vor AS Lembeck",
+        "Auffahrt auf die A31: AS Leer-West (aus Richtung Emstunnel)",
         "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 41 Minuten (zunehmend)"
+        "Länge: 0.06 km | Maximale Durchfahrtsbreite: 4 m",
+        "",
+        "A31 Eingeschränkte Fahrbahn, Sicherung GST-Fahrzeug"
       ],
       "isBlocked": false,
-      "von": "2026-12-08T14:56",
-      "bis": null,
+      "von": "2026-12-08T00:00",
+      "bis": "2026-12-15T00:00",
       "speedLimitKmh": null,
-      "lengthKm": null,
+      "lengthKm": 0.06,
       "windows": [],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 51.686702036325336,
-        "lon": 6.921864991707192
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 678,
-          "distanceMeters": 893
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 679,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 680,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 681,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 682,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 683,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 684,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 685,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 686,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 687,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 688,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 689,
-          "distanceMeters": 817
-        }
-      ]
-    },
-    {
-      "id": "A31-warning-INRIX--vi-zus.2026-12-08_15-41-33-000.de0",
-      "ref": "A31",
-      "type": "warning",
-      "title": "A31 | Schermbeck - Im Elwen",
-      "subtitle": " Oberhausen -> Gronau",
-      "description": [
-        "Beginn: 08.12.26 um 16:41 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 08.12.2026, 15:41",
-        "A31: Oberhausen -> Gronau, zwischen 0.3 km hinter AS Schermbeck und 3.1 km vor Im Elwen",
-        "",
-        "Ereignismeldung:",
-        "- Fahrstreifen gesperrt",
-        "- Einsatzfahrzeuge durchlassen",
-        "- Reisezeitverlust: 32 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:41",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.70362787950973,
-        "lon": 6.925797365644781
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 680,
-          "distanceMeters": 798
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 681,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 682,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 683,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 684,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 685,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 686,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 687,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 688,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 689,
-          "distanceMeters": 662
-        }
-      ]
-    },
-    {
-      "id": "A31-warning-NLWF_2026_003923--vi-zus.2026-12-08_15-41-00-739.de0",
-      "ref": "A31",
-      "type": "warning",
-      "title": "A31 | Lingen - Lingen",
-      "subtitle": " Lingen (Ems) -> Meppen",
-      "description": [
-        "Beginn: 08.12.26 um 10:26 Uhr",
-        "",
-        "Ereignismeldung:",
-        "- Unfall",
-        "Vollsperrung",
-        "",
-        "A31: Lingen (Ems) -> Meppen, 9.0 km vor AS Lingen, aus Richtung Bergeler Feld West",
-        " ",
-        "Ereignisnummer: NLWF_2026_003923"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T10:26",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 52.40980021074827,
-        "lon": 7.255671169429363
+        "lat": 53.23610945198536,
+        "lon": 7.411780104444145
       },
       "affects": [
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
+          "segmentIndex": 837,
+          "distanceMeters": 515
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 838,
+          "distanceMeters": 122
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 839,
+          "distanceMeters": 452
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 840,
+          "distanceMeters": 1447
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 865,
+          "distanceMeters": 867
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 866,
+          "distanceMeters": 121
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 867,
+          "distanceMeters": 144
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 868,
+          "distanceMeters": 1089
+        }
+      ]
+    },
+    {
+      "id": "A31-warning-NLWF_2026_003933--vi-zus.2026-12-09_01-34-01-114.de0",
+      "ref": "A31",
+      "type": "warning",
+      "title": "A31 | Emsbüren - Lingen",
+      "subtitle": " Gronau -> Meppen",
+      "description": [
+        "Beginn: 08.12.26 um 21:00 Uhr",
+        "",
+        "Ereignismeldung:",
+        "- Fahrbahnschäden",
+        "Vollsperrung",
+        "",
+        "A31: Gronau -> Meppen, zwischen 1.7 km hinter AS Emsbüren und AS Lingen",
+        " ",
+        "Ereignisnummer: NLWF_2026_003933"
+      ],
+      "isBlocked": false,
+      "von": "2026-12-08T21:00",
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": null,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 52.37130061050693,
+        "lon": 7.251306157585152
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 732,
+          "distanceMeters": 822
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 733,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 734,
+          "distanceMeters": 7
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 735,
+          "distanceMeters": 8
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
           "segmentIndex": 736,
-          "distanceMeters": 1274
+          "distanceMeters": 7
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
           "segmentIndex": 737,
-          "distanceMeters": 274
+          "distanceMeters": 5
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
           "segmentIndex": 738,
-          "distanceMeters": 11
+          "distanceMeters": 0
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
           "segmentIndex": 739,
-          "distanceMeters": 725
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 740,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 741,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 742,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 743,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 744,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 745,
+          "distanceMeters": 7
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 746,
+          "distanceMeters": 7
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 747,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 748,
+          "distanceMeters": 743
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 760,
+          "distanceMeters": 1180
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 761,
+          "distanceMeters": 181
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 762,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 763,
+          "distanceMeters": 8
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 764,
+          "distanceMeters": 7
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
           "segmentIndex": 765,
-          "distanceMeters": 632
+          "distanceMeters": 6
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
           "segmentIndex": 766,
-          "distanceMeters": 5
+          "distanceMeters": 0
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
           "segmentIndex": 767,
-          "distanceMeters": 368
+          "distanceMeters": 1
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a3-a1-a31",
           "segmentIndex": 768,
-          "distanceMeters": 1363
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 769,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 770,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 771,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 772,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 773,
+          "distanceMeters": 5
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 774,
+          "distanceMeters": 6
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 775,
+          "distanceMeters": 7
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 776,
+          "distanceMeters": 385
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a3-a1-a31",
+          "segmentIndex": 777,
+          "distanceMeters": 1384
         }
       ]
     },
@@ -40596,6 +37171,97 @@
           "routeId": "a9-a71-a7",
           "segmentIndex": 316,
           "distanceMeters": 680
+        }
+      ]
+    },
+    {
+      "id": "A73-warning-INRIX--vi-avl.2026-12-09_01-40-00-000_008.de0",
+      "ref": "A73",
+      "type": "warning",
+      "title": "A73 | Untersiemau - Ebersdorf b.Coburg",
+      "subtitle": " Bamberg -> Suhl",
+      "description": [
+        "Beginn: 09.12.26 um 02:40 Uhr",
+        "",
+        "Angespannte Verkehrslage, seit 09.12.2026, 01:40",
+        "A73: Bamberg -> Suhl, zwischen 1.0 km hinter AS Untersiemau und 0.2 km vor AS Ebersdorf b.Coburg",
+        "",
+        "Ereignismeldung:",
+        "- Stockender Verkehr",
+        "- Durchschnittsgeschwindigkeit: 50 km/h",
+        "- Reisezeitverlust: 4 Minuten (zunehmend)"
+      ],
+      "isBlocked": false,
+      "von": "2026-12-09T02:40",
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": null,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.170892073272206,
+        "lon": 11.007872759469306
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 264,
+          "distanceMeters": 892
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 265,
+          "distanceMeters": 10
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 266,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 267,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 268,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 269,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 270,
+          "distanceMeters": 4
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 271,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 272,
+          "distanceMeters": 5
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 273,
+          "distanceMeters": 607
         }
       ]
     },
@@ -41526,97 +38192,6 @@
       ]
     },
     {
-      "id": "A661-warning-INRIX--vi-avl.2026-12-08_15-37-00-000_014.de0",
-      "ref": "A661",
-      "type": "warning",
-      "title": "A661 | Preungesheimer Dreieck - Frankfurt am Main-Nieder-Eschbach",
-      "subtitle": " Darmstadt -> Bad Homburg",
-      "description": [
-        "Beginn: 08.12.26 um 16:37 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 15:37",
-        "A661: Darmstadt -> Bad Homburg, zwischen 0.6 km hinter AD Preungesheimer Dreieck und 0.6 km vor AS Frankfurt am Main-Nieder-Eschbach",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 40 km/h",
-        "- Reisezeitverlust: 5 Minuten (zunehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T16:37",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.160232813151055,
-        "lon": 8.695128716705424
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 397,
-          "distanceMeters": 901
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 398,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 399,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 400,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 401,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 402,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 403,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 404,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 405,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 406,
-          "distanceMeters": 836
-        }
-      ]
-    },
-    {
       "id": "A661-closure-2026-025695--vi-fbm.2025-09-01_00-00-00-000.devi-fbm.2025-09-01_00-00-00-000_001.de0",
       "ref": "A661",
       "type": "closure-ramp",
@@ -42337,7 +38912,7 @@
       "subtitle": " Gießen -> Hagen",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 19:00 bis zum 09.12.26 06:00 Uhr.",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
         "09.12.26 19:00 bis zum 10.12.26 06:00 Uhr.",
         "10.12.26 19:00 bis zum 11.12.26 06:00 Uhr.",
         "11.12.26 19:00 bis zum 12.12.26 06:00 Uhr.",
@@ -42355,9 +38930,10 @@
       "lengthKm": 4.59,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T19:00",
-          "bis": "2026-12-09T06:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
         },
         {
           "art": "zeitraum",
@@ -42445,7 +39021,7 @@
       "subtitle": " Gießen -> Hagen",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "08.12.26 19:00 bis zum 09.12.26 06:00 Uhr.",
+        "09.12.26 von 00:00 bis 06:00 Uhr",
         "09.12.26 19:00 bis zum 10.12.26 06:00 Uhr.",
         "10.12.26 19:00 bis zum 11.12.26 06:00 Uhr.",
         "11.12.26 19:00 bis zum 12.12.26 06:00 Uhr.",
@@ -42463,9 +39039,10 @@
       "lengthKm": 4.59,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-08T19:00",
-          "bis": "2026-12-09T06:00"
+          "art": "datum",
+          "datum": "2026-12-09",
+          "vonMin": 0,
+          "bisMin": 360
         },
         {
           "art": "zeitraum",
@@ -44743,84 +41320,6 @@
       ]
     },
     {
-      "id": "A45-warning-INRIX--vi-avl.2026-12-08_10-11-00-000_024.de0",
-      "ref": "A45",
-      "type": "warning",
-      "title": "A45 | Lennetalbrücke - Westhofener Kreuz",
-      "subtitle": " Hagen -> Dortmund",
-      "description": [
-        "Beginn: 08.12.26 um 11:11 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 10:11",
-        "A45: Hagen -> Dortmund, zwischen 0.9 km hinter Lennetalbrücke und 0.8 km vor AK Westhofener Kreuz",
-        "",
-        "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 11 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T11:11",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.39059712712456,
-        "lon": 7.526190021658998
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 592,
-          "distanceMeters": 805
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 593,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 594,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 595,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 596,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 597,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 598,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 599,
-          "distanceMeters": 77
-        }
-      ]
-    },
-    {
       "id": "A45-closure-2026-062760--vi-fbm.2026-12-11_21-00-00-000.devi-bs.2026-12-11_21-00-00-000.de3",
       "ref": "A45",
       "type": "closure-ramp",
@@ -45411,97 +41910,6 @@
           "routeId": "a9-a14-a2",
           "segmentIndex": 550,
           "distanceMeters": 1472
-        }
-      ]
-    },
-    {
-      "id": "A2-warning-INRIX--vi-avl.2026-12-08_11-39-00-000_009.de0",
-      "ref": "A2",
-      "type": "warning",
-      "title": "A2 | Lorkberg - Lappwald Nord",
-      "subtitle": " Magdeburg -> Braunschweig",
-      "description": [
-        "Beginn: 08.12.26 um 12:39 Uhr",
-        "",
-        "Angespannte Verkehrslage, seit 08.12.2026, 11:39",
-        "A2: Magdeburg -> Braunschweig, zwischen 7.0 km hinter Lorkberg und 0.1 km vor Lappwald Nord",
-        "",
-        "Ereignismeldung:",
-        "- Stockender Verkehr",
-        "- Durchschnittsgeschwindigkeit: 30 km/h",
-        "- Reisezeitverlust: 9 Minuten (abnehmend)"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-08T12:39",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 52.20812515034121,
-        "lon": 11.146219444173022
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 554,
-          "distanceMeters": 614
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 555,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 556,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 557,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 558,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 559,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 560,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 561,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 562,
-          "distanceMeters": 353
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a14-a2",
-          "segmentIndex": 563,
-          "distanceMeters": 1352
         }
       ]
     },
