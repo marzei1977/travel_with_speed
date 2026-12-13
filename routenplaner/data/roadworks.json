@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:08:46.635Z",
+  "updatedAt": "2026-12-13T08:02:17.276Z",
   "items": [
     {
       "id": "A9-roadworks-2023-001923--vi-bs.2026-11-12_05-00-00-000.devi-zus.2024-04-08_06-00-00-000.f_001.de71",
@@ -663,7 +663,6 @@
       "subtitle": " Halle/Leipzig -> Berlin",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 23:00 bis zum 13.12.26 06:00 Uhr.",
         "13.12.26 23:00 bis zum 14.12.26 06:00 Uhr.",
         "",
         "A9: Halle/Leipzig -> Berlin, zwischen 0.6 km hinter AS Großkugel und 5.2 km vor Köckern",
@@ -678,11 +677,6 @@
       "speedLimitKmh": 100,
       "lengthKm": 17.96,
       "windows": [
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T23:00",
-          "bis": "2026-12-13T06:00"
-        },
         {
           "art": "zeitraum",
           "von": "2026-12-13T23:00",
@@ -1079,7 +1073,7 @@
       "subtitle": " Halle/Leipzig -> Nürnberg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 22:00 bis zum 13.12.26 12:00 Uhr.",
+        "13.12.26 von 00:00 bis 12:00 Uhr",
         "(Ende der Gesamtmaßnahme: 13.12.26)",
         "",
         "A9: Halle/Leipzig -> Nürnberg, zwischen 4.6 km hinter AS Lauf und 3.2 km vor Brunn",
@@ -1095,9 +1089,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-12T22:00",
-          "bis": "2026-12-13T12:00"
+          "art": "datum",
+          "datum": "2026-12-13",
+          "vonMin": 0,
+          "bisMin": 720
         }
       ],
       "ausnahmen": [],
@@ -1303,79 +1298,6 @@
           "routeId": "a3-a1-a31",
           "segmentIndex": 166,
           "distanceMeters": 1134
-        }
-      ]
-    },
-    {
-      "id": "A3-roadworks-2026-062602--vi-fbm.2026-12-12_20-00-00-000.devi-zus.2026-12-12_20-00-00-000.de1",
-      "ref": "A3",
-      "type": "roadworks",
-      "title": "A3 | Nürnberg - Brunn",
-      "subtitle": " Halle/Leipzig -> Nürnberg",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 von 20:00 bis 22:00 Uhr",
-        "",
-        "A9: Halle/Leipzig -> Nürnberg, zwischen 0.9 km hinter AK Nürnberg und 3.4 km vor Brunn",
-        "",
-        "Länge: 0.6 km | Maximale Durchfahrtsbreite: 3.5 m",
-        "",
-        "A9 von Nürnberg (AK) nach Brunn (Rastplatz) Änderung Verkehrsführung"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 0.6,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-12",
-          "vonMin": 1200,
-          "bisMin": 1320
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.45230710925916,
-        "lon": 11.236448733287398
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 166,
-          "distanceMeters": 1370
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 412,
-          "distanceMeters": 858
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 166,
-          "distanceMeters": 1370
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 166,
-          "distanceMeters": 1370
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 166,
-          "distanceMeters": 1370
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 166,
-          "distanceMeters": 1370
         }
       ]
     },
@@ -6615,146 +6537,7 @@
       ]
     },
     {
-      "id": "A3-warning-INRIX--vi-zus.2026-12-12_17-25-39-000.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Frankfurt am Main-Süd - Offenbacher Kreuz",
-      "subtitle": " Frankfurt -> Würzburg",
-      "description": [
-        "Beginn: 12.12.26 um 18:25 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 12.12.2026, 17:25",
-        "A3: Frankfurt -> Würzburg, zwischen 0.4 km hinter AS Frankfurt am Main-Süd und 0.5 km vor AK Offenbacher Kreuz",
-        "",
-        "Ereignismeldung:",
-        "- Fahrstreifen gesperrt",
-        "- Unfallaufnahme",
-        "- Reisezeitverlust: 2 Minuten"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-12T18:25",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.06001889244487,
-        "lon": 8.653776094325977
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 184,
-          "distanceMeters": 1231
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 185,
-          "distanceMeters": 231
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 186,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 188,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 189,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 191,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 192,
-          "distanceMeters": 1017
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 184,
-          "distanceMeters": 1231
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 185,
-          "distanceMeters": 231
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 186,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 187,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 188,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 189,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 190,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 191,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 192,
-          "distanceMeters": 1017
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-12_18-44-00-966.de0",
+      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-13_07-39-00-847.de0",
       "ref": "A3",
       "type": "warning",
       "title": "A3 | Limburg-Süd - Idstein",
@@ -6996,288 +6779,6 @@
           "routeId": "a8-a7",
           "segmentIndex": 136,
           "distanceMeters": 992
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-unf.2026-12-12_17-30-41-000.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Verkehrsmeldung",
-      "subtitle": " Köln -> Frankfurt",
-      "description": [
-        "Beginn: 12.12.26 um 18:30 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 12.12.2026, 17:30",
-        "Von A3: Köln -> Frankfurt, 0.7 km vor AD Köln-Heumar, aus Richtung Köln-Ost; in A3: AK Köln-Ost auf die A4 in Richtung Köln; in A4: AD Köln-Heumar auf die A59 in Richtung Bonn; nach A59: Köln -> Bonn, 1.4 km vor AS Köln-Rath, aus Richtung Köln-Heumar",
-        "",
-        "Ereignismeldung:",
-        "- Fahrstreifen gesperrt",
-        "- Unfallaufnahme"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-12T18:30",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.92879017649469,
-        "lon": 7.055041461320083
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 11,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 12,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 13,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 14,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 15,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 16,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 17,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 18,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 19,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 20,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 21,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 22,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 23,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 24,
-          "distanceMeters": 22
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 25,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 26,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 27,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 28,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 29,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 30,
-          "distanceMeters": 388
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 31,
-          "distanceMeters": 1166
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 11,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 12,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 13,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 14,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 15,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 16,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 17,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 18,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 19,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 20,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 21,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 22,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 23,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 24,
-          "distanceMeters": 22
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 25,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 26,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 27,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 28,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 29,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 30,
-          "distanceMeters": 388
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 31,
-          "distanceMeters": 1166
         }
       ]
     },
@@ -7624,140 +7125,6 @@
           "routeId": "a8-a7",
           "segmentIndex": 193,
           "distanceMeters": 1401
-        }
-      ]
-    },
-    {
-      "id": "A3-closure-2026-062958--vi-fbm.2026-12-13_05-00-00-000.devi-bs.2026-12-13_05-00-00-000.de4",
-      "ref": "A3",
-      "type": "closure-ramp",
-      "title": "A3 Demontage Flugwarnkugeln",
-      "subtitle": " AS Offenbach (aus Richtung Hainbach)",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "13.12.26 von 08:00 bis 08:30 Uhr",
-        "(Ende der Gesamtmaßnahme: 13.12.26)",
-        "",
-        "Abfahrt von der A3: AS Offenbach (aus Richtung Hainbach)",
-        "",
-        "Länge: konnte nicht ermittelt werden",
-        "",
-        "A3 Demontage Flugwarnkugeln"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-13",
-          "vonMin": 480,
-          "bisMin": 510
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.06458427258973,
-        "lon": 8.733187788486369
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 384,
-          "distanceMeters": 1432
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 385,
-          "distanceMeters": 440
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 386,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 387,
-          "distanceMeters": 328
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a3",
-          "segmentIndex": 388,
-          "distanceMeters": 1322
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 402,
-          "distanceMeters": 627
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 403,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 404,
-          "distanceMeters": 152
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 405,
-          "distanceMeters": 1135
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 384,
-          "distanceMeters": 1432
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 385,
-          "distanceMeters": 437
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 384,
-          "distanceMeters": 1432
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 385,
-          "distanceMeters": 440
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 386,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 387,
-          "distanceMeters": 328
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a3-a1-a31",
-          "segmentIndex": 388,
-          "distanceMeters": 1322
         }
       ]
     },
@@ -8289,7 +7656,6 @@
       "subtitle": " Erfurt -> Kirchheimer Dreieck",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 18:15 bis zum 13.12.26 05:00 Uhr.",
         "13.12.26 von 05:15 bis 18:00 Uhr",
         "13.12.26 18:15 bis zum 14.12.26 05:00 Uhr.",
         "",
@@ -8310,11 +7676,6 @@
           "datum": "2026-12-13",
           "vonMin": 315,
           "bisMin": 1080
-        },
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T18:15",
-          "bis": "2026-12-13T05:00"
         },
         {
           "art": "zeitraum",
@@ -12453,6 +11814,91 @@
       ]
     },
     {
+      "id": "A7-roadworks-2026-063838--vi-bs.2026-12-13_06-00-00-000.de0",
+      "ref": "A7",
+      "type": "roadworks",
+      "title": "A7 | Fuchsloch - Marktbreit",
+      "subtitle": " Ulm -> Würzburg",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "13.12.26 von 07:00 bis 13:00 Uhr",
+        "",
+        "A7: Ulm -> Würzburg, zwischen 3.5 km hinter Fuchsloch und 0.3 km vor AS Marktbreit",
+        "",
+        "Länge: 0.14 km | Maximale Durchfahrtsbreite: 4.25 m",
+        "",
+        "A7 von Fuchsloch (Rastplatz) nach Marktbreit (AS) Fahrbahninstandsetzung"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": 0.14,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-13",
+          "vonMin": 420,
+          "bisMin": 780
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.648619625810746,
+        "lon": 10.15037171929318
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 265,
+          "distanceMeters": 1271
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 266,
+          "distanceMeters": 275
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 267,
+          "distanceMeters": 15
+        },
+        {
+          "corridorId": "muenchen-koeln",
+          "routeId": "a8-a7",
+          "segmentIndex": 268,
+          "distanceMeters": 586
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 265,
+          "distanceMeters": 1271
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 266,
+          "distanceMeters": 275
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 267,
+          "distanceMeters": 15
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 268,
+          "distanceMeters": 586
+        }
+      ]
+    },
+    {
       "id": "A7-roadworks-2024-052623--vi-bs.2026-10-05_00-00-00-000.devi-zus.2025-08-17_00-00-00-000.f.de7",
       "ref": "A7",
       "type": "roadworks",
@@ -12541,68 +11987,6 @@
           "routeId": "a8-a7",
           "segmentIndex": 272,
           "distanceMeters": 880
-        }
-      ]
-    },
-    {
-      "id": "A7-roadworks-2024-052623--vi-bs.2026-10-05_00-00-00-000.devi-zus.2025-08-17_00-00-00-000.f.de5",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Wolfsgraben-Ost - Marktbreit",
-      "subtitle": " Würzburg -> Ulm",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 05.10.26 um 00:00 Uhr",
-        "Ende: 20.01.30 um 00:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 02.05.33)",
-        "",
-        "A7: Würzburg -> Ulm, zwischen 2.8 km hinter Wolfsgraben-Ost und 1.9 km vor AS Marktbreit",
-        "",
-        "Länge: 1.5 km | Maximale Durchfahrtsbreite: 5.5 m",
-        "",
-        "A7 Brückenneubau Talbrücke Marktbreit Bw 682"
-      ],
-      "isBlocked": false,
-      "von": "2026-10-05T00:00",
-      "bis": "2030-01-20T00:00",
-      "speedLimitKmh": null,
-      "lengthKm": 1.5,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.67683971183888,
-        "lon": 10.12487300416418
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 322,
-          "distanceMeters": 621
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 323,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 324,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 325,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 326,
-          "distanceMeters": 874
         }
       ]
     },
@@ -13420,6 +12804,68 @@
           "routeId": "a8-a7",
           "segmentIndex": 328,
           "distanceMeters": 1223
+        }
+      ]
+    },
+    {
+      "id": "A7-roadworks-2024-052623--vi-bs.2026-10-05_00-00-00-000.devi-zus.2025-08-17_00-00-00-000.f.de5",
+      "ref": "A7",
+      "type": "roadworks",
+      "title": "A7 | Wolfsgraben-Ost - Marktbreit",
+      "subtitle": " Würzburg -> Ulm",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 05.10.26 um 00:00 Uhr",
+        "Ende: 20.01.30 um 00:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 02.05.33)",
+        "",
+        "A7: Würzburg -> Ulm, zwischen 2.8 km hinter Wolfsgraben-Ost und 1.9 km vor AS Marktbreit",
+        "",
+        "Länge: 1.5 km | Maximale Durchfahrtsbreite: 5.5 m",
+        "",
+        "A7 Brückenneubau Talbrücke Marktbreit Bw 682"
+      ],
+      "isBlocked": false,
+      "von": "2026-10-05T00:00",
+      "bis": "2030-01-20T00:00",
+      "speedLimitKmh": null,
+      "lengthKm": 1.5,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 49.67683971183888,
+        "lon": 10.12487300416418
+      },
+      "affects": [
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 322,
+          "distanceMeters": 621
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 323,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 324,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 325,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 326,
+          "distanceMeters": 874
         }
       ]
     },
@@ -14440,390 +13886,6 @@
       ]
     },
     {
-      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de169",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
-      "subtitle": " Fulda -> Kassel",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 18.11.26 um 22:00 Uhr",
-        "Ende: 28.02.27 um 22:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 03.04.29)",
-        "",
-        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
-        "",
-        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
-        "",
-        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
-      ],
-      "isBlocked": false,
-      "von": "2026-11-18T22:00",
-      "bis": "2027-02-28T22:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 2.96,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.81916140252675,
-        "lon": 9.565183232902402
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 408,
-          "distanceMeters": 1014
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 409,
-          "distanceMeters": 44
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 410,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 411,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 412,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 413,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 414,
-          "distanceMeters": 955
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 425,
-          "distanceMeters": 761
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 426,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 427,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 428,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 429,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 430,
-          "distanceMeters": 218
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 431,
-          "distanceMeters": 1214
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 468,
-          "distanceMeters": 425
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 469,
-          "distanceMeters": 1421
-        }
-      ]
-    },
-    {
-      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de157",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
-      "subtitle": " Fulda -> Kassel",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 18.11.26 um 22:00 Uhr",
-        "Ende: 28.02.27 um 22:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 03.04.29)",
-        "",
-        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
-        "",
-        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
-        "",
-        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
-      ],
-      "isBlocked": false,
-      "von": "2026-11-18T22:00",
-      "bis": "2027-02-28T22:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 2.96,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.81916140252675,
-        "lon": 9.565183232902402
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 408,
-          "distanceMeters": 1014
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 409,
-          "distanceMeters": 44
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 410,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 411,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 412,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 413,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 414,
-          "distanceMeters": 955
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 425,
-          "distanceMeters": 761
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 426,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 427,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 428,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 429,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 430,
-          "distanceMeters": 218
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 431,
-          "distanceMeters": 1214
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 468,
-          "distanceMeters": 425
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 469,
-          "distanceMeters": 1421
-        }
-      ]
-    },
-    {
-      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de153",
-      "ref": "A7",
-      "type": "roadworks",
-      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
-      "subtitle": " Fulda -> Kassel",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 18.11.26 um 22:00 Uhr",
-        "Ende: 28.02.27 um 22:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 03.04.29)",
-        "",
-        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
-        "",
-        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
-        "",
-        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
-      ],
-      "isBlocked": false,
-      "von": "2026-11-18T22:00",
-      "bis": "2027-02-28T22:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 2.96,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.81916140252675,
-        "lon": 9.565183232902402
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 408,
-          "distanceMeters": 1014
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 409,
-          "distanceMeters": 44
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 410,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 411,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 412,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 413,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a3-a7",
-          "segmentIndex": 414,
-          "distanceMeters": 955
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 425,
-          "distanceMeters": 761
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 426,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 427,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 428,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 429,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 430,
-          "distanceMeters": 218
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 431,
-          "distanceMeters": 1214
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 468,
-          "distanceMeters": 425
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 469,
-          "distanceMeters": 1421
-        }
-      ]
-    },
-    {
       "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de165",
       "ref": "A7",
       "type": "roadworks",
@@ -15465,6 +14527,390 @@
     },
     {
       "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de177",
+      "ref": "A7",
+      "type": "roadworks",
+      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
+      "subtitle": " Fulda -> Kassel",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 18.11.26 um 22:00 Uhr",
+        "Ende: 28.02.27 um 22:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 03.04.29)",
+        "",
+        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
+        "",
+        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
+        "",
+        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
+      ],
+      "isBlocked": false,
+      "von": "2026-11-18T22:00",
+      "bis": "2027-02-28T22:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 2.96,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.81916140252675,
+        "lon": 9.565183232902402
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 408,
+          "distanceMeters": 1014
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 409,
+          "distanceMeters": 44
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 410,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 411,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 412,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 413,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 414,
+          "distanceMeters": 955
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 425,
+          "distanceMeters": 761
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 426,
+          "distanceMeters": 19
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 427,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 428,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 429,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 430,
+          "distanceMeters": 218
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 431,
+          "distanceMeters": 1214
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 468,
+          "distanceMeters": 425
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 469,
+          "distanceMeters": 1421
+        }
+      ]
+    },
+    {
+      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de169",
+      "ref": "A7",
+      "type": "roadworks",
+      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
+      "subtitle": " Fulda -> Kassel",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 18.11.26 um 22:00 Uhr",
+        "Ende: 28.02.27 um 22:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 03.04.29)",
+        "",
+        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
+        "",
+        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
+        "",
+        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
+      ],
+      "isBlocked": false,
+      "von": "2026-11-18T22:00",
+      "bis": "2027-02-28T22:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 2.96,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.81916140252675,
+        "lon": 9.565183232902402
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 408,
+          "distanceMeters": 1014
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 409,
+          "distanceMeters": 44
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 410,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 411,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 412,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 413,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 414,
+          "distanceMeters": 955
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 425,
+          "distanceMeters": 761
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 426,
+          "distanceMeters": 19
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 427,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 428,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 429,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 430,
+          "distanceMeters": 218
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 431,
+          "distanceMeters": 1214
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 468,
+          "distanceMeters": 425
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 469,
+          "distanceMeters": 1421
+        }
+      ]
+    },
+    {
+      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de157",
+      "ref": "A7",
+      "type": "roadworks",
+      "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
+      "subtitle": " Fulda -> Kassel",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 18.11.26 um 22:00 Uhr",
+        "Ende: 28.02.27 um 22:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 03.04.29)",
+        "",
+        "A7: Fulda -> Kassel, zwischen 2.9 km hinter AD Hattenbacher Dreieck und 9.2 km vor AS Bad Hersfeld-West",
+        "",
+        "Länge: 2.96 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4 m",
+        "",
+        "A7 von Hattenbacher Dreieck (AD) nach Kirchheim (AS) Erneuerung des Oberbaus"
+      ],
+      "isBlocked": false,
+      "von": "2026-11-18T22:00",
+      "bis": "2027-02-28T22:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 2.96,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.81916140252675,
+        "lon": 9.565183232902402
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 408,
+          "distanceMeters": 1014
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 409,
+          "distanceMeters": 44
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 410,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 411,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 412,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 413,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a3-a7",
+          "segmentIndex": 414,
+          "distanceMeters": 955
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 425,
+          "distanceMeters": 761
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 426,
+          "distanceMeters": 19
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 427,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 428,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 429,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 430,
+          "distanceMeters": 218
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a8-a7",
+          "segmentIndex": 431,
+          "distanceMeters": 1214
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 468,
+          "distanceMeters": 425
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a71-a7",
+          "segmentIndex": 469,
+          "distanceMeters": 1421
+        }
+      ]
+    },
+    {
+      "id": "A7-roadworks-2026-016612--vi-bs.2026-11-18_22-00-00-000.devi-zus.2026-05-01_07-00-00-000.de153",
       "ref": "A7",
       "type": "roadworks",
       "title": "A7 | Hattenbacher Dreieck - Bad Hersfeld-West",
@@ -19653,66 +19099,6 @@
       ]
     },
     {
-      "id": "A61-roadworks-2026-052270--vi-fbm.2026-12-11_21-00-00-000.devi-fbm.2026-10-13_09-00-00-000_003.de196",
-      "ref": "A61",
-      "type": "roadworks",
-      "title": "A61 | Auf dem Hahnen - Ludwigshafen",
-      "subtitle": " Koblenz -> Ludwigshafen",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 21:00 bis zum 13.12.26 05:00 Uhr.",
-        "",
-        "A61: Koblenz -> Ludwigshafen, zwischen 3.6 km hinter Auf dem Hahnen und 0.6 km vor AK Ludwigshafen",
-        "",
-        "Länge: 0.3 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 4.25 m",
-        "",
-        "A650 FDI AS Oggersheim-Süd - AK Ludwigshafen"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 80,
-      "lengthKm": 0.3,
-      "windows": [
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T21:00",
-          "bis": "2026-12-13T05:00"
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.48565104563142,
-        "lon": 8.312023327821368
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 244,
-          "distanceMeters": 950
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 245,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 246,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 247,
-          "distanceMeters": 749
-        }
-      ]
-    },
-    {
       "id": "A61-roadworks-2023-000412--vi-bs.2026-11-01_00-00-00-000.devi-zus.2022-12-01_00-00-00-000.f_001.de27",
       "ref": "A61",
       "type": "roadworks",
@@ -20239,66 +19625,6 @@
           "routeId": "a61",
           "segmentIndex": 120,
           "distanceMeters": 183
-        }
-      ]
-    },
-    {
-      "id": "A61-roadworks-2026-052270--vi-fbm.2026-12-11_21-00-00-000.devi-fbm.2026-10-13_09-00-00-000_003.de194",
-      "ref": "A61",
-      "type": "roadworks",
-      "title": "A650 FDI AS Oggersheim-Süd - AK Ludwigshafen",
-      "subtitle": " AK Ludwigshafen (aus Richtung Auf dem Hahnen)",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 21:00 bis zum 13.12.26 05:00 Uhr.",
-        "",
-        "Abfahrt von der A61: AK Ludwigshafen (aus Richtung Auf dem Hahnen)",
-        "",
-        "Länge: 0.2 km | Maximale Durchfahrtsbreite: 3.5 m",
-        "",
-        "A650 FDI AS Oggersheim-Süd - AK Ludwigshafen"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 0.2,
-      "windows": [
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T21:00",
-          "bis": "2026-12-13T05:00"
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 49.479619992249184,
-        "lon": 8.312083370701998
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 245,
-          "distanceMeters": 620
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 246,
-          "distanceMeters": 13
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 247,
-          "distanceMeters": 178
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 248,
-          "distanceMeters": 1177
         }
       ]
     },
@@ -21493,174 +20819,6 @@
           "routeId": "a45-a31",
           "segmentIndex": 634,
           "distanceMeters": 945
-        }
-      ]
-    },
-    {
-      "id": "A1-roadworks-2026-062768--vi-bs.2026-12-10_20-00-00-000.devi-zus.2026-12-10_20-00-00-000_001.de3",
-      "ref": "A1",
-      "type": "roadworks",
-      "title": "A1 | Hohe Heide - Münster-Süd",
-      "subtitle": " Dortmund -> Münster",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 20:00 bis zum 13.12.26 05:00 Uhr.",
-        "",
-        "A1: Dortmund -> Münster, zwischen 3.4 km hinter Hohe Heide und 3.1 km vor AK Münster-Süd",
-        "",
-        "Länge: 6 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 7.5 m",
-        "",
-        "A1 - Beschilderungsarbeiten - AkD 62768"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 80,
-      "lengthKm": 6,
-      "windows": [
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T20:00",
-          "bis": "2026-12-13T05:00"
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.83683212435472,
-        "lon": 7.590715606228368
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 648,
-          "distanceMeters": 1319
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 649,
-          "distanceMeters": 320
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 650,
-          "distanceMeters": 9
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 651,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 652,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 653,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 654,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 655,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 656,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 657,
-          "distanceMeters": 685
-        }
-      ]
-    },
-    {
-      "id": "A1-roadworks-2026-062768--vi-bs.2026-12-10_20-00-00-000.devi-zus.2026-12-10_20-00-00-000_001.de7",
-      "ref": "A1",
-      "type": "roadworks",
-      "title": "A1 | Hohe Heide - Davert",
-      "subtitle": " Dortmund -> Münster",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "12.12.26 20:00 bis zum 13.12.26 05:00 Uhr.",
-        "",
-        "A1: Dortmund -> Münster, zwischen 1.5 km hinter Hohe Heide und 0.6 km vor Davert",
-        "",
-        "Länge: 1.7 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 3.75 m",
-        "",
-        "A1 - Beschilderungsarbeiten - AkD 62768"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": 80,
-      "lengthKm": 1.7,
-      "windows": [
-        {
-          "art": "zeitraum",
-          "von": "2026-12-12T20:00",
-          "bis": "2026-12-13T05:00"
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.823667503132185,
-        "lon": 7.607786866598221
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 646,
-          "distanceMeters": 1443
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 647,
-          "distanceMeters": 443
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 648,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 649,
-          "distanceMeters": 6
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 650,
-          "distanceMeters": 12
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 651,
-          "distanceMeters": 859
         }
       ]
     },
@@ -27193,6 +26351,62 @@
       ]
     },
     {
+      "id": "A45-roadworks-2023-002196--vi-bs.2024-12-10_05-00-00-000.devi-zus.2023-09-01_19-00-00-000.f_001.de68",
+      "ref": "A45",
+      "type": "roadworks",
+      "title": "A45 | Gaulskopf - Dillenburg",
+      "subtitle": " Gießen -> Hagen",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 10.12.24 um 05:00 Uhr",
+        "Ende: 27.09.27 um 05:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 17.04.31)",
+        "",
+        "A45: Gießen -> Hagen, zwischen 1.7 km hinter Gaulskopf und 0.5 km vor AS Dillenburg",
+        "",
+        "Länge: 0.71 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.25 m",
+        "",
+        "A45 - Ersatzneubau BW Sechshelden  - AlD 2196"
+      ],
+      "isBlocked": false,
+      "von": "2024-12-10T05:00",
+      "bis": "2027-09-27T05:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 0.71,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.738799788984636,
+        "lon": 8.273772204428731
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 487,
+          "distanceMeters": 581
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 488,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 489,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 490,
+          "distanceMeters": 681
+        }
+      ]
+    },
+    {
       "id": "A45-roadworks-2023-002196--vi-bs.2024-12-10_05-00-00-000.devi-zus.2023-09-01_19-00-00-000.f_001.de58",
       "ref": "A45",
       "type": "roadworks",
@@ -27267,58 +26481,58 @@
       ]
     },
     {
-      "id": "A45-roadworks-2023-002196--vi-bs.2024-12-10_05-00-00-000.devi-zus.2023-09-01_19-00-00-000.f_001.de68",
+      "id": "A45-roadworks-2023-002423--vi-bs.2025-01-14_19-00-00-000.devi-zus.2022-08-17_05-00-00-000.f_001.de33",
       "ref": "A45",
       "type": "roadworks",
-      "title": "A45 | Gaulskopf - Dillenburg",
+      "title": "A45 | Am Wildenstein - Landskroner Weiher",
       "subtitle": " Gießen -> Hagen",
       "description": [
         "Zeitraum dieser Bauphase:",
-        "Beginn: 10.12.24 um 05:00 Uhr",
-        "Ende: 27.09.27 um 05:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 17.04.31)",
+        "Beginn: 14.01.25 um 19:00 Uhr",
+        "Ende: 07.06.27 um 19:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 07.08.27)",
         "",
-        "A45: Gießen -> Hagen, zwischen 1.7 km hinter Gaulskopf und 0.5 km vor AS Dillenburg",
+        "A45: Gießen -> Hagen, zwischen 3.3 km hinter Am Wildenstein und 0.2 km vor Landskroner Weiher",
         "",
-        "Länge: 0.71 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.25 m",
+        "Länge: 0.55 km | Maximale Durchfahrtsbreite: 6.5 m",
         "",
-        "A45 - Ersatzneubau BW Sechshelden  - AlD 2196"
+        "A45 - Ersatzneubau  BW Landeskroner Weiher - AlD 2423"
       ],
       "isBlocked": false,
-      "von": "2024-12-10T05:00",
-      "bis": "2027-09-27T05:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 0.71,
+      "von": "2025-01-14T19:00",
+      "bis": "2027-06-07T19:00",
+      "speedLimitKmh": null,
+      "lengthKm": 0.55,
       "windows": [],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 50.738799788984636,
-        "lon": 8.273772204428731
+        "lat": 50.784320755054665,
+        "lon": 8.114606819401219
       },
       "affects": [
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 487,
-          "distanceMeters": 581
+          "segmentIndex": 501,
+          "distanceMeters": 676
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 488,
-          "distanceMeters": 0
+          "segmentIndex": 502,
+          "distanceMeters": 8
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 489,
-          "distanceMeters": 1
+          "segmentIndex": 503,
+          "distanceMeters": 5
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a45-a31",
-          "segmentIndex": 490,
-          "distanceMeters": 681
+          "segmentIndex": 504,
+          "distanceMeters": 771
         }
       ]
     },
@@ -27387,62 +26601,6 @@
           "routeId": "a45-a31",
           "segmentIndex": 506,
           "distanceMeters": 850
-        }
-      ]
-    },
-    {
-      "id": "A45-roadworks-2023-002423--vi-bs.2025-01-14_19-00-00-000.devi-zus.2022-08-17_05-00-00-000.f_001.de33",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Am Wildenstein - Landskroner Weiher",
-      "subtitle": " Gießen -> Hagen",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 14.01.25 um 19:00 Uhr",
-        "Ende: 07.06.27 um 19:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 07.08.27)",
-        "",
-        "A45: Gießen -> Hagen, zwischen 3.3 km hinter Am Wildenstein und 0.2 km vor Landskroner Weiher",
-        "",
-        "Länge: 0.55 km | Maximale Durchfahrtsbreite: 6.5 m",
-        "",
-        "A45 - Ersatzneubau  BW Landeskroner Weiher - AlD 2423"
-      ],
-      "isBlocked": false,
-      "von": "2025-01-14T19:00",
-      "bis": "2027-06-07T19:00",
-      "speedLimitKmh": null,
-      "lengthKm": 0.55,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.784320755054665,
-        "lon": 8.114606819401219
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 501,
-          "distanceMeters": 676
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 502,
-          "distanceMeters": 8
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 503,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 504,
-          "distanceMeters": 771
         }
       ]
     },
@@ -27577,6 +26735,69 @@
       ]
     },
     {
+      "id": "A45-roadworks-2023-004491--vi-bs.2026-04-20_20-00-00-000.devi-zus.2024-10-07_20-00-00-000_001.f.de7",
+      "ref": "A45",
+      "type": "roadworks",
+      "title": "A45 | Großmicke - Brüner Höhe",
+      "subtitle": " Gießen -> Hagen",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 20.04.26 um 20:00 Uhr",
+        "Ende: 30.04.28 um 20:00 Uhr",
+        "Die Baustelle gilt nicht an folgenden Tagen:",
+        "(Ende der Gesamtmaßnahme: 02.02.30)",
+        "",
+        "A45: Gießen -> Hagen, zwischen 0.4 km hinter Großmicke und 1.0 km vor Brüner Höhe",
+        "",
+        "Länge: 0.6 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.25 m",
+        "",
+        "A45 - Ersatzneubau Talbrücke Ottfingen - AlD 4491"
+      ],
+      "isBlocked": false,
+      "von": "2026-04-20T20:00",
+      "bis": "2028-04-30T20:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 0.6,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 50.95142767077923,
+        "lon": 7.856918685381869
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 529,
+          "distanceMeters": 917
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 530,
+          "distanceMeters": 7
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 531,
+          "distanceMeters": 19
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 532,
+          "distanceMeters": 482
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 533,
+          "distanceMeters": 1470
+        }
+      ]
+    },
+    {
       "id": "A45-roadworks-2023-004491--vi-bs.2026-04-20_20-00-00-000.devi-zus.2024-10-07_20-00-00-000_001.f.de3",
       "ref": "A45",
       "type": "roadworks",
@@ -27642,69 +26863,6 @@
           "routeId": "a45-a31",
           "segmentIndex": 534,
           "distanceMeters": 1273
-        }
-      ]
-    },
-    {
-      "id": "A45-roadworks-2023-004491--vi-bs.2026-04-20_20-00-00-000.devi-zus.2024-10-07_20-00-00-000_001.f.de7",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Großmicke - Brüner Höhe",
-      "subtitle": " Gießen -> Hagen",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 20.04.26 um 20:00 Uhr",
-        "Ende: 30.04.28 um 20:00 Uhr",
-        "Die Baustelle gilt nicht an folgenden Tagen:",
-        "(Ende der Gesamtmaßnahme: 02.02.30)",
-        "",
-        "A45: Gießen -> Hagen, zwischen 0.4 km hinter Großmicke und 1.0 km vor Brüner Höhe",
-        "",
-        "Länge: 0.6 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.25 m",
-        "",
-        "A45 - Ersatzneubau Talbrücke Ottfingen - AlD 4491"
-      ],
-      "isBlocked": false,
-      "von": "2026-04-20T20:00",
-      "bis": "2028-04-30T20:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 0.6,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.95142767077923,
-        "lon": 7.856918685381869
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 529,
-          "distanceMeters": 917
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 530,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 531,
-          "distanceMeters": 19
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 532,
-          "distanceMeters": 482
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 533,
-          "distanceMeters": 1470
         }
       ]
     },
@@ -28704,44 +27862,6 @@
       ]
     },
     {
-      "id": "A45-roadworks-2023-004446--vi-bs.2026-09-11_20-00-00-000.devi-zus.2025-03-03_20-00-00-000_009.f.de7",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Westhofener Kreuz - Dortmund-Süd",
-      "subtitle": " Hagen -> Dortmund",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 11.09.26 um 20:00 Uhr",
-        "Ende: 17.12.26 um 20:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 15.02.27)",
-        "",
-        "A45: Hagen -> Dortmund, zwischen 0.9 km hinter AK Westhofener Kreuz und 1.4 km vor AS Dortmund-Süd",
-        "",
-        "Länge: 1.27 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 3.5 m",
-        "",
-        "A45 - Instandsetzung BW Wannebach - AlD 4446"
-      ],
-      "isBlocked": false,
-      "von": "2026-09-11T20:00",
-      "bis": "2026-12-17T20:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 1.27,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.43693258818502,
-        "lon": 7.522120090109826
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 599,
-          "distanceMeters": 827
-        }
-      ]
-    },
-    {
       "id": "A45-roadworks-2023-004446--vi-bs.2026-09-11_20-00-00-000.devi-zus.2025-03-03_20-00-00-000_009.f.de11",
       "ref": "A45",
       "type": "roadworks",
@@ -28782,6 +27902,44 @@
           "routeId": "a45-a31",
           "segmentIndex": 599,
           "distanceMeters": 543
+        }
+      ]
+    },
+    {
+      "id": "A45-roadworks-2023-004446--vi-bs.2026-09-11_20-00-00-000.devi-zus.2025-03-03_20-00-00-000_009.f.de7",
+      "ref": "A45",
+      "type": "roadworks",
+      "title": "A45 | Westhofener Kreuz - Dortmund-Süd",
+      "subtitle": " Hagen -> Dortmund",
+      "description": [
+        "Zeitraum dieser Bauphase:",
+        "Beginn: 11.09.26 um 20:00 Uhr",
+        "Ende: 17.12.26 um 20:00 Uhr",
+        "(Ende der Gesamtmaßnahme: 15.02.27)",
+        "",
+        "A45: Hagen -> Dortmund, zwischen 0.9 km hinter AK Westhofener Kreuz und 1.4 km vor AS Dortmund-Süd",
+        "",
+        "Länge: 1.27 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 3.5 m",
+        "",
+        "A45 - Instandsetzung BW Wannebach - AlD 4446"
+      ],
+      "isBlocked": false,
+      "von": "2026-09-11T20:00",
+      "bis": "2026-12-17T20:00",
+      "speedLimitKmh": 80,
+      "lengthKm": 1.27,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 51.43693258818502,
+        "lon": 7.522120090109826
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a45-a31",
+          "segmentIndex": 599,
+          "distanceMeters": 827
         }
       ]
     },
@@ -30212,6 +29370,67 @@
           "routeId": "a9-a14-a2",
           "segmentIndex": 451,
           "distanceMeters": 1231
+        }
+      ]
+    },
+    {
+      "id": "A14-roadworks-2026-063912--vi-bs.2026-12-13_08-00-00-000_001.de0",
+      "ref": "A14",
+      "type": "roadworks",
+      "title": "A14 | Schkeuditzer Kreuz - Gröbers",
+      "subtitle": " Leipzig -> Halle",
+      "description": [
+        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+        "13.12.26 von 08:00 bis 12:00 Uhr",
+        "",
+        "A14: Leipzig -> Halle, zwischen 3.4 km hinter AK Schkeuditzer Kreuz und 2.0 km vor AS Gröbers",
+        "",
+        "Länge: 0.4 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 7.5 m",
+        "",
+        "A14 von Schkeuditzer Kreuz (AK) nach Gröbers (AS) Fahrbahninstandhaltung"
+      ],
+      "isBlocked": false,
+      "von": null,
+      "bis": null,
+      "speedLimitKmh": 80,
+      "lengthKm": 0.4,
+      "windows": [
+        {
+          "art": "datum",
+          "datum": "2026-12-13",
+          "vonMin": 480,
+          "bisMin": 720
+        }
+      ],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 51.43671667675057,
+        "lon": 12.152047044473099
+      },
+      "affects": [
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 422,
+          "distanceMeters": 814
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 423,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 424,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
+          "segmentIndex": 425,
+          "distanceMeters": 785
         }
       ]
     },
