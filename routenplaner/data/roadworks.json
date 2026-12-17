@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:50:08.584Z",
+  "updatedAt": "2026-12-17T02:56:14.592Z",
   "items": [
     {
       "id": "A9-roadworks-2023-001923--vi-bs.2026-11-12_05-00-00-000.devi-zus.2024-04-08_06-00-00-000.f_001.de71",
@@ -663,7 +663,7 @@
       "subtitle": " Nürnberg -> Halle/Leipzig",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 19:00 bis zum 17.12.26 04:00 Uhr.",
+        "17.12.26 von 00:00 bis 04:00 Uhr",
         "17.12.26 19:00 bis zum 18.12.26 04:00 Uhr.",
         "",
         "A9: Nürnberg -> Halle/Leipzig, zwischen 2.9 km hinter AS Weißenfels und Pörstental",
@@ -679,9 +679,10 @@
       "lengthKm": 0.9,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T19:00",
-          "bis": "2026-12-17T04:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 240
         },
         {
           "art": "zeitraum",
@@ -1488,7 +1489,7 @@
       ]
     },
     {
-      "id": "A9-warning-NLNB_2026_004083--vi-vb.2026-12-16_22-32-07-664.de0",
+      "id": "A9-warning-NLNB_2026_004083--vi-vb.2026-12-17_02-40-08-920.de0",
       "ref": "A9",
       "type": "warning",
       "title": "A9 | Hormersdorf - Allersberg",
@@ -1660,44 +1661,50 @@
       ]
     },
     {
-      "id": "A9-warning-INRIX--vi-avl.2026-12-16_21-43-00-000.de0",
+      "id": "A9-warning-INRIX--vi-avl.2026-12-17_01-08-00-000_005.de0",
       "ref": "A9",
       "type": "warning",
       "title": "A9 | Hirschberg - Schleiz",
       "subtitle": " Nürnberg -> Halle/Leipzig",
       "description": [
-        "Beginn: 16.12.26 um 22:43 Uhr",
+        "Beginn: 17.12.26 um 02:08 Uhr",
         "",
-        "Angespannte Verkehrslage, seit 16.12.2026, 21:43",
-        "A9: Nürnberg -> Halle/Leipzig, zwischen 1.3 km hinter Hirschberg und 11.1 km vor AS Schleiz",
+        "Angespannte Verkehrslage, seit 17.12.2026, 01:08",
+        "A9: Nürnberg -> Halle/Leipzig, zwischen 0.7 km hinter Hirschberg und 11.1 km vor AS Schleiz",
         "",
         "Ereignismeldung:",
-        "- Im Stillstand",
-        "- Reisezeitverlust: 28 Minuten"
+        "- Stockender Verkehr",
+        "- Reisezeitverlust: 12 Minuten (abnehmend)"
       ],
       "isBlocked": false,
-      "von": "2026-12-16T22:43",
+      "von": "2026-12-17T02:08",
       "bis": null,
       "speedLimitKmh": null,
       "lengthKm": null,
       "windows": [],
       "ausnahmen": [],
       "coordinate": {
-        "lat": 50.437823089699684,
-        "lon": 11.802639219796955
+        "lat": 50.432845271265535,
+        "lon": 11.799303732449133
       },
       "affects": [
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a14-a2",
+          "segmentIndex": 294,
+          "distanceMeters": 1028
+        },
+        {
+          "corridorId": "muenchen-norddeich",
+          "routeId": "a9-a14-a2",
           "segmentIndex": 295,
-          "distanceMeters": 635
+          "distanceMeters": 33
         },
         {
           "corridorId": "muenchen-norddeich",
           "routeId": "a9-a14-a2",
           "segmentIndex": 296,
-          "distanceMeters": 8
+          "distanceMeters": 0
         },
         {
           "corridorId": "muenchen-norddeich",
@@ -1739,12 +1746,12 @@
         "",
         "Ereignismeldung:",
         "- Vollsperrung",
+        "- Bergungsarbeiten",
         "- Unfall",
         "- liegengebliebener Lkw",
         "- Gegenstand auf der Fahrbahn",
         "- liegengebliebenes Fahrzeug",
         "- Einsatzfahrzeuge durchlassen",
-        "- Einsatzfahrzeuge",
         "- auf dem rechten Fahrstreifen",
         "- äußerst vorsichtig fahren"
       ],
@@ -2207,26 +2214,26 @@
       ]
     },
     {
-      "id": "A3-roadworks-2025-049993--vi-bs.2026-10-27_00-00-00-000.devi-zus.2026-04-13_00-00-00-000_028.de17",
+      "id": "A3-roadworks-2025-049993--vi-bs.2026-12-17_00-00-00-000.devi-zus.2026-04-13_00-00-00-000_028.de21",
       "ref": "A3",
       "type": "roadworks",
       "title": "A3 | Nürnberg - Altdorf",
       "subtitle": " Nürnberg -> Passau",
       "description": [
         "Zeitraum dieser Bauphase:",
-        "Beginn: 27.10.26 um 00:00 Uhr",
-        "Ende: 17.12.26 um 00:00 Uhr",
+        "Beginn: 17.12.26 um 00:00 Uhr",
+        "Ende: 20.12.26 um 00:00 Uhr",
         "(Ende der Gesamtmaßnahme: 20.12.26)",
         "",
         "A3: Nürnberg -> Passau, zwischen 0.6 km hinter AK Nürnberg und 1.9 km vor AK Altdorf",
         "",
-        "Länge: 5 km | Maximale Durchfahrtsbreite: 3.5 m",
+        "Länge: 5 km | Maximale Durchfahrtsbreite: 7 m",
         "",
         "A3 Erneuerung an der Decke D404R"
       ],
       "isBlocked": false,
-      "von": "2026-10-27T00:00",
-      "bis": "2026-12-17T00:00",
+      "von": "2026-12-17T00:00",
+      "bis": "2026-12-20T00:00",
       "speedLimitKmh": null,
       "lengthKm": 5,
       "windows": [],
@@ -2326,7 +2333,7 @@
       "subtitle": " Würzburg -> Nürnberg",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 20:00 bis zum 17.12.26 06:00 Uhr.",
+        "17.12.26 von 00:00 bis 06:00 Uhr",
         "",
         "A3: Würzburg -> Nürnberg, zwischen 2.0 km hinter Neunhof und 0.7 km vor AS Nürnberg-Nord",
         "",
@@ -2341,9 +2348,10 @@
       "lengthKm": 3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T20:00",
-          "bis": "2026-12-17T06:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
@@ -5100,7 +5108,7 @@
       "subtitle": " Köln -> Frankfurt",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 21:00 bis zum 17.12.26 05:15 Uhr.",
+        "17.12.26 von 00:00 bis 05:15 Uhr",
         "",
         "A3: Köln -> Frankfurt, zwischen 3.2 km hinter Medenbach und 0.6 km vor AK Wiesbadener Kreuz",
         "",
@@ -5115,9 +5123,10 @@
       "lengthKm": 1.3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T21:00",
-          "bis": "2026-12-17T05:15"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 315
         }
       ],
       "ausnahmen": [],
@@ -10053,7 +10062,7 @@
       ]
     },
     {
-      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-16_22-32-13-747.de0",
+      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-17_02-40-16-123.de0",
       "ref": "A3",
       "type": "warning",
       "title": "A3 | Limburg-Süd - Idstein",
@@ -10295,216 +10304,6 @@
           "routeId": "a8-a7",
           "segmentIndex": 136,
           "distanceMeters": 992
-        }
-      ]
-    },
-    {
-      "id": "A3-warning-INRIX--vi-zus.2026-12-16_21-10-52-000.de0",
-      "ref": "A3",
-      "type": "warning",
-      "title": "A3 | Verkehrsmeldung",
-      "subtitle": " Köln -> Frankfurt",
-      "description": [
-        "Beginn: 16.12.26 um 22:10 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 16.12.2026, 21:10",
-        "Von A3: Köln -> Frankfurt, zwischen 0.3 km hinter AK Bonn/Siegburg und AS Siebengebirge nach Abfahrt von der A3: AS Siebengebirge (aus Richtung Bonn/Siegburg)",
-        "",
-        "Ereignismeldung:",
-        "- Unfall",
-        "- Personen auf der Fahrbahn"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-16T22:10",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.77310476223886,
-        "lon": 7.237660105105864
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 33,
-          "distanceMeters": 1453
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 34,
-          "distanceMeters": 569
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 35,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 36,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 37,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 38,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 39,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 40,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 41,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 42,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 43,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 44,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 45,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 46,
-          "distanceMeters": 193
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a3",
-          "segmentIndex": 47,
-          "distanceMeters": 1193
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 33,
-          "distanceMeters": 1453
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 34,
-          "distanceMeters": 569
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 35,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 36,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 37,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 38,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 39,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 40,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 41,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 42,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 43,
-          "distanceMeters": 4
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 44,
-          "distanceMeters": 3
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 45,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 46,
-          "distanceMeters": 193
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a8-a7",
-          "segmentIndex": 47,
-          "distanceMeters": 1193
         }
       ]
     },
@@ -10858,7 +10657,7 @@
       "subtitle": " AS Frankfurt am Main-Flughafen (aus Richtung Kelsterbach)",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 21:00 bis zum 17.12.26 04:00 Uhr.",
+        "17.12.26 von 00:00 bis 04:00 Uhr",
         "(Ende der Gesamtmaßnahme: 17.12.26)",
         "",
         "Abfahrt von der A3: AS Frankfurt am Main-Flughafen (aus Richtung Kelsterbach)",
@@ -10874,9 +10673,10 @@
       "lengthKm": null,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T21:00",
-          "bis": "2026-12-17T04:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 240
         }
       ],
       "ausnahmen": [],
@@ -11507,107 +11307,6 @@
           "routeId": "a9-a71-a7",
           "segmentIndex": 433,
           "distanceMeters": 1452
-        }
-      ]
-    },
-    {
-      "id": "A4-warning-INRIX--vi-zus.2026-12-16_22-05-51-000.de0",
-      "ref": "A4",
-      "type": "warning",
-      "title": "A4 | Bad Hersfeld - Kirchheimer Dreieck",
-      "subtitle": " Erfurt -> Kirchheimer Dreieck",
-      "description": [
-        "Beginn: 16.12.26 um 23:05 Uhr",
-        "",
-        "Zusammengesetzte Verkehrsinformation, seit 16.12.2026, 22:05",
-        "A4: Erfurt -> Kirchheimer Dreieck, zwischen 0.3 km hinter AS Bad Hersfeld und 0.5 km vor AD Kirchheimer Dreieck",
-        "",
-        "Ereignismeldung:",
-        "- Unfall"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-16T23:05",
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": null,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 50.85348774514862,
-        "lon": 9.718710070919926
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 455,
-          "distanceMeters": 1146
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 456,
-          "distanceMeters": 179
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 457,
-          "distanceMeters": 2
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 458,
-          "distanceMeters": 10
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 459,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 460,
-          "distanceMeters": 16
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 461,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 462,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 463,
-          "distanceMeters": 13
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 464,
-          "distanceMeters": 5
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 465,
-          "distanceMeters": 0
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a9-a71-a7",
-          "segmentIndex": 466,
-          "distanceMeters": 1
         }
       ]
     },
@@ -12327,7 +12026,7 @@
       "subtitle": " München -> Stuttgart",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 19:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A8: München -> Stuttgart, zwischen 1.7 km hinter AS Esslingen / Ab- und Zufahrt Neuhausen und 1.3 km vor AS Stuttgart-Plieningen",
         "",
@@ -12342,9 +12041,10 @@
       "lengthKm": 0.38,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T19:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -13452,7 +13152,7 @@
       "subtitle": " Stuttgart -> München",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 20:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A8: Stuttgart -> München, zwischen 0.7 km hinter AS Sulzemoos und 0.7 km vor Fuchsberg",
         "",
@@ -13467,9 +13167,10 @@
       "lengthKm": 2,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T20:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -13681,7 +13382,7 @@
       "subtitle": " Stuttgart -> München",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 22:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A8: Stuttgart -> München, zwischen 2.3 km hinter Fuchsberg und 3.7 km vor AD München-Eschenried",
         "",
@@ -13696,9 +13397,10 @@
       "lengthKm": 3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T22:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -13936,7 +13638,7 @@
       "subtitle": " Stuttgart -> München",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 22:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "17.12.26 22:00 bis zum 18.12.26 05:00 Uhr.",
         "",
         "A8: Stuttgart -> München, zwischen 2.3 km hinter Fuchsberg und 3.7 km vor AD München-Eschenried",
@@ -13952,9 +13654,10 @@
       "lengthKm": 3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T22:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         },
         {
           "art": "zeitraum",
@@ -15648,7 +15351,7 @@
       "subtitle": " Würzburg -> Ulm",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 20:00 bis zum 17.12.26 06:00 Uhr.",
+        "17.12.26 von 00:00 bis 06:00 Uhr",
         "17.12.26 18:00 bis zum 18.12.26 06:00 Uhr.",
         "18.12.26 18:00 bis zum 19.12.26 06:00 Uhr.",
         "20.12.26 von 00:00 bis 06:00 Uhr",
@@ -15667,14 +15370,15 @@
       "windows": [
         {
           "art": "datum",
-          "datum": "2026-12-20",
+          "datum": "2026-12-17",
           "vonMin": 0,
           "bisMin": 360
         },
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T20:00",
-          "bis": "2026-12-17T06:00"
+          "art": "datum",
+          "datum": "2026-12-20",
+          "vonMin": 0,
+          "bisMin": 360
         },
         {
           "art": "zeitraum",
@@ -22152,7 +21856,7 @@
       "subtitle": " Fulda -> Kassel",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 19:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A7: Fulda -> Kassel, zwischen 5.4 km hinter AS Melsungen und 0.1 km vor Markwald",
         "",
@@ -22167,9 +21871,10 @@
       "lengthKm": 0.7,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T19:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -24948,8 +24653,7 @@
       "subtitle": " Kassel -> Hannover",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 14:00 bis zum 17.12.26 24:00 Uhr.",
-        "18.12.26 von 00:00 bis 15:00 Uhr",
+        "17.12.26 00:00 bis zum 18.12.26 15:00 Uhr.",
         "",
         "A7: Kassel -> Hannover, zwischen 3.0 km hinter Jägerturm West und 2.8 km vor AS Derneburg/Salzgitter",
         "",
@@ -24964,15 +24668,9 @@
       "lengthKm": 0.41,
       "windows": [
         {
-          "art": "datum",
-          "datum": "2026-12-18",
-          "vonMin": 0,
-          "bisMin": 900
-        },
-        {
           "art": "zeitraum",
-          "von": "2026-12-16T14:00",
-          "bis": "2026-12-17T24:00"
+          "von": "2026-12-17T00:00",
+          "bis": "2026-12-18T15:00"
         }
       ],
       "ausnahmen": [],
@@ -26907,7 +26605,7 @@
       ]
     },
     {
-      "id": "A7-warning-NLNB_2026_004070--vi-vb.2026-12-16_22-33-06-106.de0",
+      "id": "A7-warning-NLNB_2026_004070--vi-vb.2026-12-17_02-41-05-905.de0",
       "ref": "A7",
       "type": "warning",
       "title": "A7 | Wolfsgraben-Ost - Dinkelsbühl/Fichtenau",
@@ -27692,7 +27390,7 @@
       "subtitle": " Frankfurt -> Kassel",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 19:00 bis zum 17.12.26 06:00 Uhr.",
+        "17.12.26 von 00:00 bis 06:00 Uhr",
         "",
         "A5: Frankfurt -> Kassel, zwischen 6.5 km hinter AS Friedberg und 1.3 km vor Wetterau",
         "",
@@ -27707,9 +27405,10 @@
       "lengthKm": 0.3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T19:00",
-          "bis": "2026-12-17T06:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
@@ -27752,7 +27451,7 @@
       "subtitle": " Frankfurt -> Kassel",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 19:00 bis zum 17.12.26 06:00 Uhr.",
+        "17.12.26 von 00:00 bis 06:00 Uhr",
         "",
         "A5: Frankfurt -> Kassel, zwischen 3.6 km hinter AS Friedberg und 4.3 km vor Wetterau",
         "",
@@ -27767,9 +27466,10 @@
       "lengthKm": 0.3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T19:00",
-          "bis": "2026-12-17T06:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
@@ -28528,7 +28228,7 @@
       "subtitle": " Koblenz -> Mönchengladbach",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 20:00 bis zum 17.12.26 05:00 Uhr.",
+        "17.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A61: Koblenz -> Mönchengladbach, zwischen 1.5 km hinter Höchen und 6.0 km vor Mühlenberg",
         "",
@@ -28543,9 +28243,10 @@
       "lengthKm": 0.3,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T20:00",
-          "bis": "2026-12-17T05:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -29782,7 +29483,7 @@
       "subtitle": " Dortmund -> Münster",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 18:00 bis zum 17.12.26 06:00 Uhr.",
+        "17.12.26 von 00:00 bis 06:00 Uhr",
         "",
         "A1: Dortmund -> Münster, zwischen 0.9 km hinter An der Landwehr und 5.8 km vor Hasenkämpe",
         "",
@@ -29797,9 +29498,10 @@
       "lengthKm": 1.8,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-16T18:00",
-          "bis": "2026-12-17T06:00"
+          "art": "datum",
+          "datum": "2026-12-17",
+          "vonMin": 0,
+          "bisMin": 360
         }
       ],
       "ausnahmen": [],
@@ -31381,7 +31083,7 @@
       ]
     },
     {
-      "id": "A27-warning-NLNW_2026_004071--vi-vb.2026-12-16_22-35-08-634.de0",
+      "id": "A27-warning-NLNW_2026_004071--vi-vb.2026-12-17_02-43-07-724.de0",
       "ref": "A27",
       "type": "warning",
       "title": "A27 | Walsrode - Altenwalde",
@@ -39179,73 +38881,6 @@
       ]
     },
     {
-      "id": "A45-roadworks-2026-064562--vi-bs.2026-12-16_20-00-00-000_004.de0",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Hagen-Süd - Lennetalbrücke",
-      "subtitle": " Gießen -> Dortmund",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "16.12.26 von 20:00 bis 24:00 Uhr",
-        "",
-        "A45: Gießen -> Dortmund, zwischen 2.5 km hinter AS Hagen-Süd und 0.5 km vor Lennetalbrücke",
-        "",
-        "Länge: 1.29 km | Maximale Durchfahrtsbreite: 3.75 m",
-        "",
-        "A45 - Markierungsarbeiten - AkD 64562"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 1.29,
-      "windows": [
-        {
-          "art": "datum",
-          "datum": "2026-12-16",
-          "vonMin": 1200,
-          "bisMin": 1440
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.36807824258269,
-        "lon": 7.516160786846955
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 589,
-          "distanceMeters": 1094
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 590,
-          "distanceMeters": 136
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 591,
-          "distanceMeters": 7
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 592,
-          "distanceMeters": 11
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 593,
-          "distanceMeters": 570
-        }
-      ]
-    },
-    {
       "id": "A45-roadworks-2025-037554--vi-bs.2026-05-20_20-00-00-000.devi-zus.2025-11-03_20-00-00-000.de5",
       "ref": "A45",
       "type": "roadworks",
@@ -39467,88 +39102,6 @@
           "routeId": "a45-a31",
           "segmentIndex": 599,
           "distanceMeters": 983
-        }
-      ]
-    },
-    {
-      "id": "A45-roadworks-2023-004446--vi-bs.2026-09-11_20-00-00-000.devi-zus.2025-03-03_20-00-00-000_009.f.de7",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Westhofener Kreuz - Dortmund-Süd",
-      "subtitle": " Hagen -> Dortmund",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 11.09.26 um 20:00 Uhr",
-        "Ende: 17.12.26 um 20:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 15.02.27)",
-        "",
-        "A45: Hagen -> Dortmund, zwischen 0.9 km hinter AK Westhofener Kreuz und 1.4 km vor AS Dortmund-Süd",
-        "",
-        "Länge: 1.27 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 3.5 m",
-        "",
-        "A45 - Instandsetzung BW Wannebach - AlD 4446"
-      ],
-      "isBlocked": false,
-      "von": "2026-09-11T20:00",
-      "bis": "2026-12-17T20:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 1.27,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.43693258818502,
-        "lon": 7.522120090109826
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 599,
-          "distanceMeters": 827
-        }
-      ]
-    },
-    {
-      "id": "A45-roadworks-2023-004446--vi-bs.2026-09-11_20-00-00-000.devi-zus.2025-03-03_20-00-00-000_009.f.de11",
-      "ref": "A45",
-      "type": "roadworks",
-      "title": "A45 | Westhofener Kreuz - Dortmund-Süd",
-      "subtitle": " Hagen -> Dortmund",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 11.09.26 um 20:00 Uhr",
-        "Ende: 17.12.26 um 20:00 Uhr",
-        "(Ende der Gesamtmaßnahme: 15.02.27)",
-        "",
-        "A45: Hagen -> Dortmund, zwischen 0.4 km hinter AK Westhofener Kreuz und 2.7 km vor AS Dortmund-Süd",
-        "",
-        "Länge: 0.44 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 9.5 m",
-        "",
-        "A45 - Instandsetzung BW Wannebach - AlD 4446"
-      ],
-      "isBlocked": false,
-      "von": "2026-09-11T20:00",
-      "bis": "2026-12-17T20:00",
-      "speedLimitKmh": 80,
-      "lengthKm": 0.44,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 51.43450805248053,
-        "lon": 7.5271038517569355
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 598,
-          "distanceMeters": 1090
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a45-a31",
-          "segmentIndex": 599,
-          "distanceMeters": 543
         }
       ]
     },
@@ -40096,7 +39649,7 @@
       ]
     },
     {
-      "id": "A45-warning-NLWF_2026_004133--vi-hind.2026-12-16_22-32-02-904.de0",
+      "id": "A45-warning-NLWF_2026_004133--vi-hind.2026-12-17_02-40-04-363.de0",
       "ref": "A45",
       "type": "warning",
       "title": "A45 | Wetzlarer Kreuz - Wetzlarer Kreuz",
@@ -40701,7 +40254,7 @@
       ]
     },
     {
-      "id": "A2-warning-NLNW_2026_004066--vi-vb.2026-12-16_22-32-12-668.de0",
+      "id": "A2-warning-NLNW_2026_004066--vi-vb.2026-12-17_02-40-14-990.de0",
       "ref": "A2",
       "type": "warning",
       "title": "A2 | Marienborn - Papenbrink",
