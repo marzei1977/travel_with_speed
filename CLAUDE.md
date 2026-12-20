@@ -132,6 +132,10 @@ Diese Fallen sind behoben. Sie beim Ändern nicht wieder aufreißen:
 - **Karten erst einblenden, dann zeichnen.** In einem versteckten Container hat
   Leaflet keine Größe und `fitBounds` schrumpft auf einen Punkt.
 - **Schreibende Skripte dürfen bei Fehlern keine guten Daten überschreiben.**
+- **In der Hülle `contentInset: "never"`** (`app/capacitor.config.json`). Die Seiten
+  rechnen die Sicherheitsränder selbst per `env(safe-area-inset-*)` ein; mit
+  `"always"` kam iOS' Einzug obendrauf, auf kurzen Seiten (Auswerten) saß die
+  untere Leiste dann zu hoch und nahm keine Taps an.
 
 ## Modellstand (Details und Belege im README)
 
