@@ -4,8 +4,9 @@ Native Hülle um die Web-App in `../routenplaner`. Sie bringt genau eines mit,
 das der Browser nicht kann: **Ortung im Hintergrund** – die Aufzeichnung läuft
 bei gesperrtem Bildschirm weiter.
 
-**Stand 5.12.2026: läuft im Simulator (iPhone 18 Pro, iOS 27.2), auf einem
-echten iPhone noch nicht.** Im Simulator geprüft, mit vorgetäuschter Fahrt
+**Stand 20.12.2026: auf dem eigenen iPhone (iOS 27.3) installiert und
+gestartet; eine echte Fahrt damit steht aus.** Vorher im Simulator
+(iPhone 18 Pro, iOS 27.2) Im Simulator geprüft, mit vorgetäuschter Fahrt
 (144 km/h über `xcrun simctl location`):
 
 - Planer startet, holt die Live-Daten, rechnet Routen mit Fahrstreifen
@@ -44,6 +45,31 @@ langer Fahrt, ob iOS die App nach Stunden im Hintergrund beendet.
    dann jeweils 7 Tage.
 4. iPhone anschließen, als Ziel wählen, starten. Bei der ersten Aufzeichnung
    den Standort erlauben.
+
+### Stolpersteine beim ersten Mal
+
+- **Entwicklermodus fehlt in den Einstellungen:** iOS zeigt ihn erst, nachdem
+  Xcode das iPhone einmal angesprochen hat (Window → Devices and Simulators,
+  iPhone auswählen, ▶ drücken). Danach unter Datenschutz & Sicherheit ganz unten.
+- **`xcodebuild` nimmt ein iPhone ohne Entwicklermodus nicht an** („Timed out
+  waiting for all destinations") – erst den Modus einschalten.
+- **„invalid code signature … not been explicitly trusted":** auf dem iPhone
+  unter Allgemein → VPN & Geräteverwaltung der eigenen Apple-ID vertrauen.
+- **`de.freiebahn.app` war bei Apple vergeben**, deshalb `de.marzei1977.freiebahn`.
+- Mit kostenloser Apple-ID läuft die App 7 Tage, dann neu installieren.
+
+### Von der Kommandozeile aufs iPhone
+
+```bash
+cd app/ios/App
+xcodebuild -project App.xcodeproj -scheme App -configuration Debug \
+  -destination "id=<UDID>" -derivedDataPath /tmp/freiebahn-device \
+  -allowProvisioningUpdates -allowProvisioningDeviceRegistration build
+xcrun devicectl device install app --device <UDID> /tmp/freiebahn-device/Build/Products/Debug-iphoneos/App.app
+xcrun devicectl device process launch --device <UDID> de.marzei1977.freiebahn
+```
+
+Die UDID zeigt `xcrun devicectl list devices`.
 
 ## Nach jeder Änderung an der Web-App
 

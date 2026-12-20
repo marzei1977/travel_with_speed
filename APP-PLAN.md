@@ -25,7 +25,7 @@ eine bewusste Wahl verlangt.
 - Lokal auf dem Gerät, kein Konto.
 - Auswahl per Tipp statt Eingabe; danach läuft die freie Suche wie bisher.
 
-### 2. Fahrten mitschneiden – *läuft im Simulator, iPhone offen*
+### 2. Fahrten mitschneiden – *läuft auf dem iPhone, Fahrt-Test offen*
 
 - **Stand 5.12.2026:** Das Capacitor-Projekt liegt in `app/`. Im Simulator
   zeichnet es auch bei gesperrtem Bildschirm lückenlos auf, die Daten kommen von

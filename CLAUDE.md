@@ -50,8 +50,9 @@ die bessere Antwort als eigene Abfragen.
   Hülle unterscheidet: Ortung (Browser `watchPosition`, Hülle Hintergrund-Plugin)
   und Datenquelle (Hülle: Live-Seite, ohne Netz das Eingepackte)
 - `app/` – Capacitor-Hülle fürs iPhone (`app/README.md`). **Läuft im
-  Simulator samt Aufzeichnung bei gesperrtem Bildschirm; auf einem echten
-  iPhone noch nicht.** Ohne Bundler gibt es kein `Capacitor.registerPlugin` –
+  Simulator samt Aufzeichnung bei gesperrtem Bildschirm; auf dem eigenen iPhone
+  installiert und gestartet (20.12.2026), eine echte Fahrt steht aus.**
+  Kennung `de.marzei1977.freiebahn` (`de.freiebahn.app` war vergeben). Ohne Bundler gibt es kein `Capacitor.registerPlugin` –
   `plattform.js` nutzt `nativeCallback`/`nativePromise` der Bridge. Die Hülle liefert für Adressen ohne Dateiname immer die
   Startseite – **Seitenlinks deshalb immer mit `index.html`**. Nach Änderungen
   an der Web-App `npx cap sync ios`
