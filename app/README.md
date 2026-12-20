@@ -20,7 +20,7 @@ langer Fahrt, ob iOS die App nach Stunden im Hintergrund beendet.
 
 ## Aufbau
 
-- `capacitor.config.json` – Kennung `de.freiebahn.app`, Web-Inhalt aus `../routenplaner`
+- `capacitor.config.json` – Kennung `de.marzei1977.freiebahn`, Web-Inhalt aus `../routenplaner`
 - `ios/` – das Xcode-Projekt. `ios/App/App/Info.plist` enthält die Texte der
   Standortabfrage und den Hintergrundmodus `location`
 - Plugin: `@capacitor-community/background-geolocation`
@@ -82,5 +82,5 @@ bei jedem Start frisch von der Live-Seite und nimmt die eingepackten nur ohne Ne
   ist dann alles bis zur letzten vollen Minute; die Fahrt steht als
   „unvollständig beendet" in der Liste.
 - Start und Stopp nur per Knopf. Automatischer Start an einem Lieblingsort fehlt.
-- Die Kennung `de.freiebahn.app` lässt sich nach der ersten Einreichung im Store
+- Die Kennung `de.marzei1977.freiebahn` lässt sich nach der ersten Einreichung im Store
   nicht mehr ändern. Die Markenrecherche zum Namen steht noch aus.
