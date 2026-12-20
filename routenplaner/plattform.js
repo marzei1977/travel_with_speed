@@ -7,6 +7,9 @@
 //                    das Eingepackte nur ohne Netz.
 //   ortung         – laufende Position. Im Browser watchPosition (nur im
 //                    Vordergrund), in der Hülle das Plugin für Hintergrund-Ortung.
+//   live           – Live-Aktivität auf Sperrbildschirm und Dynamic Island
+//                    (nur Hülle, App-eigenes Plugin "LiveAktivitaet"); im
+//                    Browser tun die Aufrufe nichts.
 (function () {
   const cap = window.Capacitor;
   const nativ = !!(cap && typeof cap.isNativePlatform === "function" && cap.isNativePlatform());
@@ -87,5 +90,20 @@
     },
   };
 
-  window.LinkeSpurPlattform = { nativ, datenBasis, ortung };
+  // Stand: { zustand, deltaSek, km, gesamtKm, fahrzeitSek, ankunft, ankunftPlan,
+  // pauseMin } – Zeitpunkte als Millisekunden. Fehler schlucken: die
+  // Aufzeichnung darf an der Anzeige nie scheitern.
+  const LIVE_PLUGIN = "LiveAktivitaet";
+  const liveRuf = (methode, daten) => nativ
+    ? cap.nativePromise(LIVE_PLUGIN, methode, daten || {}).catch(() => null)
+    : Promise.resolve(null);
+  const live = {
+    verfuegbar: nativ,
+    starten: (kopf, stand) => liveRuf("starten", { ...kopf, ...stand }),
+    aktualisieren: (stand) => liveRuf("aktualisieren", stand),
+    beenden: (stand) => liveRuf("beenden", stand),
+    aufraeumen: () => liveRuf("aufraeumen"),
+  };
+
+  window.LinkeSpurPlattform = { nativ, datenBasis, ortung, live };
 })();

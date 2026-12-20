@@ -25,6 +25,17 @@ langer Fahrt, ob iOS die App nach Stunden im Hintergrund beendet.
 - `ios/` – das Xcode-Projekt. `ios/App/App/Info.plist` enthält die Texte der
   Standortabfrage und den Hintergrundmodus `location`
 - Plugin: `@capacitor-community/background-geolocation`
+- **Live-Aktivität** (Sperrbildschirm, Dynamic Island) während der Aufzeichnung:
+  - eigenes Plugin `ios/App/App/LiveAktivitaetPlugin.swift` (JS-Name `LiveAktivitaet`)
+  - Widget-Erweiterung `ios/App/FahrtWidget/` (Ziel `FahrtWidget`, Kennung
+    `de.marzei1977.freiebahn.Fahrt`)
+  - die gemeinsamen Daten in `ios/App/Shared/FahrtAttributes.swift`
+  - `NSSupportsLiveActivities` in der Info.plist
+  - Die Seite schickt den Stand bei jeder Änderung von Minute, km oder Zustand,
+    spätestens alle 30 s. Die Fahrzeit-Uhr zählt das System selbst.
+  - Ohne bezahlten Entwickler-Account gibt es keine Push-Updates. Die Anzeige
+    lebt also nur, solange die Aufzeichnung im Hintergrund läuft. Kommt 5 min
+    nichts, steht „keine neuen Daten" da.
 - `../routenplaner/plattform.js` – die einzige Stelle, an der die Seiten zwischen
   Browser und Hülle unterscheiden (Ortung, Datenquelle)
 
@@ -92,6 +103,14 @@ bei jedem Start frisch von der Live-Seite und nimmt die eingepackten nur ohne Ne
 
 ## Fallen
 
+- **App-eigene Plugins meldet `ViewController.swift` an** (`registerPluginInstance`),
+  denn `cap sync` kennt nur Plugins aus npm-Paketen. Den Controller setzt
+  **`SceneDelegate.swift`** ein. Das Storyboard verweist zwar auch darauf, wird
+  aber nie geladen. Stand dort weiter `CAPBridgeViewController()`, kam der Aufruf
+  ins Leere, und `plattform.js` schluckt solche Fehler. Im Protokoll steht beim
+  Start „LiveAktivitaet: Plugin angemeldet".
+- **Fahrzeit auf dem Sperrbildschirm mit `Text(timerInterval:…)`**, nicht mit
+  `Text(datum, style: .timer)`. Letzteres zeigte dort „<1 Minute".
 - **`Capacitor.registerPlugin` gibt es ohne Bundler nicht.** Die Seiten laden
   kein `@capacitor/core`; die native Bridge bietet nur `nativeCallback` und
   `nativePromise`. `plattform.js` spricht das Plugin darüber an. Im Browser fiel

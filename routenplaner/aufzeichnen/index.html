@@ -361,6 +361,7 @@
     }
     lauf.letzter = p;
     vergleiche(p, kmh, luecke);
+    liveSenden();
     lauf.punkte++;
     lauf.blockPunkte.push(p);
     zeigeStatus("gut", `zeichnet auf · Ortung ±${Math.round(g)} m`, true);
@@ -416,6 +417,12 @@
         "entsteht eine Lücke – Web-Apps bekommen im Hintergrund keinen Standort.");
 
     ticker = setInterval(() => { aktualisiereAnzeige(null); zeigeVergleich(); }, 1000);
+    liveLetzt = { schluessel: "", zeit: Date.now() };
+    LIVE.starten({
+      titel: plan ? plan.strecke : "Fahrt wird aufgezeichnet",
+      unter: plan ? plan.route : "",
+      mitPlan: !!plan,
+    }, liveStand());
     try {
       // Punkte können eintreffen, bevor starten() zurückkehrt; lauf steht schon.
       const stop = await PLATTFORM.ortung.starten(
@@ -429,6 +436,7 @@
   }
 
   async function beenden(sichern = true) {
+    if (lauf) LIVE.beenden(liveStand());
     if (ortungStop) { ortungStop(); ortungStop = null; }
     if (ticker) { clearInterval(ticker); ticker = null; }
     if (wakeLock) { try { await wakeLock.release(); } catch {} wakeLock = null; }
@@ -659,6 +667,50 @@
       `<polyline points="${pfad}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
   }
 
+  // --- Live-Aktivität (Sperrbildschirm) ---------------------------------------
+  // Gesendet wird aus dem Ortungsrückruf, nicht aus dem Sekundentakt: der
+  // läuft im Hintergrund nicht verlässlich. Und nur, wenn sich etwas Sichtbares
+  // ändert (Minute, Kilometer, Zustand) oder spätestens alle 30 s – die Uhr
+  // zählt das Widget selbst weiter.
+  const LIVE = PLATTFORM.live;
+  let liveLetzt = { schluessel: "", zeit: 0 };
+
+  function liveStand() {
+    const jetzt = Date.now();
+    const v = lauf?.vergleich;
+    if (!plan) {
+      return { zustand: "ohnePlan", km: lauf ? lauf.meter / 1000 : 0,
+               fahrzeitSek: lauf ? Math.round((jetzt - lauf.start) / 1000) : 0, pauseMin: 0 };
+    }
+    if (!v || v.start == null) {
+      return { zustand: "wartet", km: 0, gesamtKm: plan.gesamtKm,
+               fahrzeitSek: lauf ? Math.round((jetzt - lauf.start) / 1000) : 0, pauseMin: 0 };
+    }
+    const pause = v.pauseMs + laufendePause(v, jetzt);
+    const zustand = v.ziel ? "ziel"
+      : v.abseitsSeit != null && jetzt - v.abseitsSeit > 30_000 ? "abseits"
+      : laufendePause(v, jetzt) > 0 ? "pause" : "fahrt";
+    return {
+      zustand, deltaSek: Math.round(v.delta),
+      km: v.km - v.startKm, gesamtKm: plan.gesamtKm - v.startKm,
+      fahrzeitSek: Math.round(fahrzeitMs(v, jetzt) / 1000),
+      ankunft: v.ziel ? jetzt : jetzt + (plan.gesamtSek - v.sek) * 1000,
+      ankunftPlan: v.start + (plan.gesamtSek - v.startSek) * 1000,
+      pauseMin: Math.round(pause / 60_000),
+    };
+  }
+
+  function liveSenden() {
+    if (!LIVE.verfuegbar || !lauf) return;
+    const st = liveStand();
+    const schluessel = [st.zustand, st.deltaSek == null ? "" : Math.round(st.deltaSek / 60),
+                        Math.floor(st.km), st.pauseMin].join("|");
+    const jetzt = Date.now();
+    if (schluessel === liveLetzt.schluessel && jetzt - liveLetzt.zeit < 30_000) return;
+    liveLetzt = { schluessel, zeit: jetzt };
+    LIVE.aktualisieren(st);
+  }
+
   $("plan-weg").addEventListener("click", () => {
     if (!confirm("Plan entfernen? Die Aufzeichnung läuft dann ohne Vergleich.")) return;
     localStorage.removeItem(FAHRPLAN_KEY);
@@ -739,6 +791,8 @@
 
   zeigePlanKopf();
   zeigeVergleich();
+  // Eine Aktivität aus einer abgebrochenen Aufzeichnung (App beendet) wegräumen.
+  LIVE.aufraeumen();
 
   $("start").addEventListener("click", starten);
   $("stop").addEventListener("click", () => beenden(true));

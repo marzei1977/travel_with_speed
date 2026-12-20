@@ -26,6 +26,8 @@ echten Fahrt bei gesperrtem Bildschirm durchhält, ist noch nicht geprüft.
 | Plan | `APP-PLAN.md` mit Recht und Diensten, Namen, Store-Texten |
 | Bedienung | untere Leiste (`leiste.js`): Navigation, Aufzeichnen, Auswerten, Über; Über-Seite mit Datenstand; neues Icon (`icons/icon.svg`) |
 | Live-Vergleich | „Diese Route fahren" legt den Plan je km ab (`routenplaner:fahrplan`), Aufzeichnen zeigt ± Minuten gegen den Plan; Pausen ab 3 min herausgerechnet. Nur im Browser mit vorgetäuschter Fahrt geprüft |
+| Live-Aktivität | Sperrbildschirm und Dynamic Island zeigen während der Aufzeichnung ± Minuten, km, Fahrzeit und Ankunft (`app/README.md`). Im Simulator gesperrt und im Hintergrund geprüft; auf dem iPhone installiert, eine echte Fahrt steht aus |
+| Wunschtempo | Schieberegler 110–180 km/h in 5er-Schritten (vorher Zahlenfeld 80–260; ältere Werte außerhalb werden auf den Rand gesetzt) |
 
 Alles ist gepusht (letzter eigener Commit `98883d7`).
 

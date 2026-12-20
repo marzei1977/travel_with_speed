@@ -146,18 +146,32 @@
     outline-offset: 2px;
   }
 
-  /* Große Zahl mit Einheit (Wunschgeschwindigkeit) */
-  .speed-field { display: flex; align-items: baseline; gap: 0.5rem; }
-  .speed-field input {
-    width: 5.5rem;
-    font-size: 1.75rem;
-    font-weight: 650;
-    letter-spacing: -0.02em;
-    font-variant-numeric: tabular-nums;
-    padding: 0.35rem 0.6rem;
-    text-align: center;
+  /* Wunschgeschwindigkeit: Schieberegler mit großer Zahl daneben. Mit dem
+     Daumen während der Planung leichter zu treffen als ein Zahlenfeld. */
+  .speed-field { display: flex; align-items: center; gap: 1rem; }
+  .speed-wert { min-width: 4.6rem; text-align: right; white-space: nowrap; }
+  .speed-wert b { font-size: 1.75rem; font-weight: 650; letter-spacing: -0.02em;
+                  font-variant-numeric: tabular-nums; }
+  .speed-field .unit { color: var(--muted); font-size: 0.9375rem; margin-left: 0.2rem; }
+  .speed-field input[type="range"] {
+    flex: 1; min-width: 0; height: 2.75rem; margin: 0; padding: 0; background: transparent;
+    -webkit-appearance: none; appearance: none; border: none; box-shadow: none;
   }
-  .speed-field .unit { color: var(--muted); font-size: 0.9375rem; }
+  .speed-field input[type="range"]::-webkit-slider-runnable-track {
+    height: 6px; border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) var(--anteil, 57%), var(--surface-sunken) var(--anteil, 57%));
+  }
+  .speed-field input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: 28px; height: 28px; margin-top: -11px;
+    border-radius: 50%; background: #fff; border: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,.2), 0 3px 10px rgba(0,0,0,.18);
+  }
+  .speed-field input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: var(--surface-sunken); }
+  .speed-field input[type="range"]::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--accent); }
+  .speed-field input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border-radius: 50%; background: #fff; border: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,.2), 0 3px 10px rgba(0,0,0,.18); }
+  .speed-skala { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted);
+                 margin: -0.2rem calc(4.6rem + 1rem) 0 0; padding: 0 4px; }
 
   /* Segmentierte Auswahl (Toleranz) */
   .segmented {
@@ -579,9 +593,10 @@
         <div class="ctl">
           <label for="speed-input">Wunschtempo, wo nichts begrenzt</label>
           <div class="speed-field">
-            <input type="number" id="speed-input" min="80" max="260" step="5" />
-            <span class="unit">km/h</span>
+            <input type="range" id="speed-input" min="110" max="180" step="5" />
+            <span class="speed-wert"><b id="speed-wert">150</b><span class="unit">km/h</span></span>
           </div>
+          <div class="speed-skala" aria-hidden="true"><span>110</span><span>145</span><span>180</span></div>
         </div>
 
         <div class="ctl">
@@ -1716,13 +1731,28 @@
     document.getElementById("order-group").addEventListener("change", render);
   }
 
+  // Schieberegler 110–180 in 5er-Schritten. Ein gespeicherter Wert außerhalb
+  // (das alte Zahlenfeld ließ 80–260 zu) wird auf den Rand gesetzt.
   function setupSpeedInput() {
     const input = document.getElementById("speed-input");
+    const anzeige = document.getElementById("speed-wert");
+    const lo = Number(input.min), hi = Number(input.max);
     const saved = Number(localStorage.getItem(SPEED_STORAGE_KEY));
-    input.value = saved && saved > 0 ? saved : DEFAULT_SPEED;
+    const start = saved && saved > 0 ? saved : DEFAULT_SPEED;
+    input.value = Math.min(hi, Math.max(lo, Math.round(start / 5) * 5));
+    const zeige = () => {
+      anzeige.textContent = input.value;
+      input.style.setProperty("--anteil", `${((input.value - lo) / (hi - lo)) * 100}%`);
+    };
+    zeige();
+    // Beim Ziehen sofort die Zahl, die Routen leicht verzögert – jede Stellung
+    // neu zu rechnen ruckelt auf dem Telefon.
+    let warte = null;
     input.addEventListener("input", () => {
+      zeige();
       localStorage.setItem(SPEED_STORAGE_KEY, input.value);
-      render();
+      clearTimeout(warte);
+      warte = setTimeout(render, 120);
     });
   }
 

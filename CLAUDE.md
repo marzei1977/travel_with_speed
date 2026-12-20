@@ -55,7 +55,9 @@ die bessere Antwort als eigene Abfragen.
   Kennung `de.marzei1977.freiebahn` (`de.freiebahn.app` war vergeben). Ohne Bundler gibt es kein `Capacitor.registerPlugin` –
   `plattform.js` nutzt `nativeCallback`/`nativePromise` der Bridge. Die Hülle liefert für Adressen ohne Dateiname immer die
   Startseite – **Seitenlinks deshalb immer mit `index.html`**. Nach Änderungen
-  an der Web-App `npx cap sync ios`
+  an der Web-App `npx cap sync ios`. Die Live-Aktivität (Sperrbildschirm) ist ein
+  eigenes Plugin plus Widget-Erweiterung; **angemeldet wird das Plugin in
+  `ViewController.swift`, eingesetzt vom `SceneDelegate`** (nicht vom Storyboard)
 - `routenplaner/sw.js` + `manifest.webmanifest` – installierbare Web-App (PWA).
   **Beim Ändern von `sw.js` die `VERSION` hochzählen**, sonst behalten bestehende
   Installationen ihren alten Cache. Alles, was die Seiten laden, muss entweder in
