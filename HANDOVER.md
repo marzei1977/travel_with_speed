@@ -24,6 +24,8 @@ echten Fahrt bei gesperrtem Bildschirm durchhält, ist noch nicht geprüft.
 | Name | „Freie Bahn" statt „Linke Spur" (technische Kennungen behalten den alten Namen) |
 | iPhone-App | Capacitor-Hülle in `app/`, Hintergrund-Ortung über Plugin, im Simulator voll geprüft, auf dem iPhone installiert (Baustein 2) |
 | Plan | `APP-PLAN.md` mit Recht und Diensten, Namen, Store-Texten |
+| Bedienung | untere Leiste (`leiste.js`): Navigation, Aufzeichnen, Auswerten, Über; Über-Seite mit Datenstand; neues Icon (`icons/icon.svg`) |
+| Live-Vergleich | „Diese Route fahren" legt den Plan je km ab (`routenplaner:fahrplan`), Aufzeichnen zeigt ± Minuten gegen den Plan; Pausen ab 3 min herausgerechnet. Nur im Browser mit vorgetäuschter Fahrt geprüft |
 
 Alles ist gepusht (letzter eigener Commit `98883d7`).
 
