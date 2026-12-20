@@ -531,12 +531,6 @@
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <h1>Freie Bahn</h1>
-      <p>Die Ankunftszeit für Leute, die zügig fahren: Routenvergleich nach echten
-         Tempolimits, Baustellen und Verkehr – nicht nach Durchschnittstempo.</p>
-    </header>
-
     <div id="load-error" class="box error">
       <code>data/routes.json</code> ließ sich nicht laden. Die Seite braucht einen
       HTTP-Server, ein Doppelklick auf die Datei genügt nicht.
@@ -649,22 +643,13 @@
 
     <div id="routes"></div>
 
-    <p class="note" id="routes-note" style="display:none"></p>
-
     <div class="card" id="map-panel" style="display:none">
       <h2 class="card-title">Karte</h2>
       <div id="map"></div>
       <div class="map-legend" id="map-legend"></div>
     </div>
 
-    <div class="card" id="datastate-panel" style="display:none">
-      <h2 class="card-title">Datenstand</h2>
-      <table class="data-table" id="datastate-table"></table>
-    </div>
-
     <footer>
-      OpenStreetMap · OSRM · <a href="https://verkehr.autobahn.de" target="_blank" rel="noopener">Autobahn GmbH</a> ·
-      <a href="https://www.bast.de" target="_blank" rel="noopener">BASt</a> — <a href="README.md">Annahmen &amp; Grenzen</a>
       <div id="offline-box" class="offline-box" hidden>
         <span id="offline-text">Für unterwegs: die Streckendaten einmal herunterladen, dann rechnet die
           App auch ohne Netz.</span>
@@ -1514,6 +1499,7 @@
   // Datenstand
   // ---------------------------------------------------------------------------
 
+  const DATENSTAND_STORAGE_KEY = "routenplaner:datenstand";
   function renderDataState() {
     const rows = [
       [
@@ -1554,13 +1540,12 @@
         "typisierte Ganglinie mit Zuschlag für Freitagnachmittag und Sonntagabend",
       ],
     ];
-    document.getElementById("datastate-table").innerHTML = rows
-      .map(
-        ([was, quelle, stand]) =>
-          `<tr><td>${was}</td><td>${quelle}<span class="sub">${stand}</span></td></tr>`
-      )
-      .join("");
-    document.getElementById("datastate-panel").style.display = "block";
+    // Angezeigt wird das auf der Über-Seite. Die lädt die 6 MB Daten nicht
+    // selbst, sondern liest, was die Navigation beim letzten Start vorfand.
+    try {
+      localStorage.setItem(DATENSTAND_STORAGE_KEY,
+        JSON.stringify({ geprueft: new Date().toISOString(), zeilen: rows }));
+    } catch { /* Speicher voll – die Über-Seite sagt dann "noch nicht geladen" */ }
   }
 
   function render() {
@@ -1627,14 +1612,6 @@
       });
     });
 
-    const note = document.getElementById("routes-note");
-    note.style.display = "block";
-    note.textContent =
-      `Die beiden Referenzzeiten je Strecke rechnen mit Verkehr, ${userSpeed} km/h Wunschgeschwindigkeit` +
-      `${tolerance ? ` und +${tolerance} km/h über ausgeschilderten Limits` : ""} zu festen Zeitpunkten – ` +
-      `dadurch sind die Strecken untereinander vergleichbar, unabhängig von der oben gewählten Abfahrt. ` +
-      `Eine Karte anklicken hebt die Strecke unten hervor. "Maps" öffnet sie in Google Maps mit ` +
-      `Stützpunkten auf der Autobahn; dazwischen wählt Maps den Weg weiterhin selbst.`;
 
     renderMap(results);
 

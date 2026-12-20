@@ -1,4 +1,4 @@
-// Untere Leiste zum Wechseln zwischen den drei Bereichen der App.
+// Untere Leiste zum Wechseln zwischen den Bereichen der App.
 //
 // Eine Datei für alle Seiten, damit die Leiste überall gleich aussieht. Die
 // Pfade werden aus der Adresse dieses Skripts abgeleitet, so funktioniert sie
@@ -26,12 +26,17 @@
       id: "fahrt", pfad: "fahrt/index.html", name: "Auswerten",
       icon: '<path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V6"/><path d="M17 16v-8"/>',
     },
+    {
+      id: "ueber", pfad: "ueber/index.html", name: "Über",
+      icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".9" fill="currentColor" stroke="none"/>',
+    },
   ];
 
   // Welcher Bereich ist offen? Am Unterordner hinter der Basis erkennbar.
   const rest = decodeURIComponent(location.pathname).slice(decodeURIComponent(basis.pathname).length);
   const aktiv = rest.startsWith("aufzeichnen/") ? "aufzeichnen"
-              : rest.startsWith("fahrt/") ? "fahrt" : "navigation";
+              : rest.startsWith("fahrt/") ? "fahrt"
+              : rest.startsWith("ueber/") ? "ueber" : "navigation";
 
   const stil = document.createElement("style");
   stil.textContent = `

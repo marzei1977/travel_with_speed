@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="manifest" href="../manifest.webmanifest" />
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+<link rel="icon" href="../icons/icon-192.png" type="image/png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Freie Bahn" />
+<title>Über – Freie Bahn</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f5f7; --surface: #ffffff; --surface-sunken: #f0f0f3;
+    --text: #1d1d1f; --muted: #86868b; --hairline: rgba(0,0,0,.08);
+    --accent: #0071e3;
+    --shadow: 0 1px 2px rgba(0,0,0,.04), 0 10px 30px -12px rgba(0,0,0,.18);
+    --r-card: 20px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000; --surface: #1c1c1e; --surface-sunken: #2c2c2e;
+      --text: #f5f5f7; --muted: #98989d; --hairline: rgba(255,255,255,.12);
+      --accent: #0a84ff;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 30px -12px rgba(0,0,0,.7);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    padding: max(2rem, calc(env(safe-area-inset-top) + 1rem))
+             max(1.25rem, env(safe-area-inset-right))
+             calc(4rem + env(safe-area-inset-bottom))
+             max(1.25rem, env(safe-area-inset-left));
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .kopf { display: flex; align-items: center; gap: 1rem; margin: .6rem 0 1.6rem; }
+  .kopf img { width: 64px; height: 64px; border-radius: 15px; box-shadow: var(--shadow); }
+  h1 { font-size: clamp(1.8rem,5.5vw,2.4rem); line-height: 1.05; letter-spacing: -.03em; margin: 0; }
+  .kopf p { margin: .2rem 0 0; color: var(--muted); font-size: .875rem; }
+  .lead { font-size: 1.0625rem; margin: 0 0 1.6rem; max-width: 34em; }
+  .card { background: var(--surface); border-radius: var(--r-card); box-shadow: var(--shadow);
+          padding: 1.5rem; margin-bottom: 1rem; }
+  .card-title { font-size: .8125rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase;
+                color: var(--muted); margin: 0 0 1.1rem; }
+  .card p { margin: 0 0 .8rem; }
+  .card p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  td { padding: .6rem 0; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { color: var(--muted); width: 40%; padding-right: 1rem; }
+  .sub { display: block; color: var(--muted); font-size: .8125rem; margin-top: .15rem; }
+  .leer { color: var(--muted); font-size: .875rem; }
+  .quellen { font-size: .875rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kopf">
+      <img src="../icons/icon-192.png" alt="" />
+      <div>
+        <h1>Freie Bahn</h1>
+        <p>Routenplaner nach echten Tempolimits</p>
+      </div>
+    </div>
+
+    <p class="lead">Die Ankunftszeit für Leute, die zügig fahren: Routenvergleich nach echten
+       Tempolimits, Baustellen und Verkehr – nicht nach Durchschnittstempo.</p>
+
+    <div class="card">
+      <h2 class="card-title">So liest du die Ergebnisse</h2>
+      <p id="referenz"></p>
+      <p>Eine Karte anklicken hebt die Strecke unten hervor. „Maps“ öffnet sie in Google Maps mit
+         Stützpunkten auf der Autobahn; dazwischen wählt Maps den Weg weiterhin selbst.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Datenstand</h2>
+      <table id="datenstand"></table>
+      <p class="leer" id="datenstand-leer" hidden>Noch nicht geladen – einmal die Navigation öffnen.</p>
+      <p class="leer" id="datenstand-geprueft"></p>
+    </div>
+
+    <div class="card quellen">
+      <h2 class="card-title">Quellen</h2>
+      <p>OpenStreetMap · OSRM ·
+         <a href="https://verkehr.autobahn.de" target="_blank" rel="noopener">Autobahn GmbH</a> ·
+         <a href="https://www.bast.de" target="_blank" rel="noopener">BASt</a></p>
+      <p><a href="../README.md">Annahmen &amp; Grenzen des Modells</a></p>
+    </div>
+  </div>
+
+<script src="../leiste.js"></script>
+<script>
+  // Die Werte stellt die Navigation ein; hier nur nachlesen.
+  const tempo = Number(localStorage.getItem("routenplaner:wunschgeschwindigkeit")) || 150;
+  const toleranz = Number(localStorage.getItem("routenplaner:toleranz")) || 0;
+  document.getElementById("referenz").textContent =
+    `Die beiden Referenzzeiten je Strecke rechnen mit Verkehr, ${tempo} km/h Wunschgeschwindigkeit` +
+    `${toleranz ? ` und +${toleranz} km/h über ausgeschilderten Limits` : ""} zu festen Zeitpunkten – ` +
+    `dadurch sind die Strecken untereinander vergleichbar, unabhängig von der gewählten Abfahrt.`;
+
+  // Datenstand: schreibt die Navigation beim Laden der Daten (routenplaner:datenstand).
+  let stand = null;
+  try { stand = JSON.parse(localStorage.getItem("routenplaner:datenstand") || "null"); } catch { }
+  const esc = (t) => String(t).replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]));
+  if (stand?.zeilen?.length) {
+    document.getElementById("datenstand").innerHTML = stand.zeilen.map(([was, quelle, wann]) =>
+      `<tr><td>${esc(was)}</td><td>${esc(quelle)}<span class="sub">${esc(wann)}</span></td></tr>`).join("");
+    document.getElementById("datenstand-geprueft").textContent =
+      "Zuletzt geladen " + new Date(stand.geprueft).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" });
+  } else {
+    document.getElementById("datenstand-leer").hidden = false;
+  }
+
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
+</script>
+</body>
+</html>

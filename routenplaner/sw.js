@@ -15,7 +15,7 @@
 // Alles Übrige (OSRM, Photon, die Autobahn-API) läuft ausschließlich über das
 // Netz – veraltete Baustellenmeldungen wären schlimmer als gar keine.
 
-const VERSION = "v13";
+const VERSION = "v14";
 const SHELL_CACHE = `linke-spur-shell-${VERSION}`;
 const DATEN_CACHE = `linke-spur-daten-${VERSION}`;
 const KACHEL_CACHE = `linke-spur-kacheln-${VERSION}`;
@@ -28,6 +28,8 @@ const SHELL = [
   "./fahrt/index.html",
   "./aufzeichnen/",
   "./aufzeichnen/index.html",
+  "./ueber/",
+  "./ueber/index.html",
   "./manifest.webmanifest",
   // Rechenkern für den Modellvergleich in der Fahrtauswertung.
   "./modell.js",
