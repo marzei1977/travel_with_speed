@@ -15,7 +15,7 @@
 // Alles Übrige (OSRM, Photon, die Autobahn-API) läuft ausschließlich über das
 // Netz – veraltete Baustellenmeldungen wären schlimmer als gar keine.
 
-const VERSION = "v12";
+const VERSION = "v13";
 const SHELL_CACHE = `linke-spur-shell-${VERSION}`;
 const DATEN_CACHE = `linke-spur-daten-${VERSION}`;
 const KACHEL_CACHE = `linke-spur-kacheln-${VERSION}`;
@@ -33,6 +33,8 @@ const SHELL = [
   "./modell.js",
   // Web oder native Hülle: Datenquelle und Ortung.
   "./plattform.js",
+  // Untere Leiste zwischen Navigation, Aufzeichnen und Auswerten.
+  "./leiste.js",
   // Die Korridordefinitionen liegen neben data/ und wurden deshalb leicht
   // übersehen – ohne sie kennt die Seite offline keine einzige Strecke.
   "./config/corridors.json",
