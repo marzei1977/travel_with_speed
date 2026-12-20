@@ -488,6 +488,12 @@
     text-decoration: none; font-weight: 500; white-space: nowrap;
   }
   .maps-btn:hover { background: var(--accent-soft); }
+  .fahren-btn {
+    display: block; width: 100%; margin-top: 1rem; padding: 0.7rem 1rem;
+    border: none; border-radius: 12px; background: var(--accent-soft); color: var(--accent);
+    font: inherit; font-size: 0.9375rem; font-weight: 600; cursor: pointer;
+  }
+  .fahren-btn:hover { background: var(--accent); color: #fff; }
   .data-table td:first-child { color: var(--muted); width: 40%; }
   .note { font-size: 0.8125rem; color: var(--muted); margin-top: 1rem; }
 
@@ -1054,6 +1060,9 @@
     // Vollsperrungen, die zum Zeitpunkt der Durchfahrt gelten. Die Route ist dann
     // so nicht fahrbar – die gerechnete Zeit enthält keine Umleitung.
     const closures = new Map();
+    // Fahrzeit bis zum Ende jedes Kilometers – Grundlage für den Vergleich
+    // während der Fahrt (Seite Aufzeichnen).
+    const kumStunden = [];
 
     route.segments.forEach((segment, index) => {
       const segKm = segment.distanceMeters / 1000;
@@ -1113,6 +1122,7 @@
         const zuschlag = accelPenaltyHours(prevSpeed, baseSpeed);
         accelLossHours += zuschlag;
         timeHours += segKm / baseSpeed + zuschlag;
+        kumStunden.push(timeHours);
         prevSpeed = baseSpeed;
         if (segment.maxspeedTag === "none") {
           noneKm += segKm;
@@ -1145,6 +1155,7 @@
       const zuschlag = accelPenaltyHours(prevSpeed, segKm / segStunden);
       accelLossHours += zuschlag;
       timeHours += segStunden + zuschlag;
+      kumStunden.push(timeHours);
       prevSpeed = roadworkSpeed;
       roadworkKm += affectedKm;
       limitedKm += affectedKm;
@@ -1175,6 +1186,7 @@
       arrival: new Date(date.getTime() + timeHours * 3600_000),
       roadworks: [...roadworkItems.values()],
       closures: [...closures.values()],
+      kumStunden,
     };
   }
 
@@ -1310,6 +1322,7 @@
         </div>` : ""}
         ${ref}
         ${renderRoadworks(roadworks)}
+        ${closed ? "" : `<button type="button" class="fahren-btn" data-fahren="${route.id}">Diese Route fahren</button>`}
       </div>`;
   }
 
@@ -1500,6 +1513,32 @@
   // ---------------------------------------------------------------------------
 
   const DATENSTAND_STORAGE_KEY = "routenplaner:datenstand";
+  const FAHRPLAN_STORAGE_KEY = "routenplaner:fahrplan";
+
+  // Plan für den Vergleich während der Fahrt: je Kilometerende Lage,
+  // Kilometerstand und gerechnete Fahrzeit ab Start. Gerechnet ab jetzt, denn
+  // der Verkehr hängt an der Uhrzeit, zu der man einen Abschnitt erreicht.
+  function fahrplanSichern(corridor, route, userSpeed, { useTraffic, tolerance }) {
+    const jetzt = new Date();
+    const plan = computeRoute(corridor, route, userSpeed, { date: jetzt, useTraffic, tolerance });
+    const s0 = route.segments[0];
+    const punkte = [[+s0.start.lat.toFixed(5), +s0.start.lon.toFixed(5), 0, 0]];
+    let km = 0;
+    route.segments.forEach((seg, i) => {
+      km += seg.distanceMeters / 1000;
+      punkte.push([+seg.end.lat.toFixed(5), +seg.end.lon.toFixed(5),
+                   +km.toFixed(3), Math.round(plan.kumStunden[i] * 3600)]);
+    });
+    try {
+      localStorage.setItem(FAHRPLAN_STORAGE_KEY, JSON.stringify({
+        erstellt: jetzt.toISOString(),
+        strecke: corridor.name || corridor.id,
+        route: route.label,
+        wunschtempo: userSpeed, toleranz: tolerance, verkehr: useTraffic,
+        punkte,
+      }));
+    } catch { /* Speicher voll – dann ohne Vergleich aufzeichnen */ }
+  }
   function renderDataState() {
     const rows = [
       [
@@ -1607,8 +1646,19 @@
     // in Tabelle, Legende und Karte.
     routesEl.querySelectorAll(".result").forEach((el) => {
       el.addEventListener("click", (ev) => {
-        if (ev.target.closest("a") || ev.target.closest("summary")) return;
+        if (ev.target.closest("a") || ev.target.closest("summary") || ev.target.closest("button")) return;
         selectRoute(el.dataset.route);
+      });
+    });
+
+    // "Diese Route fahren": Plan ab jetzt rechnen und für die Aufzeichnung
+    // ablegen, die während der Fahrt dagegen vergleicht.
+    routesEl.querySelectorAll("[data-fahren]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const r = results.find((x) => x.route.id === btn.dataset.fahren);
+        if (!r) return;
+        fahrplanSichern(corridor, r.route, userSpeed, { useTraffic, tolerance });
+        location.href = "aufzeichnen/index.html";
       });
     });
 

@@ -89,6 +89,27 @@
   .hinweis.warnung { background: rgba(196,39,27,.1); }
   .hinweis b { font-weight: 650; }
 
+  /* Vergleich mit dem Plan: die Abweichung ist die eine Zahl, die beim Fahren zählt. */
+  .plan-kopf { display: flex; align-items: flex-start; gap: .8rem; }
+  .plan-kopf .titel { font-weight: 600; }
+  .plan-kopf .unter { font-size: .8125rem; color: var(--muted); }
+  .plan-kopf button { margin-left: auto; padding: .4rem .8rem; font-size: .8125rem; }
+  .delta { display: flex; align-items: baseline; gap: .7rem; margin-top: 1rem; }
+  .delta .v { font-size: clamp(2.6rem,13vw,3.6rem); font-weight: 700; letter-spacing: -.04em; line-height: 1;
+              font-variant-numeric: tabular-nums; white-space: nowrap; flex: none; }
+  .delta .l { color: var(--muted); font-size: .9375rem; }
+  .delta.vor .v { color: var(--gut); }
+  .delta.hinter .v { color: var(--warn); }
+  .delta.aus .v { color: var(--muted); font-size: 1.6rem; font-weight: 500; letter-spacing: -.01em; }
+  .fortschritt { position: relative; height: 8px; border-radius: 4px; background: var(--surface-sunken); margin-top: 1.1rem; }
+  .fortschritt .ist { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--accent); width: 0; }
+  .fortschritt .soll { position: absolute; top: -4px; width: 2px; height: 16px; background: var(--text); opacity: .5;
+                       left: 0; display: none; }
+  .fortschritt-l { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); margin-top: .35rem; }
+  .plan .werte { margin-top: 1rem; }
+  .verlauf { display: block; width: 100%; height: 56px; margin-top: 1rem; }
+  .plan-fuss { font-size: .8125rem; color: var(--muted); margin-top: .6rem; }
+
   .liste { list-style: none; margin: 0; padding: 0; }
   .liste li { display: flex; align-items: center; gap: .8rem; padding: .8rem 0; border-bottom: 1px solid var(--hairline); }
   .liste li:last-child { border-bottom: none; }
@@ -115,6 +136,23 @@
       <p>Zeichnet die Strecke direkt hier auf – ohne fremde App und ohne Dateien hin- und
          herzuschieben. Am Ziel geht es mit einem Tippen in die Auswertung.</p>
     </header>
+
+    <div class="card plan" id="plan" hidden>
+      <div class="plan-kopf">
+        <div><div class="titel" id="plan-titel"></div><div class="unter" id="plan-unter"></div></div>
+        <button class="btn-zweit" id="plan-weg">Entfernen</button>
+      </div>
+      <div class="delta aus" id="plan-delta"><span class="v" id="plan-delta-v">–</span><span class="l" id="plan-delta-l"></span></div>
+      <div class="fortschritt"><div class="ist" id="plan-ist"></div><div class="soll" id="plan-soll"></div></div>
+      <div class="fortschritt-l"><span id="plan-km">0 km</span><span>Strich: wo der Plan dich sieht</span></div>
+      <div class="werte">
+        <div class="wert"><div class="k" id="plan-fahrzeit">0:00</div><div class="l">Fahrzeit</div></div>
+        <div class="wert"><div class="k" id="plan-ankunft">–</div><div class="l">Ankunft neu</div></div>
+        <div class="wert"><div class="k" id="plan-ankunft-plan">–</div><div class="l">laut Plan</div></div>
+      </div>
+      <svg class="verlauf" id="plan-verlauf" viewBox="0 0 300 56" preserveAspectRatio="none" aria-label="Abweichung über die Strecke"></svg>
+      <div class="plan-fuss" id="plan-fuss"></div>
+    </div>
 
     <div class="card tacho">
       <div class="v wartet" id="tempo">–</div>
@@ -276,6 +314,14 @@
     $("punkte").textContent = lauf.punkte;
   }
 
+  // Kurzfassung des Vergleichs für die Liste der Fahrten.
+  function planErgebnis() {
+    const v = lauf?.vergleich;
+    if (!plan || !v || v.start == null) return null;
+    return { strecke: plan.strecke, route: plan.route, deltaSek: Math.round(v.delta),
+             km: Math.round(v.km - v.startKm), ziel: v.ziel };
+  }
+
   async function blockSichern(erzwingen = false) {
     if (!lauf || !lauf.blockPunkte.length) return;
     if (!erzwingen && Date.now() < lauf.blockBis) return;
@@ -285,7 +331,7 @@
       await schreibe("bloecke", block);
       await schreibe("fahrten", {
         id: lauf.id, start: lauf.start, ende: Date.now(),
-        punkte: lauf.punkte, meter: Math.round(lauf.meter), offen: true,
+        punkte: lauf.punkte, meter: Math.round(lauf.meter), offen: true, plan: planErgebnis(),
       });
     } catch (e) {
       hinweis("Der Gerätespeicher nimmt nichts mehr an. Bitte eine ältere Fahrt löschen – " +
@@ -305,8 +351,16 @@
       t: Math.round(pos.timestamp),
     };
     if (pos.coords.altitude != null) p.ele = Math.round(pos.coords.altitude);
-    if (lauf.letzter) lauf.meter += distM(lauf.letzter, p);
+    let kmh = pos.coords.speed != null && pos.coords.speed >= 0 ? pos.coords.speed * 3.6 : null;
+    let luecke = null;
+    if (lauf.letzter) {
+      const m = distM(lauf.letzter, p);
+      lauf.meter += m;
+      if (kmh == null && p.t > lauf.letzter.t) kmh = (m / ((p.t - lauf.letzter.t) / 1000)) * 3.6;
+      luecke = { ms: p.t - lauf.letzter.t, m };
+    }
     lauf.letzter = p;
+    vergleiche(p, kmh, luecke);
     lauf.punkte++;
     lauf.blockPunkte.push(p);
     zeigeStatus("gut", `zeichnet auf · Ortung ±${Math.round(g)} m`, true);
@@ -335,12 +389,15 @@
       hinweis("Dieses Gerät liefert dem Browser keine Position.", true);
       return;
     }
+    plan = ladePlan();
     lauf = {
       id: `f${Date.now()}`, start: Date.now(), punkte: 0, letzter: null,
       meter: 0, blockNr: 0, blockPunkte: [], blockBis: Date.now() + BLOCK_MS,
     };
     $("start").hidden = true;
     $("stop").hidden = false;
+    zeigePlanKopf();
+    zeigeVergleich();
     $("tempo").textContent = "0";
     $("tempo").classList.remove("wartet");
     zeigeStatus("warn", "sucht Satelliten …", true);
@@ -358,7 +415,7 @@
       : "<b>Bildschirm bitte anlassen.</b> Sperrst du ihn oder wechselst die App, " +
         "entsteht eine Lücke – Web-Apps bekommen im Hintergrund keinen Standort.");
 
-    ticker = setInterval(() => aktualisiereAnzeige(null), 1000);
+    ticker = setInterval(() => { aktualisiereAnzeige(null); zeigeVergleich(); }, 1000);
     try {
       // Punkte können eintreffen, bevor starten() zurückkehrt; lauf steht schon.
       const stop = await PLATTFORM.ortung.starten(
@@ -385,7 +442,7 @@
       if (lauf.punkte >= 10) {
         await schreibe("fahrten", {
           id: lauf.id, start: lauf.start, ende: Date.now(),
-          punkte: lauf.punkte, meter: Math.round(lauf.meter), offen: false,
+          punkte: lauf.punkte, meter: Math.round(lauf.meter), offen: false, plan: planErgebnis(),
         });
         zeigeStatus("gut", `${lauf.punkte} Punkte über ${(lauf.meter / 1000).toFixed(1).replace(".", ",")} km gesichert`);
         hinweis("");
@@ -395,6 +452,8 @@
       }
     }
     lauf = null;
+    zeigePlanKopf();
+    zeigeVergleich();
     $("strecke").textContent = "0,0"; $("dauer").textContent = "0:00"; $("punkte").textContent = "0";
     zeigeListe();
   }
@@ -412,6 +471,200 @@
 
   // Beim Schließen der Seite retten, was noch nicht geschrieben ist.
   window.addEventListener("pagehide", () => { if (lauf) blockSichern(true); });
+
+  // --- Vergleich mit dem Plan -----------------------------------------------
+  // Den Plan legt die Navigation über "Diese Route fahren" ab: je Kilometerende
+  // [lat, lon, km, Sekunden ab Start]. Jede Position wird auf diese Linie
+  // gelegt; die Abweichung ist gefahrene Zeit minus geplante Zeit für dasselbe
+  // Stück. Gezählt ab dem ersten Punkt auf der Route – wer schon unterwegs
+  // startet, wird nicht für die Anfahrt bestraft.
+  const FAHRPLAN_KEY = "routenplaner:fahrplan";
+  const PLAN_MAX_ALTER_MS = 12 * 3600_000;
+  const AUF_ROUTE_M = 300;       // näher dran gilt als "auf der Route"
+  const ABSEITS_M = 500;         // weiter weg: Vergleich ruht
+  const PAUSE_AB_MS = 3 * 60_000; // so langer Stillstand zählt als Pause
+
+  function ladePlan() {
+    try {
+      const p = JSON.parse(localStorage.getItem(FAHRPLAN_KEY) || "null");
+      if (!p?.punkte?.length || Date.now() - new Date(p.erstellt) > PLAN_MAX_ALTER_MS) return null;
+      p.gesamtKm = p.punkte.at(-1)[2];
+      p.gesamtSek = p.punkte.at(-1)[3];
+      return p;
+    } catch { return null; }
+  }
+  let plan = ladePlan();
+
+  // Lage auf dem Plan: nächster Punkt auf den Kilometerstücken, in ebener
+  // Näherung – auf einem Kilometer genügt das.
+  function projiziere(p, i) {
+    const a = plan.punkte[i], b = plan.punkte[i + 1];
+    const kx = 111320 * Math.cos(rad(a[0])), ky = 110540;
+    const bx = (b[1] - a[1]) * kx, by = (b[0] - a[0]) * ky;
+    const px = (p.lon - a[1]) * kx, py = (p.lat - a[0]) * ky;
+    const l2 = bx * bx + by * by;
+    const t = l2 ? Math.max(0, Math.min(1, (px * bx + py * by) / l2)) : 0;
+    const d = Math.hypot(px - t * bx, py - t * by);
+    return { i, t, d, km: a[2] + t * (b[2] - a[2]), sek: a[3] + t * (b[3] - a[3]) };
+  }
+  function aufPlan(p, hinweisIdx) {
+    const n = plan.punkte.length - 1;
+    const suche = (von, bis) => {
+      let best = null;
+      for (let i = Math.max(0, von); i < Math.min(n, bis); i++) {
+        const m = projiziere(p, i);
+        if (!best || m.d < best.d) best = m;
+      }
+      return best;
+    };
+    // Erst in der Nähe der letzten Lage (schnell, und keine Sprünge auf
+    // Stellen, an denen die Route sich selbst nahe kommt), sonst überall.
+    let m = hinweisIdx != null ? suche(hinweisIdx - 3, hinweisIdx + 40) : null;
+    if (!m || m.d > AUF_ROUTE_M) {
+      const alle = suche(0, n);
+      if (alle && (!m || alle.d < m.d)) m = alle;
+    }
+    return m;
+  }
+  // Umkehrung: bis zu welchem Kilometer wäre man laut Plan nach `sek` gekommen?
+  function kmBeiPlanSek(sek) {
+    const P = plan.punkte;
+    if (sek <= 0) return P[0][2];
+    for (let i = 1; i < P.length; i++) {
+      if (P[i][3] >= sek) {
+        const t = (sek - P[i - 1][3]) / ((P[i][3] - P[i - 1][3]) || 1);
+        return P[i - 1][2] + t * (P[i][2] - P[i - 1][2]);
+      }
+    }
+    return P.at(-1)[2];
+  }
+
+  const uhr = (ms) => new Date(ms).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+  const minText = (sek) => {
+    const m = Math.round(Math.abs(sek) / 60);
+    return m === 0 ? "±0 min" : `${sek < 0 ? "−" : "+"}${m} min`;
+  };
+
+  function vergleiche(p, kmh, luecke) {
+    if (!plan || !lauf) return;
+    const v = lauf.vergleich || (lauf.vergleich = {
+      start: null, startKm: 0, startSek: 0, idx: null, pauseMs: 0, stillSeit: null,
+      abseitsSeit: null, km: 0, sek: 0, delta: 0, verlauf: [], ziel: false,
+    });
+    // Halt ohne Punkte (Bildschirm gesperrt im Browser, iOS pausiert die
+    // Ortung): eine lange Lücke, über die man kaum vorangekommen ist, ist Pause.
+    // Eine Lücke mit Strecke dazwischen bleibt Fahrzeit.
+    if (luecke && v.start != null && luecke.ms >= PAUSE_AB_MS && luecke.m < 500) {
+      v.pauseMs += luecke.ms;
+      v.stillSeit = null;
+    }
+    // Stillstand: ab drei Minuten Pause, die nicht als Rückstand zählt.
+    else if (kmh != null && kmh < 3) { if (v.stillSeit == null) v.stillSeit = p.t; }
+    else if (kmh != null && kmh > 8 && v.stillSeit != null) {
+      if (p.t - v.stillSeit >= PAUSE_AB_MS && v.start != null) v.pauseMs += p.t - v.stillSeit;
+      v.stillSeit = null;
+    }
+
+    const m = aufPlan(p, v.idx);
+    if (!m || m.d > ABSEITS_M) {
+      if (v.abseitsSeit == null) v.abseitsSeit = p.t;
+      zeigeVergleich();
+      return;
+    }
+    if (m.d > AUF_ROUTE_M) { zeigeVergleich(); return; }
+    v.abseitsSeit = null;
+    if (v.start == null) { v.start = p.t; v.startKm = m.km; v.startSek = m.sek; }
+    // Rückwärts nur bei echtem Sprung zulassen (GPS-Zittern im Stand).
+    if (m.km < v.km && v.km - m.km < 0.3) { zeigeVergleich(); return; }
+    v.idx = m.i; v.km = m.km; v.sek = m.sek;
+    v.delta = fahrzeitMs(v, p.t) / 1000 - (m.sek - v.startSek);
+    const kmGanz = Math.floor(m.km);
+    if (!v.verlauf.length || kmGanz > v.verlauf.at(-1)[0]) v.verlauf.push([kmGanz, Math.round(v.delta)]);
+    if (plan.gesamtKm - m.km < 0.3) v.ziel = true;
+    zeigeVergleich();
+  }
+  function laufendePause(v, jetzt) {
+    return v.stillSeit != null && jetzt - v.stillSeit >= PAUSE_AB_MS ? jetzt - v.stillSeit : 0;
+  }
+  function fahrzeitMs(v, jetzt) {
+    return v.start == null ? 0 : jetzt - v.start - v.pauseMs - laufendePause(v, jetzt);
+  }
+
+  function zeigePlanKopf() {
+    $("plan").hidden = !plan;
+    if (!plan) return;
+    $("plan-titel").textContent = `${plan.strecke} · ${plan.route.replace(/^via\s+/, "via ")}`;
+    $("plan-unter").textContent =
+      `Plan ${Math.floor(plan.gesamtSek / 3600)}:${zwei(Math.round(plan.gesamtSek / 60) % 60)} h für ${Math.round(plan.gesamtKm)} km · ${plan.wunschtempo} km/h` +
+      ` · gerechnet ${new Date(plan.erstellt).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
+    $("plan-weg").hidden = !!lauf;
+  }
+
+  function zeigeVergleich() {
+    if (!plan) return;
+    const v = lauf?.vergleich;
+    const box = $("plan-delta");
+    const jetzt = Date.now();
+    if (!v || v.start == null) {
+      box.className = "delta aus";
+      $("plan-delta-v").textContent = lauf ? "wartet" : "–";
+      $("plan-delta-l").textContent = lauf ? "Vergleich beginnt auf der Route" : "beginnt mit der Aufzeichnung";
+      $("plan-km").textContent = `0 von ${Math.round(plan.gesamtKm)} km`;
+      $("plan-fahrzeit").textContent = "0:00";
+      $("plan-ankunft").textContent = "–";
+      $("plan-ankunft-plan").textContent = "–";
+      $("plan-soll").style.display = "none";
+      $("plan-ist").style.width = "0";
+      zeigeVerlauf([]);
+      $("plan-fuss").textContent = "";
+      return;
+    }
+    if (v.abseitsSeit != null && jetzt - v.abseitsSeit > 30_000) {
+      box.className = "delta aus";
+      $("plan-delta-v").textContent = "abseits";
+      $("plan-delta-l").textContent = `zuletzt ${minText(v.delta)} · zurück auf die Route`;
+    } else {
+      box.className = "delta " + (Math.abs(v.delta) < 30 ? "" : v.delta < 0 ? "vor" : "hinter");
+      $("plan-delta-v").textContent = minText(v.delta);
+      $("plan-delta-l").textContent = v.ziel ? "am Ziel" :
+        Math.abs(v.delta) < 30 ? "genau im Plan" : v.delta < 0 ? "schneller als geplant" : "langsamer als geplant";
+    }
+    const gefahren = v.km - v.startKm;
+    $("plan-km").textContent = `${Math.round(gefahren)} von ${Math.round(plan.gesamtKm - v.startKm)} km`;
+    $("plan-ist").style.width = `${(v.km / plan.gesamtKm) * 100}%`;
+    const fz = fahrzeitMs(v, jetzt);
+    const sollKm = kmBeiPlanSek(v.startSek + fz / 1000);
+    $("plan-soll").style.display = "block";
+    $("plan-soll").style.left = `calc(${(sollKm / plan.gesamtKm) * 100}% - 1px)`;
+    $("plan-fahrzeit").textContent = fmtDauer(fz);
+    const pause = v.pauseMs + laufendePause(v, jetzt);
+    $("plan-ankunft").textContent = v.ziel ? uhr(jetzt) : uhr(jetzt + (plan.gesamtSek - v.sek) * 1000);
+    $("plan-ankunft-plan").textContent = uhr(v.start + (plan.gesamtSek - v.startSek) * 1000);
+    $("plan-fuss").textContent = pause >= 60_000
+      ? `Pausen ${Math.round(pause / 60_000)} min – nicht als Rückstand gezählt, in „Ankunft neu“ schon enthalten.`
+      : "";
+    zeigeVerlauf(v.verlauf);
+  }
+
+  // Abweichung je Kilometer: oben = vor dem Plan, unten = dahinter.
+  function zeigeVerlauf(punkte) {
+    const svg = $("plan-verlauf");
+    if (punkte.length < 2) { svg.innerHTML = ""; return; }
+    const maxKm = Math.max(plan.gesamtKm, 1);
+    const maxAbw = Math.max(120, ...punkte.map(([, d]) => Math.abs(d)));
+    const y = (d) => 28 + (d / maxAbw) * 24;
+    const pfad = punkte.map(([km, d]) => `${((km / maxKm) * 300).toFixed(1)},${y(d).toFixed(1)}`).join(" ");
+    svg.innerHTML =
+      `<line x1="0" y1="28" x2="300" y2="28" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>` +
+      `<polyline points="${pfad}" fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+  }
+
+  $("plan-weg").addEventListener("click", () => {
+    if (!confirm("Plan entfernen? Die Aufzeichnung läuft dann ohne Vergleich.")) return;
+    localStorage.removeItem(FAHRPLAN_KEY);
+    plan = null;
+    zeigePlanKopf();
+  });
 
   // --- GPX -------------------------------------------------------------------
   const xmlSicher = (t) => String(t).replace(/[<>&'"]/g, (c) =>
@@ -455,7 +708,8 @@
       li.innerHTML =
         `<div><div class="titel">${new Date(f.start).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" })}</div>` +
         `<div class="unter">${(f.meter / 1000).toFixed(1).replace(".", ",")} km · ${dauer} · ${f.punkte} Punkte` +
-        `${f.offen ? " · <span class=\"fehler\">unvollständig beendet</span>" : ""}</div></div>` +
+        `${f.offen ? " · <span class=\"fehler\">unvollständig beendet</span>" : ""}` +
+        `${f.plan ? ` · ${minText(f.plan.deltaSek)} ggü. Plan` : ""}</div></div>` +
         `<div class="rechts">
            <button class="btn-primary" data-tun="auswerten">Auswerten</button>
            <button class="btn-zweit" data-tun="gpx">GPX</button>
@@ -482,6 +736,9 @@
     await beenden(true);
     return true;
   };
+
+  zeigePlanKopf();
+  zeigeVergleich();
 
   $("start").addEventListener("click", starten);
   $("stop").addEventListener("click", () => beenden(true));
