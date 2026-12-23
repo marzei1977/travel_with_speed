@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:55:49.990Z",
+  "updatedAt": "2026-12-23T00:52:45.453Z",
   "items": [
     {
       "id": "A9-roadworks-2023-001923--vi-bs.2026-11-12_05-00-00-000.devi-zus.2024-04-08_06-00-00-000.f_001.de71",
@@ -1013,7 +1013,7 @@
       "subtitle": " Darmstadt -> Mönchhof-Dreieck",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "22.12.26 20:00 bis zum 23.12.26 05:00 Uhr.",
+        "23.12.26 von 00:00 bis 05:00 Uhr",
         "",
         "A67: Darmstadt -> Mönchhof-Dreieck, zwischen 0.7 km hinter Hohe Wart und 0.7 km vor AD Mönchhof-Dreieck",
         "",
@@ -1028,9 +1028,10 @@
       "lengthKm": 1.11,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-22T20:00",
-          "bis": "2026-12-23T05:00"
+          "art": "datum",
+          "datum": "2026-12-23",
+          "vonMin": 0,
+          "bisMin": 300
         }
       ],
       "ausnahmen": [],
@@ -6138,7 +6139,7 @@
       ]
     },
     {
-      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-22_20-49-01-204.de0",
+      "id": "A3-warning-NLW_2026_002954--vi-hind.2026-12-23_00-26-01-101.de0",
       "ref": "A3",
       "type": "warning",
       "title": "A3 | Limburg-Süd - Idstein",
@@ -7788,62 +7789,6 @@
       ]
     },
     {
-      "id": "A8-roadworks-2026-062073--vi-bs.2026-12-05_08-00-00-000_003.de0",
-      "ref": "A8",
-      "type": "roadworks",
-      "title": "A8 | Pforzheim-Ost - Pforzheim-Süd",
-      "subtitle": " Karlsruhe -> Stuttgart",
-      "description": [
-        "Zeitraum dieser Bauphase:",
-        "Beginn: 05.12.26 um 08:00 Uhr",
-        "Ende: 23.12.26 um 16:30 Uhr",
-        "(Ende der Gesamtmaßnahme: 23.12.26)",
-        "",
-        "A8: Karlsruhe -> Stuttgart, zwischen 0.8 km hinter AS Pforzheim-Ost und 3.3 km vor AS Pforzheim-Süd",
-        "",
-        "Länge: 0.3 km | Maximale Durchfahrtsbreite: 6.5 m",
-        "",
-        "A8 von Pforzheim-Ost (AS) nach Pforzheim-Süd (AS) Arbeiten an Parkplätzen"
-      ],
-      "isBlocked": false,
-      "von": "2026-12-05T08:00",
-      "bis": "2026-12-23T16:30",
-      "speedLimitKmh": null,
-      "lengthKm": 0.3,
-      "windows": [],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.90799761747872,
-        "lon": 8.772026887802257
-      },
-      "affects": [
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 347,
-          "distanceMeters": 1108
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 348,
-          "distanceMeters": 108
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 349,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "koeln-muenchen",
-          "routeId": "a61",
-          "segmentIndex": 350,
-          "distanceMeters": 593
-        }
-      ]
-    },
-    {
       "id": "A8-roadworks-2025-063400--vi-bs.2026-01-16_05-00-00-000.devi-zus.2021-09-27_00-00-00-000_003.de39",
       "ref": "A8",
       "type": "roadworks",
@@ -8266,7 +8211,7 @@
       "subtitle": " München -> Stuttgart",
       "description": [
         "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "22.12.26 22:00 bis zum 23.12.26 03:00 Uhr.",
+        "23.12.26 von 00:00 bis 03:00 Uhr",
         "",
         "A8: München -> Stuttgart, zwischen 5.6 km hinter AS Odelzhausen und 0.7 km vor AS Adelzhausen",
         "",
@@ -8281,136 +8226,10 @@
       "lengthKm": 1.1,
       "windows": [
         {
-          "art": "zeitraum",
-          "von": "2026-12-22T22:00",
-          "bis": "2026-12-23T03:00"
-        }
-      ],
-      "ausnahmen": [],
-      "coordinate": {
-        "lat": 48.34193310092649,
-        "lon": 11.152356741334168
-      },
-      "affects": [
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 33,
-          "distanceMeters": 1040
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 34,
-          "distanceMeters": 49
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 35,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 36,
-          "distanceMeters": 14
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a8-a7",
-          "segmentIndex": 37,
-          "distanceMeters": 847
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 33,
-          "distanceMeters": 1040
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 34,
-          "distanceMeters": 49
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 35,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 36,
-          "distanceMeters": 14
-        },
-        {
-          "corridorId": "muenchen-koeln",
-          "routeId": "a61",
-          "segmentIndex": 37,
-          "distanceMeters": 847
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 33,
-          "distanceMeters": 1040
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 34,
-          "distanceMeters": 49
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 35,
-          "distanceMeters": 1
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 36,
-          "distanceMeters": 14
-        },
-        {
-          "corridorId": "muenchen-norddeich",
-          "routeId": "a8-a7",
-          "segmentIndex": 37,
-          "distanceMeters": 847
-        }
-      ]
-    },
-    {
-      "id": "A8-roadworks-2026-063723--vi-bs.2026-12-22_20-00-00-000.devi-zus.2026-12-10_20-30-00-000_003.de11",
-      "ref": "A8",
-      "type": "roadworks",
-      "title": "A8 | Odelzhausen - Adelzhausen",
-      "subtitle": " München -> Stuttgart",
-      "description": [
-        "Die Baustelle ist zu folgenden Zeiträumen gültig:",
-        "22.12.26 von 20:00 bis 22:00 Uhr",
-        "",
-        "A8: München -> Stuttgart, zwischen 5.6 km hinter AS Odelzhausen und 0.7 km vor AS Adelzhausen",
-        "",
-        "Länge: 1.1 km | Maximale Durchfahrtsbreite: 7.5 m",
-        "",
-        "Aplus A8West_Reparatur Fahrbahnschaden"
-      ],
-      "isBlocked": false,
-      "von": null,
-      "bis": null,
-      "speedLimitKmh": null,
-      "lengthKm": 1.1,
-      "windows": [
-        {
           "art": "datum",
-          "datum": "2026-12-22",
-          "vonMin": 1200,
-          "bisMin": 1320
+          "datum": "2026-12-23",
+          "vonMin": 0,
+          "bisMin": 180
         }
       ],
       "ausnahmen": [],
@@ -8806,6 +8625,186 @@
           "routeId": "a61",
           "segmentIndex": 349,
           "distanceMeters": 720
+        }
+      ]
+    },
+    {
+      "id": "A8-warning-INRIX--vi-fbm.2026-12-23_00-26-34-000.de0",
+      "ref": "A8",
+      "type": "warning",
+      "title": "A8 | Augsburg-Ost - Adelzhausen",
+      "subtitle": " Stuttgart -> München",
+      "description": [
+        "Beginn: 23.12.26 um 01:26 Uhr",
+        "",
+        "Fahrbahnmanagement, seit 23.12.2026, 00:26",
+        "A8: Stuttgart -> München, zwischen 2.6 km hinter AS Augsburg-Ost und 6.8 km vor AS Adelzhausen",
+        "",
+        "Ereignismeldung:",
+        "- Vollsperrung",
+        "- Fahrzeugbrand"
+      ],
+      "isBlocked": false,
+      "von": "2026-12-23T01:26",
+      "bis": null,
+      "speedLimitKmh": null,
+      "lengthKm": null,
+      "windows": [],
+      "ausnahmen": [],
+      "coordinate": {
+        "lat": 48.40420535770463,
+        "lon": 10.95374256904478
+      },
+      "affects": [
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 541,
+          "distanceMeters": 1001
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 542,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 543,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 544,
+          "distanceMeters": 12
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 545,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 546,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 547,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 548,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 549,
+          "distanceMeters": 2
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 550,
+          "distanceMeters": 8
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 551,
+          "distanceMeters": 13
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 552,
+          "distanceMeters": 393
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a8-a7",
+          "segmentIndex": 553,
+          "distanceMeters": 1392
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 539,
+          "distanceMeters": 655
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 540,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 541,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 542,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 543,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 544,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 545,
+          "distanceMeters": 1
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 546,
+          "distanceMeters": 5
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 547,
+          "distanceMeters": 0
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 548,
+          "distanceMeters": 3
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 549,
+          "distanceMeters": 13
+        },
+        {
+          "corridorId": "koeln-muenchen",
+          "routeId": "a61",
+          "segmentIndex": 550,
+          "distanceMeters": 738
         }
       ]
     },
